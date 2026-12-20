@@ -134,15 +134,35 @@ function fmtClock(iso) {
   if (!iso) return '尚未更新';
   try {
     return new Intl.DateTimeFormat('zh-TW', {
+      timeZone: 'Asia/Taipei',
+      year: 'numeric',
       month: '2-digit',
       day: '2-digit',
       hour: '2-digit',
       minute: '2-digit',
-      second: '2-digit',
       hour12: false,
     }).format(new Date(iso));
   } catch {
     return iso;
+  }
+}
+
+function fmtMarketTime(ts) {
+  if (!ts) return '—';
+  const d = new Date(ts);
+  if (Number.isNaN(d.getTime())) return '—';
+  try {
+    return new Intl.DateTimeFormat('zh-TW', {
+      timeZone: 'Asia/Taipei',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false,
+    }).format(d);
+  } catch {
+    return d.toISOString().slice(0, 16).replace('T', ' ');
   }
 }
 
@@ -385,9 +405,18 @@ function renderQuotesGrid() {
     return;
   }
 
+  const fetchedTimeEl = document.getElementById('marketsFetchedTime');
+  if (fetchedTimeEl) {
+    const fetchedAt = state.dashboard?.markets?.meta?.fetchedAt || state.dashboard?.updatedAt;
+    fetchedTimeEl.textContent = fetchedAt
+      ? `系統抓取時間：${fmtClock(fetchedAt)}（各卡片顯示該市場最新報價日期）`
+      : '';
+  }
+
   grid.innerHTML = filtered
     .map((q) => {
       const isUp = (q.changePercent || 0) >= 0;
+      const quoteTime = fmtMarketTime(q.marketTime || state.dashboard?.updatedAt);
       return `
         <article class="quote-card" data-open-ticker="${esc(q.symbol)}">
           <div class="quote-top">
@@ -402,6 +431,10 @@ function renderQuotesGrid() {
             <div class="quote-change num ${badgeClass(q.changePercent)}">${fmtPct(q.changePercent)}</div>
           </div>
           ${renderSparklineSvg(q.sparkline, isUp)}
+          <div class="quote-footer">
+            <span>更新日期</span>
+            <span class="num">${esc(quoteTime)}</span>
+          </div>
         </article>
       `;
     })
@@ -595,6 +628,7 @@ function renderBriefingStudio() {
               <th>分類</th>
               <th class="right">最新報價</th>
               <th class="right">漲跌幅</th>
+              <th class="right">更新日期</th>
             </tr>
           </thead>
           <tbody>
@@ -607,6 +641,7 @@ function renderBriefingStudio() {
                   <td>${esc(CAT_LABELS[q.category] || q.category)}</td>
                   <td class="right num">${fmtPrice(q.price, q.symbol)}</td>
                   <td class="right num ${toneClass(q.changePercent)}" style="font-weight:700">${fmtPct(q.changePercent)}</td>
+                  <td class="right num" style="font-size:0.78rem;color:var(--text-muted)">${esc(fmtMarketTime(q.marketTime || d.updatedAt))}</td>
                 </tr>
               `,
               )
@@ -751,7 +786,7 @@ async function openTickerModal(symbol) {
   document.getElementById('modalTickerPriceRow').innerHTML = `
     <span class="quote-price num">${fmtPrice(quote.price, symbol)}</span>
     <span class="quote-change num ${badgeClass(quote.changePercent)}">${fmtPct(quote.changePercent)}</span>
-    <span style="font-size:0.78rem;color:var(--text-muted)">${esc(quote.currency || '')} ${esc(quote.exchangeName || '')}</span>
+    <span style="font-size:0.78rem;color:var(--text-muted)">${esc(quote.currency || '')} ${esc(quote.exchangeName || '')} · 更新日期：${esc(fmtMarketTime(quote.marketTime || state.dashboard?.updatedAt))}</span>
   `;
 
   // Stats

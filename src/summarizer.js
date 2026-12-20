@@ -253,12 +253,13 @@ export function generateDailyBriefing({
 
   mdLines.push(`## 二、重點市場行情總覽`);
   mdLines.push('');
-  mdLines.push(`| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 |`);
-  mdLines.push(`| --- | --- | ---: | ---: | --- |`);
+  mdLines.push(`| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |`);
+  mdLines.push(`| --- | --- | ---: | ---: | --- | --- |`);
   const catLabel = { tw: '台股', us: '美股', macro: '總經/大宗', crypto: '加密資產' };
   for (const q of validQuotes) {
+    const qTime = q.marketTime ? formatTaipeiTime(new Date(q.marketTime)) : taipeiTime;
     mdLines.push(
-      `| ${q.name} | \`${q.symbol}\` | ${fmtNum(q.price)} | ${fmtPct(q.changePercent)} | ${catLabel[q.category] || q.category} |`,
+      `| ${q.name} | \`${q.symbol}\` | ${fmtNum(q.price)} | ${fmtPct(q.changePercent)} | ${catLabel[q.category] || q.category} | ${qTime} |`,
     );
   }
   mdLines.push('');
