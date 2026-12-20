@@ -1,0 +1,600 @@
+{
+  "id": "2026-12-21-morning",
+  "dateKey": "2026-12-21",
+  "generatedAt": "2026-12-20T17:59:43.263Z",
+  "taipeiTime": "2026/12/21 01:59",
+  "mode": "live",
+  "headline": "[早盤晨報] 台股走揚 +0.44%、美股標普收紅 +1.46%，焦點聚焦「美股市場」",
+  "sentiment": {
+    "score": 79,
+    "label": "偏多樂觀",
+    "tone": "bullish",
+    "breakdown": {
+      "upCount": 13,
+      "downCount": 1,
+      "flatCount": 0,
+      "avgEquityChange": 1.57,
+      "vixPrice": 17.39,
+      "bullNews": 19,
+      "bearNews": 6,
+      "neutralNews": 55
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,437.38 點（+0.44%）；台積電報 2,125.00 元（+1.67%）；追蹤標的中以 廣達（+3.88%）表現最突出。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,301.33（+1.46%），NASDAQ +1.92%，費城半導體 +0.14%，焦點強勢股為 Microsoft（+2.95%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 33.10（+0.01%）；美債10年殖利率 4.98%；VIX 恐慌指數 17.39（-14.67%）；黃金 3,677.90；WTI原油 80.69；BTC 46,678 美元（-0.78%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（43 則）、半導體與AI（33 則）、台股焦點（26 則）；語意統計偏多 19 則、偏空 6 則、中性 55 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 281,
+      "changePercent": 3.8817005545286505,
+      "category": "tw"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "price": 222.5,
+      "changePercent": 3.009259259259259,
+      "category": "tw"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "price": 452.15,
+      "changePercent": 2.9485399437703856,
+      "category": "us"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "price": 337.76,
+      "changePercent": 2.746931740907411,
+      "category": "us"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "GC=F",
+      "name": "黃金期貨",
+      "price": 3677.9,
+      "changePercent": -1.5182374597974653,
+      "category": "macro"
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1546.94,
+      "changePercent": -1.0501850936555903,
+      "category": "crypto"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油",
+      "price": 80.69,
+      "changePercent": -1.0060141267816105,
+      "category": "macro"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 46678.28,
+      "changePercent": -0.7833891606196011,
+      "category": "crypto"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "美股市場",
+      "count": 43,
+      "bullish": 10,
+      "bearish": 2,
+      "items": [
+        {
+          "id": "434d07010e83",
+          "title": "How to claim a free $1,000 for your 401(k)",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxObnYycDZlS1liUDhuNEhoX2hhalh6My1MTHRXQUpIZDIyS1ZCWWxJd0xwZFNoS1h5Z3Y5YWRCQlZmcElLOW44Q1lqQ3Mxb3J4SWpKOHR0dnZKY1cxZ3hsSE1odDU1QjNzUDRQXzVOc1BRSHU3alpEblhLVzZJWUFrOWtaMEw2amRmUWlUZVpCQ1VLVEt...",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObnYycDZlS1liUDhuNEhoX2hhalh6My1MTHRXQUpIZDIyS1ZCWWxJd0xwZFNoS1h5Z3Y5YWRCQlZmcElLOW44Q1lqQ3Mxb3J4SWpKOHR0dnZKY1cxZ3hsSE1odDU1QjNzUDRQXzVOc1BRSHU3alpEblhLVzZJWUFrOWtaMEw2amRmUWlUZVpCQ1VLVEtIMFdxV1g5OXMzemVUd1BDZVVhdDJocVFRbEsyS0xualV1WkVmSXN3UQ?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "USA Today",
+          "lang": "en",
+          "publishedAt": "2026-12-20T17:19:00.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "96f3c576972e",
+          "title": "Senate passes chip export control legislation, sends package to House",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDF...",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "Yahoo Finance",
+          "lang": "en",
+          "publishedAt": "2026-12-20T16:22:20.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "f6684fffe0e3",
+          "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0p...",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "Space",
+          "lang": "en",
+          "publishedAt": "2026-12-20T16:10:44.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "90cac519b545",
+          "title": "股神巴菲特「最後的警告」！生前曾透露市場1危險訊號 2027年美股恐崩盤",
+          "summary": "「股神」巴菲特（Warren Buffett）本月初與世長辭，根據財經外媒《The Motley Fool》報導，巴菲特生前曾向華爾街發出最後警告，直指市場充斥著「賭博」風氣。隨著美股估值高漲、通膨升",
+          "link": "https://tw.news.yahoo.com/%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9-%E6%9C%80%E5%BE%8C%E7%9A%84%E8%AD%A6%E5%91%8A-%E7%94%9F%E5%89%8D%E6%9B%BE%E9%80%8F%E9%9C%B2%E5%B8%82%E5%A0%B41%E5%8D%B1%E9%9A%AA%E8%A8%8A%E8%99%9F-2027%E5%B9%B4%E7%BE%8E%E8%82%A1%E6%81%90%E5%B4%A9%E7%9B%A4-151000819.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T15:10:00.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "半導體與AI",
+      "count": 33,
+      "bullish": 7,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "5d2ccd637f76",
+          "title": "台股跌跌不休！法人喊AI超跌 中小股明年Q1有戲看這檔",
+          "summary": "近期市場利空頻傳，台新投信總經理葉柱均指出，包括輝達執行長黃仁勳國會調查、OpenAI第四季營收恐難達成內部目標等雜音、聯準會12月升息等，衝擊加權指數跌破3萬6000點，不過，台股大跌後籌碼與槓桿已",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B7%8C%E4%B8%8D%E4%BC%91-%E6%B3%95%E4%BA%BA%E5%96%8Aai%E8%B6%85%E8%B7%8C-%E4%B8%AD%E5%B0%8F%E8%82%A1%E6%98%8E%E5%B9%B4q1%E6%9C%89%E6%88%B2%E7%9C%8B%E9%80%99%E6%AA%94-172600677.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T17:26:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -1,
+          "tickers": []
+        },
+        {
+          "id": "b5613691af47",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T17:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "b5456f4a458e",
+          "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
+          "summary": "台股上周一度跌破35000點後反彈1622點，收復38000點關卡。 外資上周轉買271億元，但期貨淨空單增至104631口，避險情緒濃厚。 法人指耶誕、跨年假期將至，市場料震盪；AI監管不確定性續壓",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%A2%A8%E5%90%91%E7%90%83-%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%96%E8%B3%87%E5%BF%83%E6%85%8B%E8%B6%A8%E6%96%BC%E4%BC%91%E6%81%AF-%E4%BE%86%E5%9B%9E%E6%8B%89%E9%8B%B8%E4%B8%AD%E6%8B%9A%E7%AF%89%E5%BA%95-165414433.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T16:54:14.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "96f3c576972e",
+          "title": "Senate passes chip export control legislation, sends package to House",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDF...",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "Yahoo Finance",
+          "lang": "en",
+          "publishedAt": "2026-12-20T16:22:20.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 26,
+      "bullish": 12,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "5d2ccd637f76",
+          "title": "台股跌跌不休！法人喊AI超跌 中小股明年Q1有戲看這檔",
+          "summary": "近期市場利空頻傳，台新投信總經理葉柱均指出，包括輝達執行長黃仁勳國會調查、OpenAI第四季營收恐難達成內部目標等雜音、聯準會12月升息等，衝擊加權指數跌破3萬6000點，不過，台股大跌後籌碼與槓桿已",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B7%8C%E4%B8%8D%E4%BC%91-%E6%B3%95%E4%BA%BA%E5%96%8Aai%E8%B6%85%E8%B7%8C-%E4%B8%AD%E5%B0%8F%E8%82%A1%E6%98%8E%E5%B9%B4q1%E6%9C%89%E6%88%B2%E7%9C%8B%E9%80%99%E6%AA%94-172600677.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T17:26:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -1,
+          "tickers": []
+        },
+        {
+          "id": "b5456f4a458e",
+          "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
+          "summary": "台股上周一度跌破35000點後反彈1622點，收復38000點關卡。 外資上周轉買271億元，但期貨淨空單增至104631口，避險情緒濃厚。 法人指耶誕、跨年假期將至，市場料震盪；AI監管不確定性續壓",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%A2%A8%E5%90%91%E7%90%83-%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%96%E8%B3%87%E5%BF%83%E6%85%8B%E8%B6%A8%E6%96%BC%E4%BC%91%E6%81%AF-%E4%BE%86%E5%9B%9E%E6%8B%89%E9%8B%B8%E4%B8%AD%E6%8B%9A%E7%AF%89%E5%BA%95-165414433.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T16:54:14.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "864dad3ea143",
+          "title": "台股多空對決台指期先飆8百點！但法人態度審慎、中性看短期強彈",
+          "summary": "台股本周多空對決！美國商務部公布黑名單揭曉，台灣10家企業入榜，但台指期明年1月契約夜盤飆漲842點，收在39571點，距四萬點整數大關僅差429點。投信法人表示，市場修正由評價調整轉向基本面檢驗，對",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%9A%E7%A9%BA%E5%B0%8D%E6%B1%BA%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%85%88%E9%A3%868%E7%99%BE%E9%BB%9E-%E4%BD%86%E6%B3%95%E4%BA%BA%E6%85%8B%E5%BA%A6%E5%AF%A9%E6%85%8E-%E4%B8%AD%E6%80%A7%E7%9C%8B%E7%9F%AD%E6%9C%9F%E5%BC%B7%E5%BD%88-163045105.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T16:30:45.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "30d3ed414ce4",
+          "title": "台股明開盤能擺脫賣壓？ 外資籌碼站這16檔",
+          "summary": "台股近期震盪且成交量偏低，但外資資金仍聚焦電子與半導體供應鏈。統計顯示本週16檔個股獲外資買超達640.4億元，其中聯發科以76.34億元居冠，瑞昱居次，ABF載板三雄與AI伺服器供應鏈也同步吸金。在",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%98%8E%E9%96%8B%E7%9B%A4%E8%83%BD%E6%93%BA%E8%84%AB%E8%B3%A3%E5%A3%93-%E5%A4%96%E8%B3%87%E7%B1%8C%E7%A2%BC%E7%AB%99%E9%80%9916%E6%AA%94-150500692.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T15:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2454.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 6,
+      "bullish": 0,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "5d2ccd637f76",
+          "title": "台股跌跌不休！法人喊AI超跌 中小股明年Q1有戲看這檔",
+          "summary": "近期市場利空頻傳，台新投信總經理葉柱均指出，包括輝達執行長黃仁勳國會調查、OpenAI第四季營收恐難達成內部目標等雜音、聯準會12月升息等，衝擊加權指數跌破3萬6000點，不過，台股大跌後籌碼與槓桿已",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B7%8C%E4%B8%8D%E4%BC%91-%E6%B3%95%E4%BA%BA%E5%96%8Aai%E8%B6%85%E8%B7%8C-%E4%B8%AD%E5%B0%8F%E8%82%A1%E6%98%8E%E5%B9%B4q1%E6%9C%89%E6%88%B2%E7%9C%8B%E9%80%99%E6%AA%94-172600677.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T17:26:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -1,
+          "tickers": []
+        },
+        {
+          "id": "90cac519b545",
+          "title": "股神巴菲特「最後的警告」！生前曾透露市場1危險訊號 2027年美股恐崩盤",
+          "summary": "「股神」巴菲特（Warren Buffett）本月初與世長辭，根據財經外媒《The Motley Fool》報導，巴菲特生前曾向華爾街發出最後警告，直指市場充斥著「賭博」風氣。隨著美股估值高漲、通膨升",
+          "link": "https://tw.news.yahoo.com/%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9-%E6%9C%80%E5%BE%8C%E7%9A%84%E8%AD%A6%E5%91%8A-%E7%94%9F%E5%89%8D%E6%9B%BE%E9%80%8F%E9%9C%B2%E5%B8%82%E5%A0%B41%E5%8D%B1%E9%9A%AA%E8%A8%8A%E8%99%9F-2027%E5%B9%B4%E7%BE%8E%E8%82%A1%E6%81%90%E5%B4%A9%E7%9B%A4-151000819.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T15:10:00.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "63e9848bdaa0",
+          "title": "美股聖誕老人行情前夕 本週個人消費通膨指標成焦點",
+          "summary": "美國股市主要指數力守今年以來的漲幅，下週將進入所謂的聖誕老人行情。而在本週，一項美國聯準會（Fed）最為看重的通膨指標將會公布，成為聯準會1月再度進行利率決策會議前，所參考的重要數據。",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA%E8%A1%8C%E6%83%85%E5%89%8D%E5%A4%95-%E6%9C%AC%E9%80%B1%E5%80%8B%E4%BA%BA%E6%B6%88%E8%B2%BB%E9%80%9A%E8%86%A8%E6%8C%87%E6%A8%99%E6%88%90%E7%84%A6%E9%BB%9E-135242691.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T13:52:42.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "1360c60d7827",
+          "title": "台積電砸226億美元德州設廠 外媒揭「最大隱憂」",
+          "summary": "台積電宣布在美國德州興建2奈米晶圓廠，預計2031年完工。外媒分析指出，建廠資金並非最大問題，真正的隱憂在於海外高昂營運成本將長期稀釋毛利率，每年恐侵蝕高達數十億美元毛利。面對成本壓力，台積電能否順利",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%A0%B8226%E5%84%84%E7%BE%8E%E5%85%83%E5%BE%B7%E5%B7%9E%E8%A8%AD%E5%BB%A0-%E5%A4%96%E5%AA%92%E6%8F%AD-%E6%9C%80%E5%A4%A7%E9%9A%B1%E6%86%82-120700980.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T12:07:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "企業財報",
+      "count": 5,
+      "bullish": 3,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "b5613691af47",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T17:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "c6550a3729ec",
+          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+          "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+          "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T15:01:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "^GSPC"
+          ]
+        },
+        {
+          "id": "de9c2a58e335",
+          "title": "AI疑慮股市回檔 2027台股估「先蹲後跳」",
+          "summary": "台灣業者今年搭上AI投資熱潮，讓海外籌資金額創下歷史新高，但近來市場對AI投資有疑慮，帶動股市大幅回檔，讓不少投資銀行紛紛預告，明年的企業籌資恐怕不如今年順遂。展望2027年的台股，分析師普遍認為最有",
+          "link": "https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E8%82%A1%E5%B8%82%E5%9B%9E%E6%AA%94-2027%E5%8F%B0%E8%82%A1%E4%BC%B0-%E5%85%88%E8%B9%B2%E5%BE%8C%E8%B7%B3-143020346.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T14:30:20.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "4c050a45ce7b",
+          "title": "緯創營收成長99.6％ 林憲銘再捐200萬小時算力 誓擺脫AI「打工命」",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi8wJBVV95cUxPaWpySzB1VGRqODF0eVdWM2tqS1F6dWxEYTZQa0NyUDNMNUtQbTNwZXdhM2dodzE3ZjJKZkVUcmVDTm9RVWcwNUdWNU9CdzlYVDJiX19vLVF4eHJoaE5LNGNqRGZUSGlNbVRHT1ZBUXl5MXU3UE0tcnV2LWpBM0VpYllCdmJXbHhlajJyNmJEd0N1Y1V...",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPaWpySzB1VGRqODF0eVdWM2tqS1F6dWxEYTZQa0NyUDNMNUtQbTNwZXdhM2dodzE3ZjJKZkVUcmVDTm9RVWcwNUdWNU9CdzlYVDJiX19vLVF4eHJoaE5LNGNqRGZUSGlNbVRHT1ZBUXl5MXU3UE0tcnV2LWpBM0VpYllCdmJXbHhlajJyNmJEd0N1Y1VEYlNyZXVyeDRFSU5BRzk0OTF3czNURE1UQ2U1MjJFdGROLW1yMmZIVm1KVmthRGxza0piZURacGVUNDRtbVVDX0hMUkRjQWc2ajhLZlZzeENNZ1d4S0NUM2ZETFZBelhxVkxSb0ZKdW5Ob2VXRW5EdXd3RkpxZ3dQWk5lWFBieGNUM1lPb2VvM2x0dzA3YW5ZMGRsNGZXalRpMUJPcGhzRzFGUEl4LXZuMW1yVnl0MkZDLTdfbk5CZFlSNm81dWpZRUtzc0JnWk5LZVJ1UWphVVh1ak9TQjQ0Z3pzRkhXSQ?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "Yahoo股市",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-20T12:27:06.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "全球市場",
+      "count": 5,
+      "bullish": 1,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "4718b0985066",
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T16:45:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "1fcec399f2bf",
+          "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+          "summary": "All investors want for Christmas is to break even in December.",
+          "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T14:59:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2031527f4f63",
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "summary": "“I cannot get my head around spending.”",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T14:00:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "03e2d0a14979",
+          "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+          "summary": "Contrarian analysts continue to believe the market’s trend is down",
+          "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-20T13:00:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-21 · 早盤晨報 (08:30))\n\n> **產出時間**：2026/12/21 01:59 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：79/100（偏多樂觀）\n\n## 一、今日核心摘要\n**台股走揚 +0.44%、美股標普收紅 +1.46%，焦點聚焦「美股市場」**\n\n- **台股動向**：加權指數報 38,437.38 點（+0.44%）；台積電報 2,125.00 元（+1.67%）；追蹤標的中以 廣達（+3.88%）表現最突出。\n- **美股與科技**：S&P 500 報 7,301.33（+1.46%），NASDAQ +1.92%，費城半導體 +0.14%，焦點強勢股為 Microsoft（+2.95%）。\n- **總經匯率與大宗**：美元/台幣 33.10（+0.01%）；美債10年殖利率 4.98%；VIX 恐慌指數 17.39（-14.67%）；黃金 3,677.90；WTI原油 80.69；BTC 46,678 美元（-0.78%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（43 則）、半導體與AI（33 則）、台股焦點（26 則）；語意統計偏多 19 則、偏空 6 則、中性 55 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,437.38 | +0.44% | 台股 | 2026/12/18 13:33 |\n| 台積電 | `2330.TW` | 2,125.00 | +1.67% | 台股 | 2026/12/18 13:30 |\n| 鴻海 | `2317.TW` | 222.50 | +3.01% | 台股 | 2026/12/18 13:30 |\n| 聯發科 | `2454.TW` | 3,630.00 | +0.55% | 台股 | 2026/12/18 13:30 |\n| 廣達 | `2382.TW` | 281.00 | +3.88% | 台股 | 2026/12/18 13:30 |\n| 元大台灣50 | `0050.TW` | 90.00 | +0.06% | 台股 | 2026/12/18 13:30 |\n| S&P 500 | `^GSPC` | 7,301.33 | +1.46% | 美股 | 2026/12/19 05:40 |\n| NASDAQ | `^IXIC` | 24,888.18 | +1.92% | 美股 | 2026/12/19 06:15 |\n| 道瓊工業 | `^DJI` | 49,574.63 | +1.23% | 美股 | 2026/12/19 05:40 |\n| 費城半導體 | `^SOX` | 10,194.41 | +0.14% | 美股 | 2026/12/19 06:15 |\n| NVIDIA | `NVDA` | 141.22 | +2.50% | 美股 | 2026/12/19 05:00 |\n| Apple | `AAPL` | 337.76 | +2.75% | 美股 | 2026/12/19 05:00 |\n| Microsoft | `MSFT` | 452.15 | +2.95% | 美股 | 2026/12/19 05:00 |\n| 台積電 ADR | `TSM` | 355.06 | -0.56% | 美股 | 2026/12/19 05:00 |\n| 美元 / 台幣 | `TWD=X` | 33.10 | +0.01% | 總經/大宗 | 2026/12/21 01:55 |\n| 美元指數 DXY | `DX-Y.NYB` | 106.44 | +0.37% | 總經/大宗 | 2026/12/19 05:59 |\n| 美債10年殖利率 | `^TNX` | 4.98 | +0.16% | 總經/大宗 | 2026/12/19 03:59 |\n| VIX 恐慌指數 | `^VIX` | 17.39 | -14.67% | 總經/大宗 | 2026/12/19 05:15 |\n| 黃金期貨 | `GC=F` | 3,677.90 | -1.52% | 總經/大宗 | 2026/12/19 05:59 |\n| WTI 原油 | `CL=F` | 80.69 | -1.01% | 總經/大宗 | 2026/12/19 05:59 |\n| Bitcoin | `BTC-USD` | 46,678.28 | -0.78% | 加密資產 | 2026/12/21 01:59 |\n| Ethereum | `ETH-USD` | 1,546.94 | -1.05% | 加密資產 | 2026/12/21 01:59 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：廣達 (+3.88%)、鴻海 (+3.01%)、Microsoft (+2.95%)、Apple (+2.75%)\n- **相對弱勢**：黃金期貨 (-1.52%)、Ethereum (-1.05%)、WTI 原油 (-1.01%)、Bitcoin (-0.78%)\n\n## 四、分類新聞焦點匯總\n### 美股市場 (43 則)\n- [中性] [How to claim a free $1,000 for your 401(k)](https://news.google.com/rss/articles/CBMivAFBVV95cUxObnYycDZlS1liUDhuNEhoX2hhalh6My1MTHRXQUpIZDIyS1ZCWWxJd0xwZFNoS1h5Z3Y5YWRCQlZmcElLOW44Q1lqQ3Mxb3J4SWpKOHR0dnZKY1cxZ3hsSE1odDU1QjNzUDRQXzVOc1BRSHU3alpEblhLVzZJWUFrOWtaMEw2amRmUWlUZVpCQ1VLVEtIMFdxV1g5OXMzemVUd1BDZVVhdDJocVFRbEsyS0xualV1WkVmSXN3UQ?oc=5)（USA Today）\n- [中性] [Senate passes chip export control legislation, sends package to House](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5)（Yahoo Finance）\n- [中性] [What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5)（Space）\n\n### 半導體與AI (33 則)\n- [利空] [台股跌跌不休！法人喊AI超跌 中小股明年Q1有戲看這檔](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B7%8C%E4%B8%8D%E4%BC%91-%E6%B3%95%E4%BA%BA%E5%96%8Aai%E8%B6%85%E8%B7%8C-%E4%B8%AD%E5%B0%8F%E8%82%A1%E6%98%8E%E5%B9%B4q1%E6%9C%89%E6%88%B2%E7%9C%8B%E9%80%99%E6%AA%94-172600677.html)（Yahoo 奇摩台股）\n- [中性] [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%A2%A8%E5%90%91%E7%90%83-%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%96%E8%B3%87%E5%BF%83%E6%85%8B%E8%B6%A8%E6%96%BC%E4%BC%91%E6%81%AF-%E4%BE%86%E5%9B%9E%E6%8B%89%E9%8B%B8%E4%B8%AD%E6%8B%9A%E7%AF%89%E5%BA%95-165414433.html)（Yahoo 奇摩台股）\n\n### 台股焦點 (26 則)\n- [利空] [台股跌跌不休！法人喊AI超跌 中小股明年Q1有戲看這檔](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B7%8C%E4%B8%8D%E4%BC%91-%E6%B3%95%E4%BA%BA%E5%96%8Aai%E8%B6%85%E8%B7%8C-%E4%B8%AD%E5%B0%8F%E8%82%A1%E6%98%8E%E5%B9%B4q1%E6%9C%89%E6%88%B2%E7%9C%8B%E9%80%99%E6%AA%94-172600677.html)（Yahoo 奇摩台股）\n- [中性] [〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%A2%A8%E5%90%91%E7%90%83-%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%96%E8%B3%87%E5%BF%83%E6%85%8B%E8%B6%A8%E6%96%BC%E4%BC%91%E6%81%AF-%E4%BE%86%E5%9B%9E%E6%8B%89%E9%8B%B8%E4%B8%AD%E6%8B%9A%E7%AF%89%E5%BA%95-165414433.html)（Yahoo 奇摩台股）\n- [利多] [台股多空對決台指期先飆8百點！但法人態度審慎、中性看短期強彈](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%9A%E7%A9%BA%E5%B0%8D%E6%B1%BA%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%85%88%E9%A3%868%E7%99%BE%E9%BB%9E-%E4%BD%86%E6%B3%95%E4%BA%BA%E6%85%8B%E5%BA%A6%E5%AF%A9%E6%85%8E-%E4%B8%AD%E6%80%A7%E7%9C%8B%E7%9F%AD%E6%9C%9F%E5%BC%B7%E5%BD%88-163045105.html)（Yahoo 奇摩台股）\n\n### 總經與央行 (6 則)\n- [利空] [台股跌跌不休！法人喊AI超跌 中小股明年Q1有戲看這檔](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B7%8C%E4%B8%8D%E4%BC%91-%E6%B3%95%E4%BA%BA%E5%96%8Aai%E8%B6%85%E8%B7%8C-%E4%B8%AD%E5%B0%8F%E8%82%A1%E6%98%8E%E5%B9%B4q1%E6%9C%89%E6%88%B2%E7%9C%8B%E9%80%99%E6%AA%94-172600677.html)（Yahoo 奇摩台股）\n- [利空] [股神巴菲特「最後的警告」！生前曾透露市場1危險訊號 2027年美股恐崩盤](https://tw.news.yahoo.com/%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9-%E6%9C%80%E5%BE%8C%E7%9A%84%E8%AD%A6%E5%91%8A-%E7%94%9F%E5%89%8D%E6%9B%BE%E9%80%8F%E9%9C%B2%E5%B8%82%E5%A0%B41%E5%8D%B1%E9%9A%AA%E8%A8%8A%E8%99%9F-2027%E5%B9%B4%E7%BE%8E%E8%82%A1%E6%81%90%E5%B4%A9%E7%9B%A4-151000819.html)（Yahoo 奇摩國際財經）\n- [中性] [美股聖誕老人行情前夕 本週個人消費通膨指標成焦點](https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%81%96%E8%AA%95%E8%80%81%E4%BA%BA%E8%A1%8C%E6%83%85%E5%89%8D%E5%A4%95-%E6%9C%AC%E9%80%B1%E5%80%8B%E4%BA%BA%E6%B6%88%E8%B2%BB%E9%80%9A%E8%86%A8%E6%8C%87%E6%A8%99%E6%88%90%E7%84%A6%E9%BB%9E-135242691.html)（Yahoo 奇摩國際財經）\n\n### 企業財報 (5 則)\n- [中性] [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [How Micron morphed into one of America’s biggest moneymakers — in three charts](https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories)（MarketWatch）\n- [利多] [AI疑慮股市回檔 2027台股估「先蹲後跳」](https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E8%82%A1%E5%B8%82%E5%9B%9E%E6%AA%94-2027%E5%8F%B0%E8%82%A1%E4%BC%B0-%E5%85%88%E8%B9%B2%E5%BE%8C%E8%B7%B3-143020346.html)（Yahoo 奇摩台股）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "morning",
+  "sessionLabel": "早盤晨報 (08:30)"
+}
