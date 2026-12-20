@@ -3,6 +3,9 @@
 const IS_STATIC = Boolean(window.__FINPULSE_STATIC__);
 const STATIC_BOOKMARKS_KEY = 'finpulse-static-bookmarks';
 const STATIC_NOTES_KEY = 'finpulse-static-notes';
+const GH_TOKEN_KEY = 'finpulse-gh-token';
+const GH_REPO = 'chaolinlee/daily-finance-hub';
+const GH_WORKFLOW = 'daily-update.yml';
 
 const state = {
   dashboard: null,
@@ -1044,9 +1047,157 @@ function openSettingsModal() {
   const next = state.dashboard?.scheduler?.nextScheduledRefresh;
   document.getElementById('nextScheduleHint').textContent = next
     ? `下次自動抓取排程：${fmtClock(next)}`
-    : '目前未啟用背景自動抓取';
+    : IS_STATIC
+      ? 'GitHub Actions 每日 08:30 / 13:30 / 22:00 (UTC+8) 自動抓取'
+      : '目前未啟用背景自動抓取';
 
   document.getElementById('settingsModal').classList.remove('hidden');
+}
+
+// ---------- Manual Data Source Sync (Local & GitHub Actions) ----------
+async function fetchWorkflowRuns() {
+  const listEl = document.getElementById('syncRunsList');
+  if (!listEl) return [];
+  listEl.innerHTML = `<div class="card-subtitle">正在讀取 GitHub Actions 最新執行紀錄...</div>`;
+  try {
+    const token = localStorage.getItem(GH_TOKEN_KEY) || '';
+    const headers = { Accept: 'application/vnd.github+json' };
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const res = await fetch(
+      `https://api.github.com/repos/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/runs?per_page=3&t=${Date.now()}`,
+      { headers },
+    );
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const runs = data.workflow_runs || [];
+    if (runs.length === 0) {
+      listEl.innerHTML = `<div class="card-subtitle">尚無執行紀錄</div>`;
+      return [];
+    }
+    const eventLabel = {
+      schedule: '定時排程',
+      workflow_dispatch: '手動觸發',
+      push: '程式碼更新',
+    };
+    const statusBadge = (run) => {
+      if (run.status !== 'completed') {
+        return `<span class="sent-badge badge-flat">執行中 (${esc(run.status)})</span>`;
+      }
+      if (run.conclusion === 'success') {
+        return `<span class="sent-badge" style="color:#10b981;background:rgba(16,185,129,0.14)">更新成功</span>`;
+      }
+      return `<span class="sent-badge badge-down">${esc(run.conclusion || '失敗')}</span>`;
+    };
+    listEl.innerHTML = runs
+      .map(
+        (r) => `
+        <div class="sync-run-row">
+          <div>
+            <a href="${esc(r.html_url)}" target="_blank" rel="noopener noreferrer">
+              ${esc(eventLabel[r.event] || r.event)} · ${esc(fmtClock(r.created_at))}
+            </a>
+          </div>
+          ${statusBadge(r)}
+        </div>
+      `,
+      )
+      .join('');
+    return runs;
+  } catch (err) {
+    listEl.innerHTML = `<div class="card-subtitle">無法讀取遠端紀錄：${esc(err.message)}</div>`;
+    return [];
+  }
+}
+
+function openManualSyncModal() {
+  if (!IS_STATIC) {
+    triggerRefresh();
+    return;
+  }
+  const savedToken = localStorage.getItem(GH_TOKEN_KEY) || '';
+  document.getElementById('ghTokenInput').value = savedToken;
+  const progressBox = document.getElementById('syncProgressBox');
+  progressBox.classList.add('hidden');
+  progressBox.textContent = '';
+  document.getElementById('manualSyncModal').classList.remove('hidden');
+  fetchWorkflowRuns();
+}
+
+async function dispatchRemoteWorkflow() {
+  const tokenInput = document.getElementById('ghTokenInput').value.trim();
+  const token = tokenInput || localStorage.getItem(GH_TOKEN_KEY) || '';
+  if (!token) {
+    showToast('請先貼上具備 Actions 權限的 GitHub Token，或使用下方「方式二」直接於 GitHub 觸發', 'error');
+    document.getElementById('ghTokenInput').focus();
+    return;
+  }
+
+  const btn = document.getElementById('btnDispatchWorkflow');
+  const progressBox = document.getElementById('syncProgressBox');
+  btn.disabled = true;
+  btn.textContent = '正在送出遠端抓取指令...';
+  progressBox.classList.remove('hidden');
+  progressBox.textContent = '正在呼叫 GitHub Actions 啟動最新行情與 RSS 新聞抓取...';
+
+  const triggerStartedAt = Date.now();
+  try {
+    const res = await fetch(
+      `https://api.github.com/repos/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`,
+      {
+        method: 'POST',
+        headers: {
+          Accept: 'application/vnd.github+json',
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ ref: 'main' }),
+      },
+    );
+
+    if (!res.ok) {
+      const errBody = await res.json().catch(() => ({}));
+      throw new Error(
+        res.status === 401 || res.status === 403
+          ? 'Token 權限不足或無效，請確認已勾選 Actions: Read and write'
+          : errBody.message || `GitHub API 錯誤 (${res.status})`,
+      );
+    }
+
+    localStorage.setItem(GH_TOKEN_KEY, token);
+    showToast('已成功觸發遠端資料來源抓取！約需 20–30 秒完成部署', 'success');
+    btn.textContent = '遠端抓取與部署中...';
+    progressBox.textContent = '已觸發更新任務，正在等待 GitHub Actions 抓取最新股價與新聞並發布網站...';
+
+    // Poll workflow run status up to ~90 seconds
+    for (let attempt = 0; attempt < 22; attempt++) {
+      await new Promise((r) => setTimeout(r, 4000));
+      const runs = await fetchWorkflowRuns();
+      const latest = runs[0];
+      if (!latest) continue;
+      const createdMs = new Date(latest.created_at).getTime();
+      if (createdMs >= triggerStartedAt - 15000) {
+        if (latest.status !== 'completed') {
+          progressBox.textContent = `任務執行中（狀態：${latest.status === 'queued' ? '排隊中' : '抓取資料並部署中'}），請稍候...`;
+        } else if (latest.conclusion === 'success') {
+          progressBox.textContent = '遠端資料抓取與網站部署完成！正在自動載入最新財經資料...';
+          await new Promise((r) => setTimeout(r, 2500));
+          await loadDashboard();
+          progressBox.textContent = `已完成更新！（最新資料時間：${fmtClock(state.dashboard?.updatedAt)}）`;
+          showToast('已自動載入最新抓取的財經行情與新聞！', 'success');
+          return;
+        } else {
+          throw new Error(`遠端更新任務結束狀態：${latest.conclusion}`);
+        }
+      }
+    }
+    progressBox.textContent = '任務仍在背景部署中，稍候點擊「重新載入目前最新發布快照」即可取得更新。';
+  } catch (err) {
+    progressBox.textContent = `觸發失敗：${err.message}`;
+    showToast(err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '立即抓取所有資料來源並更新網站';
+  }
 }
 
 // ---------- Event Listeners ----------
@@ -1059,6 +1210,28 @@ function bindEvents() {
   // Topbar actions
   document.getElementById('btnRefresh').addEventListener('click', triggerRefresh);
   document.getElementById('btnRetryLive').addEventListener('click', triggerRefresh);
+  document.getElementById('btnManualSync').addEventListener('click', openManualSyncModal);
+  document.getElementById('btnSourcesManualSync').addEventListener('click', openManualSyncModal);
+  document.getElementById('btnCheckSyncRuns').addEventListener('click', fetchWorkflowRuns);
+  document.getElementById('btnDispatchWorkflow').addEventListener('click', dispatchRemoteWorkflow);
+  document.getElementById('btnSaveGhToken').addEventListener('click', () => {
+    const val = document.getElementById('ghTokenInput').value.trim();
+    if (!val) {
+      showToast('請先貼上 GitHub Token', 'error');
+      return;
+    }
+    localStorage.setItem(GH_TOKEN_KEY, val);
+    showToast('已將 Token 儲存於此瀏覽器本機', 'success');
+  });
+  document.getElementById('btnClearGhToken').addEventListener('click', () => {
+    localStorage.removeItem(GH_TOKEN_KEY);
+    document.getElementById('ghTokenInput').value = '';
+    showToast('已清除本機儲存的 GitHub Token', 'info');
+  });
+  document.getElementById('btnReloadSnapshotNow').addEventListener('click', async () => {
+    await triggerRefresh();
+    document.getElementById('manualSyncModal').classList.add('hidden');
+  });
 
   document.getElementById('btnTheme').addEventListener('click', () => {
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
@@ -1537,6 +1710,7 @@ function bindEvents() {
     if (e.key === 'Escape') {
       document.getElementById('tickerModal').classList.add('hidden');
       document.getElementById('settingsModal').classList.add('hidden');
+      document.getElementById('manualSyncModal').classList.add('hidden');
     }
   });
 }

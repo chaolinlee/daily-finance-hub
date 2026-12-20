@@ -1427,3 +1427,49 @@ select:focus {
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius-md);
 }
+
+/* Manual Sync Modal */
+.sync-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sync-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sync-runs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sync-run-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+}
+.sync-run-row a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+.sync-run-row a:hover {
+  color: var(--accent);
+}
+.sync-progress {
+  margin-top: 4px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  color: var(--text);
+  font-size: 0.82rem;
+}

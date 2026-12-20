@@ -52,6 +52,18 @@
           <button id="btnSettings" class="btn btn-ghost btn-sm" title="排程與 AI 設定">
             設定
           </button>
+          <button id="btnManualSync" class="btn btn-secondary btn-sm" title="手動觸發資料來源抓取或編輯來源">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+                stroke="currentColor"
+                stroke-width="2.1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>手動更新資料來源</span>
+          </button>
           <button id="btnRefresh" class="btn btn-primary btn-sm">
             <svg class="icon-spin-target" width="15" height="15" viewBox="0 0 24 24" fill="none">
               <path
@@ -299,6 +311,7 @@
                   <h2 class="card-title">RSS 財經新聞來源管理</h2>
                   <p class="card-subtitle">自由開關或新增你常用的 RSS / Atom 財經資訊來源</p>
                 </div>
+                <button id="btnSourcesManualSync" class="btn btn-secondary btn-xs">手動更新資料來源</button>
               </div>
 
               <form id="addSourceForm" class="form-grid">
@@ -412,6 +425,81 @@
             <button type="submit" class="btn btn-primary btn-sm">儲存設定</button>
           </div>
         </form>
+      </div>
+    </div>
+
+    <!-- Manual Data Source Update Modal (for GitHub Pages / Remote Sync) -->
+    <div id="manualSyncModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="manualSyncTitle">
+      <div class="modal-backdrop" data-close-modal="manualSyncModal"></div>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h2 id="manualSyncTitle">手動更新資料來源</h2>
+            <p class="card-subtitle">立即觸發遠端抓取最新台股、美股、匯率與 RSS 新聞資料</p>
+          </div>
+          <button class="icon-close" data-close-modal="manualSyncModal" aria-label="關閉">✕</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="sync-section">
+            <div class="sync-section-head">
+              <div class="sub-label" style="margin:0">最近遠端抓取紀錄（GitHub Actions）</div>
+              <button id="btnCheckSyncRuns" type="button" class="btn btn-ghost btn-xs">重整狀態</button>
+            </div>
+            <div id="syncRunsList" class="sync-runs-list">
+              <div class="card-subtitle">正在讀取最新更新紀錄...</div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="sync-section">
+            <div class="sub-label">方式一：網頁內直接一鍵觸發更新（免跳轉頁面）</div>
+            <p class="form-hint" style="margin-bottom:10px">
+              填入僅儲存在你本機瀏覽器的 GitHub Fine-Grained Token（權限只需勾選
+              <code>daily-finance-hub</code> 的 <strong>Actions: Read and write</strong>），即可直接從本網頁觸發即時抓取與自動重載。
+              <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">建立 Token ↗</a>
+            </p>
+            <div class="inline-form" style="margin-bottom:10px">
+              <input id="ghTokenInput" type="password" placeholder="貼上 github_pat_...（僅存於此瀏覽器）" autocomplete="off" />
+              <button id="btnSaveGhToken" type="button" class="btn btn-secondary btn-xs">記住</button>
+              <button id="btnClearGhToken" type="button" class="btn btn-ghost btn-xs">清除</button>
+            </div>
+            <button id="btnDispatchWorkflow" type="button" class="btn btn-primary btn-sm" style="width:100%">
+              立即抓取所有資料來源並更新網站
+            </button>
+            <div id="syncProgressBox" class="sync-progress hidden"></div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="sync-section">
+            <div class="sub-label">方式二：免 Token 直接開啟 GitHub 操作</div>
+            <div class="btn-stack">
+              <a
+                href="https://github.com/chaolinlee/daily-finance-hub/actions/workflows/daily-update.yml"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+                style="text-decoration:none"
+              >
+                前往 GitHub Actions 按「Run workflow」立即抓取 ↗
+              </a>
+              <a
+                href="https://github.com/chaolinlee/daily-finance-hub/edit/main/src/config.js"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+                style="text-decoration:none"
+              >
+                在 GitHub 編輯追蹤股票與 RSS 新聞來源 (src/config.js) ↗
+              </a>
+              <button id="btnReloadSnapshotNow" type="button" class="btn btn-ghost btn-sm">
+                重新載入目前最新發布快照
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
