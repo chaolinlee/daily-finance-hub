@@ -1,0 +1,73 @@
+name: Daily Finance Update & Deploy Pages
+
+on:
+  schedule:
+    # 台灣時間 (UTC+8) 每日三次自動更新：
+    # 早上 08:30 (UTC 00:30) — 台股開盤前晨報
+    - cron: '30 0 * * *'
+    # 中午 13:30 (UTC 05:30) — 台股收盤後午報
+    - cron: '30 5 * * *'
+    # 晚上 22:00 (UTC 14:00) — 美股開盤與晚間匯總
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'reports/**'
+      - 'data/briefings/**'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: finpulse-pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Fetch live financial data & build static site
+        run: npm run build:static
+
+      - name: Commit daily Markdown reports and archive snapshots
+        run: |
+          git config user.name "FinPulse Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/ data/briefings/
+          if ! git diff --cached --quiet; then
+            TIMESTAMP=$(TZ='Asia/Taipei' date '+%Y-%m-%d %H:%M')
+            git commit -m "chore(data): update daily finance briefing (${TIMESTAMP} UTC+8) [skip ci]"
+            git push
+          else
+            echo "No archive changes to commit."
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

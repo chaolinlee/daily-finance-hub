@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark" data-color-scheme="tw">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinPulse 每日財經情報站 — 即時抓取與智慧匯總</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M3 17L9 11L13 15L21 7"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M15 7H21V13"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <div class="brand-title">FinPulse</div>
+              <div class="brand-sub">每日財經抓取與智慧匯總</div>
+            </div>
+          </div>
+
+          <div class="status-cluster">
+            <span id="modeBadge" class="status-pill status-loading">載入中...</span>
+            <span id="lastUpdated" class="updated-time">尚未更新</span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="btnColorScheme" class="btn btn-ghost btn-sm" title="切換漲跌配色慣例">
+            <span id="colorSchemeLabel">紅漲綠跌</span>
+          </button>
+          <button id="btnTheme" class="btn btn-ghost btn-sm" title="切換深淺色主題">
+            <span id="themeLabel">深色</span>
+          </button>
+          <button id="btnSettings" class="btn btn-ghost btn-sm" title="排程與 AI 設定">
+            設定
+          </button>
+          <button id="btnRefresh" class="btn btn-primary btn-sm">
+            <svg class="icon-spin-target" width="15" height="15" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M21 12a9 9 0 1 1-2.64-6.36M21 4v5h-5"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>立即抓取更新</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Live Benchmark Ticker Strip -->
+      <section class="ticker-strip" aria-label="重點指數快報">
+        <div id="tickerStripInner" class="ticker-strip-inner"></div>
+      </section>
+
+      <!-- Warning Banner (if demo mode or partial error) -->
+      <div id="warningBanner" class="warning-banner hidden">
+        <span id="warningText"></span>
+        <button id="btnRetryLive" class="btn btn-xs btn-ghost">重試即時抓取</button>
+      </div>
+
+      <!-- Main Navigation Tabs -->
+      <nav class="nav-tabs" aria-label="主要功能頁籤">
+        <button class="nav-tab active" data-view="overview">
+          總覽儀表板
+        </button>
+        <button class="nav-tab" data-view="news">
+          財經新聞聚合 <span id="navNewsCount" class="tab-badge">0</span>
+        </button>
+        <button class="nav-tab" data-view="briefing">
+          每日匯總工作室 <span id="navArchiveCount" class="tab-badge">0</span>
+        </button>
+        <button class="nav-tab" data-view="sources">
+          追蹤標的與來源
+        </button>
+      </nav>
+
+      <!-- Main Content Views -->
+      <main class="main-content">
+        <!-- VIEW 1: OVERVIEW -->
+        <section id="view-overview" class="view-section active">
+          <!-- Hero Briefing + Sentiment Grid -->
+          <div class="hero-grid">
+            <article class="card hero-brief-card">
+              <div class="card-header">
+                <div>
+                  <span class="eyebrow">DAILY FINANCIAL BRIEFING</span>
+                  <h1 id="heroHeadline" class="hero-headline">正在抓取並匯總今日財經資訊...</h1>
+                </div>
+                <div class="hero-actions">
+                  <button id="btnQuickCopyMd" class="btn btn-secondary btn-xs">複製 Markdown</button>
+                  <button id="btnGoBriefing" class="btn btn-primary btn-xs">開啟完整晨報</button>
+                </div>
+              </div>
+
+              <ul id="heroTakeaways" class="takeaway-list"></ul>
+
+              <div class="movers-grid">
+                <div class="movers-col">
+                  <div class="movers-title">今日強勢領漲</div>
+                  <div id="topGainersList" class="movers-list"></div>
+                </div>
+                <div class="movers-col">
+                  <div class="movers-title">今日相對弱勢</div>
+                  <div id="topLosersList" class="movers-list"></div>
+                </div>
+              </div>
+            </article>
+
+            <aside class="card sentiment-card">
+              <div class="card-header">
+                <div>
+                  <span class="eyebrow">MARKET PULSE</span>
+                  <h2 class="card-title">綜合市場情緒指數</h2>
+                </div>
+                <span id="sentimentPill" class="pill">—</span>
+              </div>
+              <div id="sentimentGauge" class="gauge-wrap"></div>
+              <div id="sentimentMetrics" class="sentiment-metrics"></div>
+              <div class="topic-heat-block">
+                <div class="sub-label">今日新聞熱度主軸</div>
+                <div id="topicHeatBars" class="topic-heat-bars"></div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Market Watchlist Grid -->
+          <section class="card section-card">
+            <div class="card-header wrap-header">
+              <div class="header-left-group">
+                <h2 class="card-title">即時市場行情</h2>
+                <div class="seg-control" id="marketCategoryFilter">
+                  <button class="seg-btn active" data-cat="all">全部</button>
+                  <button class="seg-btn" data-cat="tw">台股</button>
+                  <button class="seg-btn" data-cat="us">美股</button>
+                  <button class="seg-btn" data-cat="macro">總經大宗</button>
+                  <button class="seg-btn" data-cat="crypto">加密資產</button>
+                </div>
+              </div>
+              <button id="btnOpenAddTicker" class="btn btn-secondary btn-xs">+ 新增追蹤標的</button>
+            </div>
+
+            <div id="quotesGrid" class="quotes-grid"></div>
+          </section>
+
+          <!-- Latest Headlines Preview -->
+          <section class="card section-card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">最新財經焦點快訊</h2>
+                <p class="card-subtitle">點擊星號可將新聞釘選至「每日匯總報告」</p>
+              </div>
+              <button id="btnViewAllNews" class="btn btn-ghost btn-xs">查看全部新聞 →</button>
+            </div>
+            <div id="overviewNewsList" class="news-grid"></div>
+          </section>
+        </section>
+
+        <!-- VIEW 2: NEWS INTELLIGENCE -->
+        <section id="view-news" class="view-section">
+          <div class="card section-card">
+            <div class="news-toolbar">
+              <div class="search-box">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                  <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input id="newsSearchInput" type="search" placeholder="搜尋新聞標題、關鍵字、標的（例：台積電、Fed、AI）..." />
+              </div>
+
+              <div class="seg-control" id="newsSentimentFilter">
+                <button class="seg-btn active" data-sent="all">全部情緒</button>
+                <button class="seg-btn" data-sent="bullish">偏多利多</button>
+                <button class="seg-btn" data-sent="bearish">偏空利空</button>
+                <button class="seg-btn" data-sent="neutral">中性</button>
+                <button class="seg-btn" data-sent="bookmarked">已釘選 ★</button>
+              </div>
+            </div>
+
+            <div id="newsTopicPills" class="topic-filter-row"></div>
+            <div id="newsSourceStatusBar" class="source-health-bar"></div>
+          </div>
+
+          <div id="fullNewsList" class="news-list-full"></div>
+        </section>
+
+        <!-- VIEW 3: DAILY BRIEFING STUDIO -->
+        <section id="view-briefing" class="view-section">
+          <div class="studio-grid">
+            <!-- Left Controls & Notes -->
+            <aside class="studio-sidebar">
+              <div class="card">
+                <h2 class="card-title">匯總客製化設定</h2>
+                <p class="card-subtitle">輸入特定關鍵字，系統將自動為你建立專題追蹤段落。</p>
+                <div class="form-group">
+                  <label for="focusKeywordInput">專題關鍵字聚焦（選填）</label>
+                  <input id="focusKeywordInput" type="text" placeholder="例：AI、半導體、降息、台積電" />
+                </div>
+                <div class="btn-stack">
+                  <button id="btnRegenerateBrief" class="btn btn-primary btn-sm">重新生成匯總</button>
+                  <button id="btnSaveArchive" class="btn btn-secondary btn-sm">儲存至歷史日報</button>
+                  <button id="btnAiEnhance" class="btn btn-accent btn-sm">AI 深度財經點評</button>
+                </div>
+                <div class="divider"></div>
+                <div class="sub-label">匯出與分享</div>
+                <div class="btn-row">
+                  <button id="btnCopyMarkdown" class="btn btn-ghost btn-xs">複製 MD</button>
+                  <button id="btnDownloadMd" class="btn btn-ghost btn-xs">下載 .md</button>
+                  <button id="btnDownloadJson" class="btn btn-ghost btn-xs">下載 .json</button>
+                </div>
+              </div>
+
+              <div class="card">
+                <h2 class="card-title">個人財經觀察筆記</h2>
+                <p class="card-subtitle">加入的筆記會自動併入每日匯總報告。</p>
+                <form id="noteForm" class="inline-form">
+                  <input id="noteInput" type="text" placeholder="記錄今日觀察或交易備忘..." required />
+                  <button type="submit" class="btn btn-secondary btn-xs">加入</button>
+                </form>
+                <ul id="notesList" class="notes-list"></ul>
+              </div>
+
+              <div class="card">
+                <h2 class="card-title">歷史日報存檔</h2>
+                <div id="archivesList" class="archives-list"></div>
+              </div>
+            </aside>
+
+            <!-- Main Briefing Preview -->
+            <article class="card studio-main">
+              <div class="card-header wrap-header">
+                <div>
+                  <span class="eyebrow" id="briefingMetaLabel">TODAY'S EXECUTIVE DIGEST</span>
+                  <h2 id="briefingTitle" class="card-title">每日財經匯總報告</h2>
+                </div>
+                <div class="seg-control" id="briefingViewMode">
+                  <button class="seg-btn active" data-mode="rendered">結構化閱讀</button>
+                  <button class="seg-btn" data-mode="markdown">Markdown 原始碼</button>
+                </div>
+              </div>
+
+              <div id="briefingRendered" class="briefing-rendered"></div>
+              <pre id="briefingMarkdown" class="briefing-markdown hidden"></pre>
+            </article>
+          </div>
+        </section>
+
+        <!-- VIEW 4: WATCHLIST & SOURCES MANAGER -->
+        <section id="view-sources" class="view-section">
+          <div class="two-col-grid">
+            <section class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">自訂行情追蹤標的</h2>
+                  <p class="card-subtitle">支援 Yahoo Finance 代號（台股請加 .TW 或 .TWO，指數以 ^ 開頭）</p>
+                </div>
+              </div>
+
+              <form id="addTickerForm" class="form-grid">
+                <input id="tickerSymbolInput" type="text" placeholder="代號（例：2303.TW、AMZN）" required />
+                <input id="tickerNameInput" type="text" placeholder="顯示名稱（例：聯電）" required />
+                <select id="tickerCatSelect">
+                  <option value="tw">台股</option>
+                  <option value="us">美股</option>
+                  <option value="macro">總經/大宗</option>
+                  <option value="crypto">加密資產</option>
+                </select>
+                <button type="submit" class="btn btn-primary btn-sm">新增並抓取</button>
+              </form>
+
+              <div id="watchlistManagerList" class="manager-list"></div>
+            </section>
+
+            <section class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">RSS 財經新聞來源管理</h2>
+                  <p class="card-subtitle">自由開關或新增你常用的 RSS / Atom 財經資訊來源</p>
+                </div>
+              </div>
+
+              <form id="addSourceForm" class="form-grid">
+                <input id="sourceNameInput" type="text" placeholder="來源名稱（例：財訊快報）" required />
+                <input id="sourceUrlInput" type="url" placeholder="https://example.com/rss.xml" required />
+                <select id="sourceLangSelect">
+                  <option value="zh-TW">繁體中文</option>
+                  <option value="en">English</option>
+                </select>
+                <button type="submit" class="btn btn-primary btn-sm">新增來源</button>
+              </form>
+
+              <div id="sourcesManagerList" class="manager-list"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Ticker Chart Detail Modal -->
+    <div id="tickerModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTickerTitle">
+      <div class="modal-backdrop" data-close-modal="tickerModal"></div>
+      <div class="modal-dialog modal-lg">
+        <div class="modal-header">
+          <div>
+            <div class="modal-title-row">
+              <h2 id="modalTickerTitle">—</h2>
+              <span id="modalTickerSymbol" class="code-badge">—</span>
+            </div>
+            <div id="modalTickerPriceRow" class="modal-price-row"></div>
+          </div>
+          <button class="icon-close" data-close-modal="tickerModal" aria-label="關閉">✕</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="chart-toolbar">
+            <div class="seg-control" id="chartRangeControls">
+              <button class="seg-btn" data-range="5d">5日</button>
+              <button class="seg-btn active" data-range="1mo">1個月</button>
+              <button class="seg-btn" data-range="3mo">3個月</button>
+              <button class="seg-btn" data-range="6mo">6個月</button>
+              <button class="seg-btn" data-range="1y">1年</button>
+            </div>
+            <div id="chartHoverReadout" class="chart-readout">滑鼠移動至走勢圖檢視每日收盤價</div>
+          </div>
+
+          <div id="detailChartContainer" class="detail-chart-wrap"></div>
+          <div id="modalTickerStats" class="stats-grid"></div>
+
+          <div class="related-news-section">
+            <div class="sub-label">相關即時財經新聞</div>
+            <div id="modalRelatedNews" class="related-news-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-backdrop" data-close-modal="settingsModal"></div>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h2 id="settingsTitle">系統排程與 AI 摘要設定</h2>
+          <button class="icon-close" data-close-modal="settingsModal" aria-label="關閉">✕</button>
+        </div>
+        <form id="settingsForm" class="modal-body settings-form">
+          <div class="form-group">
+            <label for="settingAutoRefresh">自動背景抓取頻率（分鐘，設 0 為關閉）</label>
+            <input id="settingAutoRefresh" type="number" min="0" max="1440" step="5" value="30" />
+            <small id="nextScheduleHint" class="form-hint"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="settingColorScheme">漲跌顏色慣例</label>
+            <select id="settingColorScheme">
+              <option value="tw">台股 / 亞洲慣例（紅漲綠跌）</option>
+              <option value="us">美股 / 國際慣例（綠漲紅跌）</option>
+            </select>
+          </div>
+
+          <div class="divider"></div>
+          <div class="sub-label">可選 AI 深度財經點評整合</div>
+          <p class="form-hint">不填寫金鑰亦可完整使用內建智慧匯總引擎；填寫後可啟用 LLM 深度點評。</p>
+
+          <div class="form-group">
+            <label for="settingAiProvider">AI 服務供應商</label>
+            <select id="settingAiProvider">
+              <option value="none">停用（僅使用內建匯總引擎）</option>
+              <option value="gemini">Google Gemini API</option>
+              <option value="openai">OpenAI / 相容 API</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="settingAiModel">模型名稱</label>
+            <input id="settingAiModel" type="text" placeholder="gemini-2.5-flash 或 gpt-4o-mini" />
+          </div>
+
+          <div class="form-group">
+            <label for="settingAiBaseUrl">OpenAI 相容端點 URL（僅 OpenAI 模式使用）</label>
+            <input id="settingAiBaseUrl" type="url" placeholder="https://api.openai.com/v1" />
+          </div>
+
+          <div class="form-group">
+            <label for="settingAiApiKey">API Key（僅存於本機 data/store.json）</label>
+            <input id="settingAiApiKey" type="password" placeholder="貼上 API Key..." />
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost btn-sm" data-close-modal="settingsModal">取消</button>
+            <button type="submit" class="btn btn-primary btn-sm">儲存設定</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
