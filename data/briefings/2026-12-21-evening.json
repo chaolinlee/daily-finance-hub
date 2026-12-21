@@ -1,0 +1,599 @@
+{
+  "id": "2026-12-21-evening",
+  "dateKey": "2026-12-21",
+  "generatedAt": "2026-12-21T13:22:52.277Z",
+  "taipeiTime": "2026/12/21 21:22",
+  "mode": "live",
+  "headline": "[美股晚報] 台股走揚 +2.82%、美股標普收紅 +1.46%，焦點聚焦「美股市場」",
+  "sentiment": {
+    "score": 84,
+    "label": "偏多樂觀",
+    "tone": "bullish",
+    "breakdown": {
+      "upCount": 13,
+      "downCount": 1,
+      "flatCount": 0,
+      "avgEquityChange": 2.26,
+      "vixPrice": 17.3,
+      "bullNews": 26,
+      "bearNews": 4,
+      "neutralNews": 50
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 39,520.69 點（+2.82%）；台積電報 2,195.00 元（+3.29%）；追蹤標的中以 聯發科（+5.51%）表現最突出。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,301.33（+1.46%），NASDAQ +1.92%，費城半導體 +0.14%，焦點強勢股為 Microsoft（+2.95%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 33.04（-0.19%）；美債10年殖利率 4.98%；VIX 恐慌指數 17.30（-0.52%）；黃金 3,664.00；WTI原油 81.18；BTC 44,975 美元（-3.08%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（41 則）、半導體與AI（32 則）、台股焦點（27 則）；語意統計偏多 26 則、偏空 4 則、中性 50 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "2454.TW",
+      "name": "聯發科",
+      "price": 3830,
+      "changePercent": 5.5096418732782375,
+      "category": "tw"
+    },
+    {
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "price": 93.15,
+      "changePercent": 3.5000000000000067,
+      "category": "tw"
+    },
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2195,
+      "changePercent": 3.294117647058824,
+      "category": "tw"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "price": 452.15,
+      "changePercent": 2.9485399437703856,
+      "category": "us"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1482.42,
+      "changePercent": -3.748803080295819,
+      "category": "crypto"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 44974.74,
+      "changePercent": -3.0848985102718727,
+      "category": "crypto"
+    },
+    {
+      "symbol": "TSM",
+      "name": "台積電 ADR",
+      "price": 355.06,
+      "changePercent": -0.5629168742794086,
+      "category": "us"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "黃金期貨",
+      "price": 3664,
+      "changePercent": -0.37793041444364095,
+      "category": "macro"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "美股市場",
+      "count": 41,
+      "bullish": 11,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "99a38b9c6c76",
+          "title": "Stock Market Today: Tech Stocks Look Poised to Extend Rally — Live Updates",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5\" target=\"_...",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "WSJ",
+          "lang": "en",
+          "publishedAt": "2026-12-21T13:05:00.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "13202842f69f",
+          "title": "放空被罵爆！陳嘉偉YouTube遭檢舉下架 本人嗆：收掉了台股不會跌嗎？",
+          "summary": "台股今強勢反彈逾千點，分析師陳嘉偉指出量能不足反成絕佳布空點，公開放空盟立、所羅門、啟碁及南亞科等個股清單。他示警美股那斯達克恐現死亡交叉，台股趨勢已轉空，建議關注紡織股。針對個人YouTube頻道遭",
+          "link": "https://tw.news.yahoo.com/%E6%94%BE%E7%A9%BA%E8%A2%AB%E7%BD%B5%E7%88%86-%E9%99%B3%E5%98%89%E5%81%89youtube%E9%81%AD%E6%AA%A2%E8%88%89%E4%B8%8B%E6%9E%B6-%E6%9C%AC%E4%BA%BA%E5%97%86-%E6%94%B6%E6%8E%89%E4%BA%86%E5%8F%B0%E8%82%A1%E4%B8%8D%E6%9C%83%E8%B7%8C%E5%97%8E-124700446.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:47:00.000Z",
+          "topics": [
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "785d7a9fbfda",
+          "title": "美股科技股反彈帶動台股大漲逾千點 半導體金融資安族群表現強勢",
+          "summary": "法人分析，受上週五美股科技股反彈帶動，台股21日開高走高，終場上漲1,083.31點、漲幅2.82%，收在39,520.69點，成功收復月線，成交值約7,249億元。電子權值股領軍反彈，半導體、金融、",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2%E9%80%BE%E5%8D%83%E9%BB%9E-%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%87%91%E8%9E%8D%E8%B3%87%E5%AE%89%E6%97%8F%E7%BE%A4%E8%A1%A8%E7%8F%BE%E5%BC%B7%E5%8B%A2-123501092.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:35:01.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": []
+        },
+        {
+          "id": "7baa63e33981",
+          "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+          "summary": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
+          "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T12:24:00.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "半導體與AI",
+      "count": 32,
+      "bullish": 10,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "5d930b1daa16",
+          "title": "認了存貨飆高戰戰兢兢！施崇棠認同馬斯克 揭華碩「這祕密武器」將登場",
+          "summary": "華碩董事長施崇棠指出，面對AI算力需求暴衝帶動的缺貨與漲價挑戰，公司存貨雖達歷史高點，但將打造供應鏈韌性應戰。華碩將聚焦次世代AI PC、ROG電競與商用電腦進行產品創新，並全面布局各大晶片平台。此外",
+          "link": "https://tw.news.yahoo.com/%E8%AA%8D%E4%BA%86%E5%AD%98%E8%B2%A8%E9%A3%86%E9%AB%98%E6%88%B0%E6%88%B0%E5%85%A2%E5%85%A2-%E6%96%BD%E5%B4%87%E6%A3%A0%E8%AA%8D%E5%90%8C%E9%A6%AC%E6%96%AF%E5%85%8B-%E6%8F%AD%E8%8F%AF%E7%A2%A9-%E9%80%99%E7%A5%95%E5%AF%86%E6%AD%A6%E5%99%A8-%E5%B0%87%E7%99%BB%E5%A0%B4-130500198.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T13:05:00.000Z",
+          "topics": [
+            "半導體與AI"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "ff816d56678d",
+          "title": "比郭哲榮看更高！周代運喊「台股7萬點」台積電扛一半 再等這5檔發威：是能算的數學題",
+          "summary": "[FTNN新聞網]記者吳峻光／綜合報導台股近日上演大反攻行情，加權指數今（21）日大漲千點，摩爾投顧投資長郭哲榮頻頻喊出台股明年上看6萬點，現在有專家看得更...",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AF%94%E9%83%AD%E5%93%B2%E6%A6%AE%E7%9C%8B%E6%9B%B4%E9%AB%98-%E5%91%A8%E4%BB%A3%E9%81%8B%E5%96%8A-%E5%8F%B0%E8%82%A17%E8%90%AC%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%89%9B-%E5%8D%8A-125200910.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:52:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "7dbdaebd01a9",
+          "title": "台股暴漲1083點 收復月線連4紅",
+          "summary": "記者陳建興∕台北報導 延續反彈走勢，台股二十一日在台積電等電子權值股走揚帶動下，開高…",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E6%BC%B21083%E9%BB%9E-%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A%E9%80%A34%E7%B4%85-123859309.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:38:59.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "785d7a9fbfda",
+          "title": "美股科技股反彈帶動台股大漲逾千點 半導體金融資安族群表現強勢",
+          "summary": "法人分析，受上週五美股科技股反彈帶動，台股21日開高走高，終場上漲1,083.31點、漲幅2.82%，收在39,520.69點，成功收復月線，成交值約7,249億元。電子權值股領軍反彈，半導體、金融、",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2%E9%80%BE%E5%8D%83%E9%BB%9E-%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%87%91%E8%9E%8D%E8%B3%87%E5%AE%89%E6%97%8F%E7%BE%A4%E8%A1%A8%E7%8F%BE%E5%BC%B7%E5%8B%A2-123501092.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:35:01.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 27,
+      "bullish": 20,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "ff816d56678d",
+          "title": "比郭哲榮看更高！周代運喊「台股7萬點」台積電扛一半 再等這5檔發威：是能算的數學題",
+          "summary": "[FTNN新聞網]記者吳峻光／綜合報導台股近日上演大反攻行情，加權指數今（21）日大漲千點，摩爾投顧投資長郭哲榮頻頻喊出台股明年上看6萬點，現在有專家看得更...",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AF%94%E9%83%AD%E5%93%B2%E6%A6%AE%E7%9C%8B%E6%9B%B4%E9%AB%98-%E5%91%A8%E4%BB%A3%E9%81%8B%E5%96%8A-%E5%8F%B0%E8%82%A17%E8%90%AC%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%89%9B-%E5%8D%8A-125200910.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:52:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "13202842f69f",
+          "title": "放空被罵爆！陳嘉偉YouTube遭檢舉下架 本人嗆：收掉了台股不會跌嗎？",
+          "summary": "台股今強勢反彈逾千點，分析師陳嘉偉指出量能不足反成絕佳布空點，公開放空盟立、所羅門、啟碁及南亞科等個股清單。他示警美股那斯達克恐現死亡交叉，台股趨勢已轉空，建議關注紡織股。針對個人YouTube頻道遭",
+          "link": "https://tw.news.yahoo.com/%E6%94%BE%E7%A9%BA%E8%A2%AB%E7%BD%B5%E7%88%86-%E9%99%B3%E5%98%89%E5%81%89youtube%E9%81%AD%E6%AA%A2%E8%88%89%E4%B8%8B%E6%9E%B6-%E6%9C%AC%E4%BA%BA%E5%97%86-%E6%94%B6%E6%8E%89%E4%BA%86%E5%8F%B0%E8%82%A1%E4%B8%8D%E6%9C%83%E8%B7%8C%E5%97%8E-124700446.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:47:00.000Z",
+          "topics": [
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "7dbdaebd01a9",
+          "title": "台股暴漲1083點 收復月線連4紅",
+          "summary": "記者陳建興∕台北報導 延續反彈走勢，台股二十一日在台積電等電子權值股走揚帶動下，開高…",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E6%BC%B21083%E9%BB%9E-%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A%E9%80%A34%E7%B4%85-123859309.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:38:59.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "785d7a9fbfda",
+          "title": "美股科技股反彈帶動台股大漲逾千點 半導體金融資安族群表現強勢",
+          "summary": "法人分析，受上週五美股科技股反彈帶動，台股21日開高走高，終場上漲1,083.31點、漲幅2.82%，收在39,520.69點，成功收復月線，成交值約7,249億元。電子權值股領軍反彈，半導體、金融、",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2%E9%80%BE%E5%8D%83%E9%BB%9E-%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%87%91%E8%9E%8D%E8%B3%87%E5%AE%89%E6%97%8F%E7%BE%A4%E8%A1%A8%E7%8F%BE%E5%BC%B7%E5%8B%A2-123501092.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:35:01.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 11,
+      "bullish": 4,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "ee2503d12a5a",
+          "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+          "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
+          "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T13:04:00.000Z",
+          "topics": [
+            "匯率與債市"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "adc621b02c41",
+          "title": "美監管傳擱置銀行流動性改革 憂衝擊美債需求",
+          "summary": "火報記者 余晏蓉／報導 美國銀行監管機構傳出擱置矽谷銀行倒閉後推動的流動性新規改革，恐衝擊大型銀行鬆綁期待。 …",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E7%9B%A3%E7%AE%A1%E5%82%B3%E6%93%B1%E7%BD%AE%E9%8A%80%E8%A1%8C%E6%B5%81%E5%8B%95%E6%80%A7%E6%94%B9%E9%9D%A9-%E6%86%82%E8%A1%9D%E6%93%8A%E7%BE%8E%E5%82%B5%E9%9C%80%E6%B1%82-122143408.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T12:21:43.000Z",
+          "topics": [
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "036a8f3e796b",
+          "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZ...",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "Bloomberg.com",
+          "lang": "en",
+          "publishedAt": "2026-12-21T12:06:21.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "7b351d1c0d3d",
+          "title": "國票金法說》美升息＋台股熱 明年股利恐現12年來最大轉變",
+          "summary": "美國聯準會本月升息1碼（0.25個百分點），國內金融業FVOCI項下美元債券因為未實現評價損失，有提列特別盈餘公積的壓力；另外，台股今年火熱，證券公司因為業務量大增，資本適足率承受壓力，亦受主管機關關",
+          "link": "https://tw.news.yahoo.com/%E5%9C%8B%E7%A5%A8%E9%87%91%E6%B3%95%E8%AA%AA-%E7%BE%8E%E5%8D%87%E6%81%AF-%E5%8F%B0%E8%82%A1%E7%86%B1-%E6%98%8E%E5%B9%B4%E8%82%A1%E5%88%A9%E6%81%90%E7%8F%BE12%E5%B9%B4%E4%BE%86%E6%9C%80%E5%A4%A7%E8%BD%89%E8%AE%8A-113544746.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T11:35:44.000Z",
+          "topics": [
+            "台股焦點",
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "企業財報",
+      "count": 5,
+      "bullish": 1,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "b5613691af47",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T12:15:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "779f6ccf537e",
+          "title": "華爾街日報：輝達靠東南亞業者大賺中國算力商機",
+          "summary": "（中央社華盛頓21日綜合外電報導）輝達原本在東南亞市場業績平平，但轉而向替中國提供遠程算力的客戶銷售晶片後，這門生意變得獲利豐厚，而這些客戶與中國的關聯幾乎不加掩飾。",
+          "link": "https://tw.news.yahoo.com/%E8%8F%AF%E7%88%BE%E8%A1%97%E6%97%A5%E5%A0%B1-%E8%BC%9D%E9%81%94%E9%9D%A0%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%A5%AD%E8%80%85%E5%A4%A7%E8%B3%BA%E4%B8%AD%E5%9C%8B%E7%AE%97%E5%8A%9B%E5%95%86%E6%A9%9F-105220615.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T10:52:20.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "65ccca58222f",
+          "title": "台股11月挫跌4092點 全體證券商獲利14億元、月減逾8成",
+          "summary": "（中央社記者曾仁凱台北2026年12月21日電）台股11月劇烈震盪，最低殺落35442.41點，11月底集中市場指數以41119.55點作收，單月下挫4092.28點。根據台灣證券交易所統計，11月全",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A111%E6%9C%88%E6%8C%AB%E8%B7%8C4092%E9%BB%9E-%E5%85%A8%E9%AB%94%E8%AD%89%E5%88%B8%E5%95%86%E7%8D%B2%E5%88%A914%E5%84%84%E5%85%83-%E6%9C%88%E6%B8%9B%E9%80%BE8%E6%88%90-104243481.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T10:42:43.000Z",
+          "topics": [
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "99cfd4b66479",
+          "title": "網路泡沫時代罕見背離再現！法興警告：AI狂潮掩蓋美股真實波動 2027下半年恐迎波動高峰",
+          "summary": "法興指AI投資熱潮製造美股波動假象，2024年起的長波動週期未終，預估2027年下半年見頂。 目前美股個股波動率與獲利基本面脫節，科技與能源分化、相關性回升，若風險切換恐引發跨產業同步下跌。 法興稱2",
+          "link": "https://tw.stock.yahoo.com/news/%E7%B6%B2%E8%B7%AF%E6%B3%A1%E6%B2%AB%E6%99%82%E4%BB%A3%E7%BD%95%E8%A6%8B%E8%83%8C%E9%9B%A2%E5%86%8D%E7%8F%BE-%E6%B3%95%E8%88%88%E8%AD%A6%E5%91%8A-ai%E7%8B%82%E6%BD%AE%E6%8E%A9%E8%93%8B%E7%BE%8E%E8%82%A1%E7%9C%9F%E5%AF%A6%E6%B3%A2%E5%8B%95-2027%E4%B8%8B%E5%8D%8A%E5%B9%B4%E6%81%90%E8%BF%8E%E6%B3%A2%E5%8B%95%E9%AB%98%E5%B3%B0-100005715.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-21T10:00:05.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "企業財報"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "全球市場",
+      "count": 4,
+      "bullish": 0,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "4809edf4ac80",
+          "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
+          "summary": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities.",
+          "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "4718b0985066",
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T11:15:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "437d1477ae41",
+          "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+          "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+          "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T10:15:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "bd950be2abd6",
+          "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+          "summary": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appeared at the home.",
+          "link": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-21T10:03:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-21 · 美股晚報 (22:00))\n\n> **產出時間**：2026/12/21 21:22 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：84/100（偏多樂觀）\n\n## 一、今日核心摘要\n**台股走揚 +2.82%、美股標普收紅 +1.46%，焦點聚焦「美股市場」**\n\n- **台股動向**：加權指數報 39,520.69 點（+2.82%）；台積電報 2,195.00 元（+3.29%）；追蹤標的中以 聯發科（+5.51%）表現最突出。\n- **美股與科技**：S&P 500 報 7,301.33（+1.46%），NASDAQ +1.92%，費城半導體 +0.14%，焦點強勢股為 Microsoft（+2.95%）。\n- **總經匯率與大宗**：美元/台幣 33.04（-0.19%）；美債10年殖利率 4.98%；VIX 恐慌指數 17.30（-0.52%）；黃金 3,664.00；WTI原油 81.18；BTC 44,975 美元（-3.08%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（41 則）、半導體與AI（32 則）、台股焦點（27 則）；語意統計偏多 26 則、偏空 4 則、中性 50 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 39,520.69 | +2.82% | 台股 | 2026/12/21 13:33 |\n| 台積電 | `2330.TW` | 2,195.00 | +3.29% | 台股 | 2026/12/21 13:30 |\n| 鴻海 | `2317.TW` | 228.00 | +2.47% | 台股 | 2026/12/21 13:30 |\n| 聯發科 | `2454.TW` | 3,830.00 | +5.51% | 台股 | 2026/12/21 13:30 |\n| 廣達 | `2382.TW` | 285.50 | +1.60% | 台股 | 2026/12/21 13:30 |\n| 元大台灣50 | `0050.TW` | 93.15 | +3.50% | 台股 | 2026/12/21 13:30 |\n| S&P 500 | `^GSPC` | 7,301.33 | +1.46% | 美股 | 2026/12/19 05:40 |\n| NASDAQ | `^IXIC` | 24,888.18 | +1.92% | 美股 | 2026/12/19 06:15 |\n| 道瓊工業 | `^DJI` | 49,574.63 | +1.23% | 美股 | 2026/12/19 05:40 |\n| 費城半導體 | `^SOX` | 10,194.41 | +0.14% | 美股 | 2026/12/19 06:15 |\n| NVIDIA | `NVDA` | 141.22 | +2.50% | 美股 | 2026/12/19 05:00 |\n| Apple | `AAPL` | 337.76 | +2.75% | 美股 | 2026/12/19 05:00 |\n| Microsoft | `MSFT` | 452.15 | +2.95% | 美股 | 2026/12/19 05:00 |\n| 台積電 ADR | `TSM` | 355.06 | -0.56% | 美股 | 2026/12/19 05:00 |\n| 美元 / 台幣 | `TWD=X` | 33.04 | -0.19% | 總經/大宗 | 2026/12/21 21:22 |\n| 美元指數 DXY | `DX-Y.NYB` | 106.14 | -0.14% | 總經/大宗 | 2026/12/21 21:12 |\n| 美債10年殖利率 | `^TNX` | 4.98 | +0.16% | 總經/大宗 | 2026/12/19 03:59 |\n| VIX 恐慌指數 | `^VIX` | 17.30 | -0.52% | 總經/大宗 | 2026/12/21 21:07 |\n| 黃金期貨 | `GC=F` | 3,664.00 | -0.38% | 總經/大宗 | 2026/12/21 21:12 |\n| WTI 原油 | `CL=F` | 81.18 | -0.09% | 總經/大宗 | 2026/12/21 21:12 |\n| Bitcoin | `BTC-USD` | 44,974.74 | -3.08% | 加密資產 | 2026/12/21 21:22 |\n| Ethereum | `ETH-USD` | 1,482.42 | -3.75% | 加密資產 | 2026/12/21 21:22 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：聯發科 (+5.51%)、元大台灣50 (+3.50%)、台積電 (+3.29%)、Microsoft (+2.95%)\n- **相對弱勢**：Ethereum (-3.75%)、Bitcoin (-3.08%)、台積電 ADR (-0.56%)、黃金期貨 (-0.38%)\n\n## 四、分類新聞焦點匯總\n### 美股市場 (41 則)\n- [利多] [Stock Market Today: Tech Stocks Look Poised to Extend Rally — Live Updates](https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5)（WSJ）\n- [利多] [放空被罵爆！陳嘉偉YouTube遭檢舉下架 本人嗆：收掉了台股不會跌嗎？](https://tw.news.yahoo.com/%E6%94%BE%E7%A9%BA%E8%A2%AB%E7%BD%B5%E7%88%86-%E9%99%B3%E5%98%89%E5%81%89youtube%E9%81%AD%E6%AA%A2%E8%88%89%E4%B8%8B%E6%9E%B6-%E6%9C%AC%E4%BA%BA%E5%97%86-%E6%94%B6%E6%8E%89%E4%BA%86%E5%8F%B0%E8%82%A1%E4%B8%8D%E6%9C%83%E8%B7%8C%E5%97%8E-124700446.html)（Yahoo 奇摩台股）\n- [利多] [美股科技股反彈帶動台股大漲逾千點 半導體金融資安族群表現強勢](https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2%E9%80%BE%E5%8D%83%E9%BB%9E-%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%87%91%E8%9E%8D%E8%B3%87%E5%AE%89%E6%97%8F%E7%BE%A4%E8%A1%A8%E7%8F%BE%E5%BC%B7%E5%8B%A2-123501092.html)（Yahoo 奇摩台股）\n\n### 半導體與AI (32 則)\n- [中性] [認了存貨飆高戰戰兢兢！施崇棠認同馬斯克 揭華碩「這祕密武器」將登場](https://tw.news.yahoo.com/%E8%AA%8D%E4%BA%86%E5%AD%98%E8%B2%A8%E9%A3%86%E9%AB%98%E6%88%B0%E6%88%B0%E5%85%A2%E5%85%A2-%E6%96%BD%E5%B4%87%E6%A3%A0%E8%AA%8D%E5%90%8C%E9%A6%AC%E6%96%AF%E5%85%8B-%E6%8F%AD%E8%8F%AF%E7%A2%A9-%E9%80%99%E7%A5%95%E5%AF%86%E6%AD%A6%E5%99%A8-%E5%B0%87%E7%99%BB%E5%A0%B4-130500198.html)（Yahoo 奇摩國際財經）\n- [利多] [比郭哲榮看更高！周代運喊「台股7萬點」台積電扛一半 再等這5檔發威：是能算的數學題](https://tw.stock.yahoo.com/news/%E6%AF%94%E9%83%AD%E5%93%B2%E6%A6%AE%E7%9C%8B%E6%9B%B4%E9%AB%98-%E5%91%A8%E4%BB%A3%E9%81%8B%E5%96%8A-%E5%8F%B0%E8%82%A17%E8%90%AC%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%89%9B-%E5%8D%8A-125200910.html)（Yahoo 奇摩台股）\n- [利多] [台股暴漲1083點 收復月線連4紅](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E6%BC%B21083%E9%BB%9E-%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A%E9%80%A34%E7%B4%85-123859309.html)（Yahoo 奇摩台股）\n\n### 台股焦點 (27 則)\n- [利多] [比郭哲榮看更高！周代運喊「台股7萬點」台積電扛一半 再等這5檔發威：是能算的數學題](https://tw.stock.yahoo.com/news/%E6%AF%94%E9%83%AD%E5%93%B2%E6%A6%AE%E7%9C%8B%E6%9B%B4%E9%AB%98-%E5%91%A8%E4%BB%A3%E9%81%8B%E5%96%8A-%E5%8F%B0%E8%82%A17%E8%90%AC%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%89%9B-%E5%8D%8A-125200910.html)（Yahoo 奇摩台股）\n- [利多] [放空被罵爆！陳嘉偉YouTube遭檢舉下架 本人嗆：收掉了台股不會跌嗎？](https://tw.news.yahoo.com/%E6%94%BE%E7%A9%BA%E8%A2%AB%E7%BD%B5%E7%88%86-%E9%99%B3%E5%98%89%E5%81%89youtube%E9%81%AD%E6%AA%A2%E8%88%89%E4%B8%8B%E6%9E%B6-%E6%9C%AC%E4%BA%BA%E5%97%86-%E6%94%B6%E6%8E%89%E4%BA%86%E5%8F%B0%E8%82%A1%E4%B8%8D%E6%9C%83%E8%B7%8C%E5%97%8E-124700446.html)（Yahoo 奇摩台股）\n- [利多] [台股暴漲1083點 收復月線連4紅](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E6%BC%B21083%E9%BB%9E-%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A%E9%80%A34%E7%B4%85-123859309.html)（Yahoo 奇摩台股）\n\n### 匯率與債市 (11 則)\n- [利空] [SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize](https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [美監管傳擱置銀行流動性改革 憂衝擊美債需求](https://tw.news.yahoo.com/%E7%BE%8E%E7%9B%A3%E7%AE%A1%E5%82%B3%E6%93%B1%E7%BD%AE%E9%8A%80%E8%A1%8C%E6%B5%81%E5%8B%95%E6%80%A7%E6%94%B9%E9%9D%A9-%E6%86%82%E8%A1%9D%E6%93%8A%E7%BE%8E%E5%82%B5%E9%9C%80%E6%B1%82-122143408.html)（Yahoo 奇摩國際財經）\n- [中性] [Bond Traders Look Beyond Holidays And Expect Testing January](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5)（Bloomberg.com）\n\n### 企業財報 (5 則)\n- [中性] [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [華爾街日報：輝達靠東南亞業者大賺中國算力商機](https://tw.news.yahoo.com/%E8%8F%AF%E7%88%BE%E8%A1%97%E6%97%A5%E5%A0%B1-%E8%BC%9D%E9%81%94%E9%9D%A0%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%A5%AD%E8%80%85%E5%A4%A7%E8%B3%BA%E4%B8%AD%E5%9C%8B%E7%AE%97%E5%8A%9B%E5%95%86%E6%A9%9F-105220615.html)（Yahoo 奇摩國際財經）\n- [中性] [台股11月挫跌4092點 全體證券商獲利14億元、月減逾8成](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A111%E6%9C%88%E6%8C%AB%E8%B7%8C4092%E9%BB%9E-%E5%85%A8%E9%AB%94%E8%AD%89%E5%88%B8%E5%95%86%E7%8D%B2%E5%88%A914%E5%84%84%E5%85%83-%E6%9C%88%E6%B8%9B%E9%80%BE8%E6%88%90-104243481.html)（Yahoo 奇摩台股）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "evening",
+  "sessionLabel": "美股晚報 (22:00)"
+}
