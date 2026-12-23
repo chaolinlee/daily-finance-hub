@@ -1,71 +1,71 @@
-# FinPulse 每日財經匯總報告 (2026-12-23 · 早盤晨報 (08:30))
+# FinPulse 每日財經匯總報告 (2026-12-23 · 台股午報 (13:30))
 
-> **產出時間**：2026/12/23 04:04 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：31/100（保守避險）
+> **產出時間**：2026/12/23 14:23 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：29/100（保守避險）
 
 ## 一、今日核心摘要
-**台股拉回 -2.16%、美股標普承壓 -0.58%，焦點聚焦「美股市場」**
+**台股拉回 -5.69%、美股標普收紅 +0.23%，焦點聚焦「半導體與AI」**
 
-- **台股動向**：加權指數報 38,667.49 點（-2.16%）；台積電報 2,145.00 元（-2.28%）；追蹤標的中以 廣達（+1.96%）表現最突出。
-- **美股與科技**：S&P 500 報 7,306.62（-0.58%），NASDAQ -1.27%，費城半導體 -4.74%，焦點強勢股為 道瓊工業（-0.13%）。
-- **總經匯率與大宗**：美元/台幣 33.09（-0.03%）；美債10年殖利率 5.02%；VIX 恐慌指數 17.61（+3.59%）；黃金 3,612.50；WTI原油 84.45；BTC 45,405 美元（+0.93%）。
-- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（44 則）、半導體與AI（41 則）、台股焦點（24 則）；語意統計偏多 10 則、偏空 14 則、中性 56 則。
+- **台股動向**：加權指數報 37,271.13 點（-5.69%）；台積電報 2,065.00 元（-3.73%）；追蹤標的中以 廣達（+1.05%）表現最突出。
+- **美股與科技**：S&P 500 報 7,318.07（+0.23%），NASDAQ -1.08%，費城半導體 -4.57%，焦點強勢股為 Microsoft（+1.50%）。
+- **總經匯率與大宗**：美元/台幣 33.11（+0.28%）；美債10年殖利率 5.01%；VIX 恐慌指數 17.35（+2.06%）；黃金 3,605.40；WTI原油 83.73；BTC 47,164 美元（+4.85%）。
+- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（47 則）、美股市場（35 則）、台股焦點（27 則）；語意統計偏多 3 則、偏空 22 則、中性 55 則。
 
 ## 二、重點市場行情總覽
 
 | 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |
 | --- | --- | ---: | ---: | --- | --- |
-| 台灣加權指數 | `^TWII` | 38,667.49 | -2.16% | 台股 | 2026/12/22 13:33 |
-| 台積電 | `2330.TW` | 2,145.00 | -2.28% | 台股 | 2026/12/22 13:30 |
-| 鴻海 | `2317.TW` | 225.50 | -1.10% | 台股 | 2026/12/22 13:30 |
-| 聯發科 | `2454.TW` | 3,730.00 | -2.61% | 台股 | 2026/12/22 13:30 |
-| 廣達 | `2382.TW` | 286.50 | +1.96% | 台股 | 2026/12/22 13:30 |
-| 元大台灣50 | `0050.TW` | 90.45 | +0.56% | 台股 | 2026/12/22 13:30 |
-| S&P 500 | `^GSPC` | 7,306.62 | -0.58% | 美股 | 2026/12/23 04:03 |
-| NASDAQ | `^IXIC` | 24,700.34 | -1.27% | 美股 | 2026/12/23 04:03 |
-| 道瓊工業 | `^DJI` | 49,736.21 | -0.13% | 美股 | 2026/12/23 04:03 |
-| 費城半導體 | `^SOX` | 9,645.75 | -4.74% | 美股 | 2026/12/23 04:03 |
-| NVIDIA | `NVDA` | 135.31 | -4.33% | 美股 | 2026/12/23 04:03 |
-| Apple | `AAPL` | 341.50 | -0.15% | 美股 | 2026/12/23 04:03 |
-| Microsoft | `MSFT` | 457.15 | -0.35% | 美股 | 2026/12/23 04:03 |
-| 台積電 ADR | `TSM` | 345.98 | -3.37% | 美股 | 2026/12/23 04:03 |
-| 美元 / 台幣 | `TWD=X` | 33.09 | -0.03% | 總經/大宗 | 2026/12/23 04:03 |
-| 美元指數 DXY | `DX-Y.NYB` | 106.10 | -0.05% | 總經/大宗 | 2026/12/23 03:53 |
-| 美債10年殖利率 | `^TNX` | 5.02 | +0.12% | 總經/大宗 | 2026/12/23 03:48 |
-| VIX 恐慌指數 | `^VIX` | 17.61 | +3.59% | 總經/大宗 | 2026/12/23 03:48 |
-| 黃金期貨 | `GC=F` | 3,612.50 | -0.64% | 總經/大宗 | 2026/12/23 03:53 |
-| WTI 原油 | `CL=F` | 84.45 | +3.06% | 總經/大宗 | 2026/12/23 03:53 |
-| Bitcoin | `BTC-USD` | 45,404.66 | +0.93% | 加密資產 | 2026/12/23 04:03 |
-| Ethereum | `ETH-USD` | 1,481.17 | -0.30% | 加密資產 | 2026/12/23 04:03 |
+| 台灣加權指數 | `^TWII` | 37,271.13 | -5.69% | 台股 | 2026/12/23 13:33 |
+| 台積電 | `2330.TW` | 2,065.00 | -3.73% | 台股 | 2026/12/23 13:30 |
+| 鴻海 | `2317.TW` | 219.50 | -2.66% | 台股 | 2026/12/23 13:30 |
+| 聯發科 | `2454.TW` | 3,510.00 | -5.90% | 台股 | 2026/12/23 13:30 |
+| 廣達 | `2382.TW` | 289.50 | +1.05% | 台股 | 2026/12/23 13:30 |
+| 元大台灣50 | `0050.TW` | 87.05 | -3.28% | 台股 | 2026/12/23 13:30 |
+| S&P 500 | `^GSPC` | 7,318.07 | +0.23% | 美股 | 2026/12/23 05:36 |
+| NASDAQ | `^IXIC` | 24,745.98 | -1.08% | 美股 | 2026/12/23 06:15 |
+| 道瓊工業 | `^DJI` | 49,781.23 | +0.42% | 美股 | 2026/12/23 05:37 |
+| 費城半導體 | `^SOX` | 9,662.64 | -4.57% | 美股 | 2026/12/23 06:15 |
+| NVIDIA | `NVDA` | 134.93 | -4.60% | 美股 | 2026/12/23 05:00 |
+| Apple | `AAPL` | 341.54 | +1.12% | 美股 | 2026/12/23 05:00 |
+| Microsoft | `MSFT` | 458.91 | +1.50% | 美股 | 2026/12/23 05:00 |
+| 台積電 ADR | `TSM` | 347.09 | -3.06% | 美股 | 2026/12/23 05:00 |
+| 美元 / 台幣 | `TWD=X` | 33.11 | +0.28% | 總經/大宗 | 2026/12/23 14:23 |
+| 美元指數 DXY | `DX-Y.NYB` | 106.34 | +0.17% | 總經/大宗 | 2026/12/23 14:13 |
+| 美債10年殖利率 | `^TNX` | 5.01 | +0.64% | 總經/大宗 | 2026/12/23 03:59 |
+| VIX 恐慌指數 | `^VIX` | 17.35 | +2.06% | 總經/大宗 | 2026/12/23 05:15 |
+| 黃金期貨 | `GC=F` | 3,605.40 | -0.05% | 總經/大宗 | 2026/12/23 14:13 |
+| WTI 原油 | `CL=F` | 83.73 | -0.72% | 總經/大宗 | 2026/12/23 14:13 |
+| Bitcoin | `BTC-USD` | 47,164.24 | +4.85% | 加密資產 | 2026/12/23 14:23 |
+| Ethereum | `ETH-USD` | 1,521.90 | +2.44% | 加密資產 | 2026/12/23 14:23 |
 
 ## 三、今日強弱勢排行
-- **漲幅領先**：WTI 原油 (+3.06%)、廣達 (+1.96%)、Bitcoin (+0.93%)、元大台灣50 (+0.56%)
-- **相對弱勢**：費城半導體 (-4.74%)、NVIDIA (-4.33%)、台積電 ADR (-3.37%)、聯發科 (-2.61%)
+- **漲幅領先**：Bitcoin (+4.85%)、Ethereum (+2.44%)、Microsoft (+1.50%)、Apple (+1.12%)
+- **相對弱勢**：聯發科 (-5.90%)、台灣加權指數 (-5.69%)、NVIDIA (-4.60%)、費城半導體 (-4.57%)
 
 ## 四、分類新聞焦點匯總
-### 美股市場 (44 則)
-- [中性] [SpaceX Starship Flight 16 live updates: Starship performs deorbit burn for Starbase landing attempt](https://news.google.com/rss/articles/CBMixAFBVV95cUxNekE0aUxwV3lRaVpHOUhXWXBGUDJNVHJ4NVREYmhlSmkzQ2p6UzBKb1oxNElVcnJsTnZVOHdpaTFnX2RBZVg5Q1dGV0laZUZ6Z3RTMWx0OEl3WmpMTHZTaHdhcXUtM2dINzNQdjJsZ09hREc2NkNLM2pKRkdqWUo3SDllUzBGNjBKa1ptZ3VHV1l5UkRNb0VFMk5nOTBYRXFOWWljVkswelJVaGFURWp6UDg3LUxSS3BKR05yb0s3ekZGTHZX?oc=5)（Space）
-- [利空] [Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates](https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5)（CNBC）
-- [中性] [標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失](https://tw.news.yahoo.com/%E6%A8%99%E6%99%AE%E5%B0%87%E8%BC%9D%E9%81%94%E4%BF%A1%E8%A9%95%E9%99%8D1%E7%B4%9A%E8%87%B3aa-%E5%B1%95%E6%9C%9B%E8%B2%A0%E9%9D%A2-%E9%BB%9E%E5%90%8D%E7%9B%A3%E7%9D%A3%E8%88%87%E6%B2%BB%E7%90%86%E7%BC%BA%E5%A4%B1-193139466.html)（Yahoo 奇摩國際財經）
+### 半導體與AI (47 則)
+- [中性] [美兩院全票通過AI晶片管制法案！輝達狂瀉4.6%、川普簽署態度成關鍵](https://tw.news.yahoo.com/%E7%BE%8E%E5%85%A9%E9%99%A2%E5%85%A8%E7%A5%A8%E9%80%9A%E9%81%8Eai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E8%BC%9D%E9%81%94%E7%8B%82%E7%80%894-6-%E5%B7%9D%E6%99%AE%E7%B0%BD%E7%BD%B2%E6%85%8B%E5%BA%A6%E6%88%90%E9%97%9C%E9%8D%B5-055750622.html)（Yahoo 奇摩國際財經）
+- [中性] [台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%87%E8%B6%85%E8%BB%8A%E8%BC%9D%E9%81%94-%E7%BE%8E%E5%AA%92%E9%BB%9E%E5%90%8D-3%E6%AA%94ai%E8%82%A1-%E6%8C%91%E6%88%B07-1%E5%85%86%E7%BE%8E%E5%85%83%E5%B8%82%E5%80%BC-055500930.html)（Yahoo 奇摩台股）
+- [利多] [大都會投信稱，台股基本面仍具韌性，中長線不看淡](https://tw.stock.yahoo.com/news/%E5%A4%A7%E9%83%BD%E6%9C%83%E6%8A%95%E4%BF%A1%E7%A8%B1-%E5%8F%B0%E8%82%A1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E4%BB%8D%E5%85%B7%E9%9F%8C%E6%80%A7-%E4%B8%AD%E9%95%B7%E7%B7%9A%E4%B8%8D%E7%9C%8B%E6%B7%A1-055434483.html)（Yahoo 奇摩台股）
 
-### 半導體與AI (41 則)
-- [利空] [Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates](https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5)（CNBC）
-- [中性] [標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失](https://tw.news.yahoo.com/%E6%A8%99%E6%99%AE%E5%B0%87%E8%BC%9D%E9%81%94%E4%BF%A1%E8%A9%95%E9%99%8D1%E7%B4%9A%E8%87%B3aa-%E5%B1%95%E6%9C%9B%E8%B2%A0%E9%9D%A2-%E9%BB%9E%E5%90%8D%E7%9B%A3%E7%9D%A3%E8%88%87%E6%B2%BB%E7%90%86%E7%BC%BA%E5%A4%B1-193139466.html)（Yahoo 奇摩國際財經）
-- [利空] [凱基投顧：恐慌性殺盤近尾聲 台股可望重返多頭](https://tw.news.yahoo.com/%E5%87%B1%E5%9F%BA%E6%8A%95%E9%A1%A7-%E6%81%90%E6%85%8C%E6%80%A7%E6%AE%BA%E7%9B%A4%E8%BF%91%E5%B0%BE%E8%81%B2-%E5%8F%B0%E8%82%A1%E5%8F%AF%E6%9C%9B%E9%87%8D%E8%BF%94%E5%A4%9A%E9%A0%AD-192534332.html)（Yahoo 奇摩台股）
+### 美股市場 (35 則)
+- [利空] [台積電跌80元 台股重挫1396點終場失守38000點](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C80%E5%85%83-%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB1396%E9%BB%9E%E7%B5%82%E5%A0%B4%E5%A4%B1%E5%AE%8838000%E9%BB%9E-055149216.html)（Yahoo 奇摩台股）
+- [利空] [台股收盤／台積電重挫80元！台股狂殺1396點 資安、網通這14檔硬扛](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E6%8C%AB80%E5%85%83-%E5%8F%B0%E8%82%A1%E7%8B%82%E6%AE%BA1396%E9%BB%9E-%E8%B3%87%E5%AE%89-%E7%B6%B2%E9%80%9A%E9%80%9914%E6%AA%94%E7%A1%AC%E6%89%9B-054900318.html)（Yahoo 奇摩台股）
+- [利空] [台股大跳水！終場崩跌1396點 失守3萬8大關](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E7%B5%82%E5%A0%B4%E5%B4%A9%E8%B7%8C1396%E9%BB%9E-%E5%A4%B1%E5%AE%883%E8%90%AC8%E5%A4%A7%E9%97%9C-054728729.html)（Yahoo 奇摩台股）
 
-### 台股焦點 (24 則)
-- [利空] [凱基投顧：恐慌性殺盤近尾聲 台股可望重返多頭](https://tw.news.yahoo.com/%E5%87%B1%E5%9F%BA%E6%8A%95%E9%A1%A7-%E6%81%90%E6%85%8C%E6%80%A7%E6%AE%BA%E7%9B%A4%E8%BF%91%E5%B0%BE%E8%81%B2-%E5%8F%B0%E8%82%A1%E5%8F%AF%E6%9C%9B%E9%87%8D%E8%BF%94%E5%A4%9A%E9%A0%AD-192534332.html)（Yahoo 奇摩台股）
-- [利多] [恐慌指數腰斬、估值回落！花旗：三大壓力減輕 美股反彈仍缺一把火](https://tw.stock.yahoo.com/news/%E6%81%90%E6%85%8C%E6%8C%87%E6%95%B8%E8%85%B0%E6%96%AC-%E4%BC%B0%E5%80%BC%E5%9B%9E%E8%90%BD-%E8%8A%B1%E6%97%97-%E4%B8%89%E5%A4%A7%E5%A3%93%E5%8A%9B%E6%B8%9B%E8%BC%95-%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88%E4%BB%8D%E7%BC%BA-191042704.html)（Yahoo 奇摩國際財經）
-- [中性] [台股崩853點網通卻噴紅！周代運揭黃仁勳「這布局」：新賽道來了](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B4%A9853%E9%BB%9E%E7%B6%B2%E9%80%9A%E5%8D%BB%E5%99%B4%E7%B4%85-%E5%91%A8%E4%BB%A3%E9%81%8B%E6%8F%AD%E9%BB%83%E4%BB%81%E5%8B%B3-%E9%80%99%E5%B8%83%E5%B1%80-%E6%96%B0%E8%B3%BD%E9%81%93%E4%BE%86%E4%BA%86-190500517.html)（Yahoo 奇摩台股）
+### 台股焦點 (27 則)
+- [利空] [台股跌1396.36點](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C1396-36%E9%BB%9E-055959979.html)（Yahoo 奇摩台股）
+- [中性] [台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%87%E8%B6%85%E8%BB%8A%E8%BC%9D%E9%81%94-%E7%BE%8E%E5%AA%92%E9%BB%9E%E5%90%8D-3%E6%AA%94ai%E8%82%A1-%E6%8C%91%E6%88%B07-1%E5%85%86%E7%BE%8E%E5%85%83%E5%B8%82%E5%80%BC-055500930.html)（Yahoo 奇摩台股）
+- [利多] [大都會投信稱，台股基本面仍具韌性，中長線不看淡](https://tw.stock.yahoo.com/news/%E5%A4%A7%E9%83%BD%E6%9C%83%E6%8A%95%E4%BF%A1%E7%A8%B1-%E5%8F%B0%E8%82%A1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E4%BB%8D%E5%85%B7%E9%9F%8C%E6%80%A7-%E4%B8%AD%E9%95%B7%E7%B7%9A%E4%B8%8D%E7%9C%8B%E6%B7%A1-055434483.html)（Yahoo 奇摩台股）
 
-### 匯率與債市 (11 則)
-- [中性] [《強勢美股特報》AMRX,COLL,AMR,ANIP等4檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-amrx-coll-amr-anip%E7%AD%894%E6%AA%94-183200680.html)（Yahoo 奇摩國際財經）
-- [中性] [《強勢美股特報》RRC,CYTK,JLL,MUR等6檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-rrc-cytk-jll-mur%E7%AD%896%E6%AA%94-175400290.html)（Yahoo 奇摩國際財經）
-- [中性] [《跌勢美股特報》ELF,CAR等2檔](https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-elf-car%E7%AD%892%E6%AA%94-174400308.html)（Yahoo 奇摩國際財經）
+### 全球市場 (5 則)
+- [中性] [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories)（MarketWatch）
+- [中性] [My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)（MarketWatch）
+- [中性] [I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?](https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories)（MarketWatch）
 
-### 全球市場 (8 則)
-- [中性] [‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement](https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories)（MarketWatch）
-- [中性] [Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.](https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories)（MarketWatch）
-- [中性] [3 undervalued dividend stocks where mergers or spinoffs could pay off for investors](https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories)（MarketWatch）
+### 匯率與債市 (4 則)
+- [利空] [台股跌1396.36點](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C1396-36%E9%BB%9E-055959979.html)（Yahoo 奇摩台股）
+- [中性] [台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%87%E8%B6%85%E8%BB%8A%E8%BC%9D%E9%81%94-%E7%BE%8E%E5%AA%92%E9%BB%9E%E5%90%8D-3%E6%AA%94ai%E8%82%A1-%E6%8C%91%E6%88%B07-1%E5%85%86%E7%BE%8E%E5%85%83%E5%B8%82%E5%80%BC-055500930.html)（Yahoo 奇摩台股）
+- [中性] [韓國職棒》金周元與NC恐龍簽下10年310億韓元合約破紀錄 24歲就獲得韓職史上最大合約](https://tw.sports.yahoo.com/news/%E9%9F%93%E5%9C%8B%E8%81%B7%E6%A3%92%E3%80%8B%E9%87%91%E5%91%A8%E5%85%83%E8%88%87nc%E6%81%90%E9%BE%8D%E7%B0%BD%E4%B8%8B10%E5%B9%B4310%E5%84%84%E9%9F%93%E5%85%83%E5%90%88%E7%B4%84%E7%A0%B4%E7%B4%80%E9%8C%84-24%E6%AD%B2%E5%B0%B1%E7%8D%B2%E5%BE%97%E9%9F%93%E8%81%B7%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7%E5%90%88%E7%B4%84-054955618.html)（Yahoo 奇摩國際財經）
 
 ---
 *由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*
