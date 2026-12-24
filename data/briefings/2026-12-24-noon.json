@@ -1,0 +1,622 @@
+{
+  "id": "2026-12-24-noon",
+  "dateKey": "2026-12-24",
+  "generatedAt": "2026-12-24T06:33:29.461Z",
+  "taipeiTime": "2026/12/24 14:33",
+  "mode": "live",
+  "headline": "[台股午報] 台股走揚 +2.06%、美股標普收紅 +0.82%，焦點聚焦「半導體與AI」",
+  "sentiment": {
+    "score": 78,
+    "label": "偏多樂觀",
+    "tone": "bullish",
+    "breakdown": {
+      "upCount": 13,
+      "downCount": 1,
+      "flatCount": 0,
+      "avgEquityChange": 1.31,
+      "vixPrice": 15.68,
+      "bullNews": 21,
+      "bearNews": 7,
+      "neutralNews": 52
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,040.02 點（+2.06%）；台積電報 2,120.00 元（+2.66%）。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,378.44（+0.82%），NASDAQ +1.14%，費城半導體 +1.75%，焦點強勢股為 NVIDIA（+4.36%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 33.04（-0.11%）；美債10年殖利率 5.03%；VIX 恐慌指數 15.68（-9.63%）；黃金 3,675.00；WTI原油 80.58；BTC 47,782 美元（-0.42%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（46 則）、美股市場（33 則）、台股焦點（26 則）；語意統計偏多 21 則、偏空 7 則、中性 52 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 140.81,
+      "changePercent": 4.357820828129461,
+      "category": "us"
+    },
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2120,
+      "changePercent": 2.663438256658596,
+      "category": "tw"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "price": 225,
+      "changePercent": 2.5056947608200453,
+      "category": "tw"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 296,
+      "changePercent": 2.2452504317789295,
+      "category": "tw"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "price": 89.25,
+      "changePercent": -1.3266965049527382,
+      "category": "tw"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油",
+      "price": 80.58,
+      "changePercent": -0.8734172807614361,
+      "category": "macro"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 47781.72,
+      "changePercent": -0.4205600865075639,
+      "category": "crypto"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "name": "美元指數 DXY",
+      "price": 106.229,
+      "changePercent": -0.13255875053229033,
+      "category": "macro"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "半導體與AI",
+      "count": 46,
+      "bullish": 16,
+      "bearish": 5,
+      "items": [
+        {
+          "id": "e3b0c718f752",
+          "title": "超商福袋搭台股熱！7-11頭獎300萬買0050 萊爾富抽台積電2張",
+          "summary": "迎戰羊年商機，各大超商新春福袋陸續開搶！7-ELEVEN攜手13大話題肖像與9大精品推出逾140款福袋，首度祭出百萬台股投資金與特斯拉大獎；全家則推99種組合，頭獎送百萬現金，隨袋再抽黃金與iPhon",
+          "link": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E7%A6%8F%E8%A2%8B%E6%90%AD%E5%8F%B0%E8%82%A1%E7%86%B1-7-11%E9%A0%AD%E7%8D%8E300%E8%90%AC%E8%B2%B70050-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%8A%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%BC%B5-060900833.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:09:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW",
+            "0050.TW"
+          ]
+        },
+        {
+          "id": "a1fcd7fff46e",
+          "title": "台積電領軍！台股大漲768點 收復38000大關",
+          "summary": "經歷前2日的下挫，台股今（24）日開高震盪，早盤跳空上漲逾600點，隨後一路震盪上漲，盤中一度衝上38215點，終場來到38040點，成功站回38000點大關，上漲768點，漲幅2.06%，成交量僅5",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2768%E9%BB%9E-%E6%94%B6%E5%BE%A938000%E5%A4%A7%E9%97%9C-060300946.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:03:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "6ba8b19835a2",
+          "title": "台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元",
+          "summary": "即時中心／綜合報導受惠於輝達（Nvidia）領軍半導體類股走強，加上美國同意延長美中貿易休戰協議至明年7月10日，帶動週三（23日）美股四大指數全面收高；台指期夜盤受激勵，上演大反彈行情。台股今（24",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%90%B9%E9%9F%BF%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92-%E7%B5%82%E5%A0%B4%E9%A3%86768%E9%BB%9E-%E6%94%B6%E5%BE%A93%E8%90%AC8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B62120%E5%85%83-055649232.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:56:49.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "4c7e786e6472",
+          "title": "台積電上漲55元 台股收漲768點站穩38000點大關",
+          "summary": "（中央社記者潘智義台北24日電）受惠於美股反彈，台股今天多頭氣勢反攻，盤中高點38215.63點，上漲944.5點，終場收漲768.89點，加權指數收在38040.02點，漲768.89點，漲幅2.0",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8A%E6%BC%B255%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2768%E9%BB%9E%E7%AB%99%E7%A9%A938000%E9%BB%9E%E5%A4%A7%E9%97%9C-055217178.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:52:17.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "美股市場",
+      "count": 33,
+      "bullish": 10,
+      "bearish": 2,
+      "items": [
+        {
+          "id": "e3b0c718f752",
+          "title": "超商福袋搭台股熱！7-11頭獎300萬買0050 萊爾富抽台積電2張",
+          "summary": "迎戰羊年商機，各大超商新春福袋陸續開搶！7-ELEVEN攜手13大話題肖像與9大精品推出逾140款福袋，首度祭出百萬台股投資金與特斯拉大獎；全家則推99種組合，頭獎送百萬現金，隨袋再抽黃金與iPhon",
+          "link": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E7%A6%8F%E8%A2%8B%E6%90%AD%E5%8F%B0%E8%82%A1%E7%86%B1-7-11%E9%A0%AD%E7%8D%8E300%E8%90%AC%E8%B2%B70050-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%8A%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%BC%B5-060900833.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:09:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW",
+            "0050.TW"
+          ]
+        },
+        {
+          "id": "6ba8b19835a2",
+          "title": "台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元",
+          "summary": "即時中心／綜合報導受惠於輝達（Nvidia）領軍半導體類股走強，加上美國同意延長美中貿易休戰協議至明年7月10日，帶動週三（23日）美股四大指數全面收高；台指期夜盤受激勵，上演大反彈行情。台股今（24",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%90%B9%E9%9F%BF%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92-%E7%B5%82%E5%A0%B4%E9%A3%86768%E9%BB%9E-%E6%94%B6%E5%BE%A93%E8%90%AC8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B62120%E5%85%83-055649232.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:56:49.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "4c7e786e6472",
+          "title": "台積電上漲55元 台股收漲768點站穩38000點大關",
+          "summary": "（中央社記者潘智義台北24日電）受惠於美股反彈，台股今天多頭氣勢反攻，盤中高點38215.63點，上漲944.5點，終場收漲768.89點，加權指數收在38040.02點，漲768.89點，漲幅2.0",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8A%E6%BC%B255%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2768%E9%BB%9E%E7%AB%99%E7%A9%A938000%E9%BB%9E%E5%A4%A7%E9%97%9C-055217178.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:52:17.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "af251b35e254",
+          "title": "台股勁揚768點重返38K！台達電飆4.55%歸隊千金俱樂部 台積電、鴻海、日月光齊漲逾2%",
+          "summary": "[FTNN新聞網]記者陳思穎／綜合報導美股四大指數周三全數收紅，激勵台股今（24）日開盤上漲189.35點至37460.48點，隨著台積電（2330）、聯發科（2454）上漲逾3...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8B%81%E6%8F%9A768%E9%BB%9E%E9%87%8D%E8%BF%9438k-%E5%8F%B0%E9%81%94%E9%9B%BB%E9%A3%864-55-%E6%AD%B8%E9%9A%8A%E5%8D%83%E9%87%91%E4%BF%B1%E6%A8%82%E9%83%A8-%E5%8F%B0%E7%A9%8D%E9%9B%BB-054800618.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:48:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW",
+            "2317.TW",
+            "2454.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 26,
+      "bullish": 15,
+      "bearish": 4,
+      "items": [
+        {
+          "id": "2494266740db",
+          "title": "普發1萬元不要現金、改領ETF？他提議全民持股帶動台股 網點最大隱憂：先暴漲再暴跌",
+          "summary": "[FTNN新聞網]實習記者王保伶／綜合報導普發1萬元除了直接領現金，也有網友動起投資的主意。一名網友近日在PTT股板發文指出，如果將普發現金改為發放等值ETF，...",
+          "link": "https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC1%E8%90%AC%E5%85%83%E4%B8%8D%E8%A6%81%E7%8F%BE%E9%87%91-%E6%94%B9%E9%A0%98etf-%E4%BB%96%E6%8F%90%E8%AD%B0%E5%85%A8%E6%B0%91%E6%8C%81%E8%82%A1%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1-%E7%B6%B2%E9%BB%9E%E6%9C%80%E5%A4%A7%E9%9A%B1%E6%86%82-%E5%85%88%E6%9A%B4%E6%BC%B2%E5%86%8D%E6%9A%B4%E8%B7%8C-062500016.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:25:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "0333a4da1da7",
+          "title": "台股收漲768.89點 收38040.02點",
+          "summary": "台股今日開高走高，加權指數終場收在38040.02點，上漲768.89點，漲幅2.06%。盤面個股多數走揚，權值股普遍展現強勁氣勢。",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2768-89%E9%BB%9E-%E6%94%B638040-02%E9%BB%9E-061000860.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:10:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "e3b0c718f752",
+          "title": "超商福袋搭台股熱！7-11頭獎300萬買0050 萊爾富抽台積電2張",
+          "summary": "迎戰羊年商機，各大超商新春福袋陸續開搶！7-ELEVEN攜手13大話題肖像與9大精品推出逾140款福袋，首度祭出百萬台股投資金與特斯拉大獎；全家則推99種組合，頭獎送百萬現金，隨袋再抽黃金與iPhon",
+          "link": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E7%A6%8F%E8%A2%8B%E6%90%AD%E5%8F%B0%E8%82%A1%E7%86%B1-7-11%E9%A0%AD%E7%8D%8E300%E8%90%AC%E8%B2%B70050-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%8A%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%BC%B5-060900833.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:09:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW",
+            "0050.TW"
+          ]
+        },
+        {
+          "id": "a1fcd7fff46e",
+          "title": "台積電領軍！台股大漲768點 收復38000大關",
+          "summary": "經歷前2日的下挫，台股今（24）日開高震盪，早盤跳空上漲逾600點，隨後一路震盪上漲，盤中一度衝上38215點，終場來到38040點，成功站回38000點大關，上漲768點，漲幅2.06%，成交量僅5",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2768%E9%BB%9E-%E6%94%B6%E5%BE%A938000%E5%A4%A7%E9%97%9C-060300946.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T06:03:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 11,
+      "bullish": 0,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "4cf9f4f5d114",
+          "title": "美中貿易戰休兵再延長半年 川普：避免關稅爭端升高",
+          "summary": "23日，美國宣佈跟中國的貿易休戰再一次延長，但中國尚未證實。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E6%88%B0%E4%BC%91%E5%85%B5%E5%86%8D%E5%BB%B6%E9%95%B7%E5%8D%8A%E5%B9%B4-%E5%B7%9D%E6%99%AE-%E9%81%BF%E5%85%8D%E9%97%9C%E7%A8%85%E7%88%AD%E7%AB%AF%E5%8D%87%E9%AB%98-044500373.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T04:45:00.000Z",
+          "topics": [
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2166dda2724b",
+          "title": "央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTnVoZm1ySmc3SElHWXNnZWhCMmRPMkRVbzFRLTFIZzZtQWZEVzB2azE5ZDRwUU5YVHM1bXFiNk9YaEJZTWRjWHkxNDFTaXpjNE55aC00ZE9tMXdpUmMtVEdYMU5sVjdXSWtPaXdIYnF6NEVuYkJ2OGRHY3ZPT2ZVTnRMc21HSDc4c2VObkVGQk80b1Z...",
+          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTnVoZm1ySmc3SElHWXNnZWhCMmRPMkRVbzFRLTFIZzZtQWZEVzB2azE5ZDRwUU5YVHM1bXFiNk9YaEJZTWRjWHkxNDFTaXpjNE55aC00ZE9tMXdpUmMtVEdYMU5sVjdXSWtPaXdIYnF6NEVuYkJ2OGRHY3ZPT2ZVTnRMc21HSDc4c2VObkVGQk80b1ZmUFRfdG9GUWFrdXNEeXdwRFVwRDhXUVE5NDRmcHBSa2NpTHNjdjRmT2tYMU5HOE5jLUpMNW80YzZMNUNhczhuYW9ZdHA5YkU5a1RoVnJnQmY5UFR4MkpmSHNPcTQzaGpBN2ZTcFhzMGFPSW9KN0JIdGRYUU1LWWk1UDU1ZFlEUllEU2g5QmxUWkNGUDlFRXU0TGo1NTEyaUVVdktpQzdjMTlkZHVPY0thb2ZGdVJsWFNaYTJSRHZJY1dVY1dYUV9ReXctYjlWWkxtUQ?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "Yahoo股市",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T04:25:46.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "8573752a29c2",
+          "title": "美中關稅休兵、科技戰未停！台經院示警AI代工廠新挑戰",
+          "summary": "美中同意延長貿易休戰協議至明年7月，但美國國會近期通過晶片出口管制相關法案，科技戰並未因此停歇。台經院產經資料庫研究員暨總監劉佩真今（12/24）日指出，未來美中「邊打邊談」將成為常態，台灣半導體產業",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E9%97%9C%E7%A8%85%E4%BC%91%E5%85%B5-%E7%A7%91%E6%8A%80%E6%88%B0%E6%9C%AA%E5%81%9C-%E5%8F%B0%E7%B6%93%E9%99%A2%E7%A4%BA%E8%AD%A6ai%E4%BB%A3%E5%B7%A5%E5%BB%A0%E6%96%B0%E6%8C%91%E6%88%B0-042353041.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T04:23:53.000Z",
+          "topics": [
+            "半導體與AI",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "b61a3c93739e",
+          "title": "美方宣布美中貿易休戰再延半年！低關稅與稀土放寬出口，持續到2027年7月10日",
+          "summary": "美國總統川普與中國國家主席習近平上週會面後，美國財政部長貝森特與貿易代表葛里爾在美東時間23日宣布，美中同意將貿易休戰再延長6個月至2027年7月10日，全球前兩大經濟體將維持低關稅，並放寬中國稀土等",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E6%96%B9%E5%AE%A3%E5%B8%83%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%86%8D%E5%BB%B6%E5%8D%8A%E5%B9%B4-%E4%BD%8E%E9%97%9C%E7%A8%85%E8%88%87%E7%A8%80%E5%9C%9F%E6%94%BE%E5%AF%AC%E5%87%BA%E5%8F%A3-%E6%8C%81%E7%BA%8C%E5%88%B02027%E5%B9%B47%E6%9C%8810%E6%97%A5-034725850.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T03:47:25.000Z",
+          "topics": [
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 9,
+      "bullish": 3,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "9fad18b1de4e",
+          "title": "台股漲768.89點",
+          "summary": "（中央社台北24日電）台北股市今天開高走高，收盤漲768.89點，為38040.02點，漲幅2.06%，成交金額新台幣5732.27億元。",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%BC%B2768-89%E9%BB%9E-054915687.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:49:15.000Z",
+          "topics": [
+            "台股焦點",
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "55a29aac2eb1",
+          "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWc...",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "CNBC",
+          "lang": "en",
+          "publishedAt": "2026-12-24T05:40:55.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "e049fbb6e834",
+          "title": "《強勢美股特報》LPG,AXTI等2檔",
+          "summary": "MoneyDJ新聞 2026-12-24 13:04:38 數位內容中心 發佈Dorian LPG Ltd.（LPG.US）：成交價51.29美元，上漲3.37%，開盤51.53美元，盤中高點51.6",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-lpg-axti%E7%AD%892%E6%AA%94-050400052.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T05:04:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "ef3d26aadb80",
+          "title": "台積電定價69億元綠色債券 全數用於興建綠建築",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導臺灣積體電路製造公司（台積電）董事會週三通過發行新台幣 69 億元（約 2.08 億美元）無擔保綠色債券，所得資金將全數用於支應綠建築相關資本支出。這批債券已完成定價",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%AE%9A%E5%83%B969%E5%84%84%E5%85%83%E7%B6%A0%E8%89%B2%E5%82%B5%E5%88%B8-%E5%85%A8%E6%95%B8%E7%94%A8%E6%96%BC%E8%88%88%E5%BB%BA%E7%B6%A0%E5%BB%BA%E7%AF%89-041906047.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-24T04:19:06.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "全球市場",
+      "count": 6,
+      "bullish": 1,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "eec545d8b845",
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "summary": "“Her employer does not offer any retirement plan.”",
+          "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-24T00:45:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "9805718d0a2a",
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-24T00:45:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "56cc57101dcd",
+          "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+          "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+          "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-23T22:13:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "018842a54501",
+          "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+          "summary": "“He’s promised to pay me back in full by the end of March.”",
+          "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-23T22:00:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 9
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-24 · 台股午報 (13:30))\n\n> **產出時間**：2026/12/24 14:33 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：78/100（偏多樂觀）\n\n## 一、今日核心摘要\n**台股走揚 +2.06%、美股標普收紅 +0.82%，焦點聚焦「半導體與AI」**\n\n- **台股動向**：加權指數報 38,040.02 點（+2.06%）；台積電報 2,120.00 元（+2.66%）。\n- **美股與科技**：S&P 500 報 7,378.44（+0.82%），NASDAQ +1.14%，費城半導體 +1.75%，焦點強勢股為 NVIDIA（+4.36%）。\n- **總經匯率與大宗**：美元/台幣 33.04（-0.11%）；美債10年殖利率 5.03%；VIX 恐慌指數 15.68（-9.63%）；黃金 3,675.00；WTI原油 80.58；BTC 47,782 美元（-0.42%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（46 則）、美股市場（33 則）、台股焦點（26 則）；語意統計偏多 21 則、偏空 7 則、中性 52 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,040.02 | +2.06% | 台股 | 2026/12/24 13:33 |\n| 台積電 | `2330.TW` | 2,120.00 | +2.66% | 台股 | 2026/12/24 13:30 |\n| 鴻海 | `2317.TW` | 225.00 | +2.51% | 台股 | 2026/12/24 13:30 |\n| 聯發科 | `2454.TW` | 3,515.00 | +0.14% | 台股 | 2026/12/24 13:30 |\n| 廣達 | `2382.TW` | 296.00 | +2.25% | 台股 | 2026/12/24 13:30 |\n| 元大台灣50 | `0050.TW` | 89.25 | -1.33% | 台股 | 2026/12/24 13:30 |\n| S&P 500 | `^GSPC` | 7,378.44 | +0.82% | 美股 | 2026/12/24 05:31 |\n| NASDAQ | `^IXIC` | 25,028.96 | +1.14% | 美股 | 2026/12/24 06:15 |\n| 道瓊工業 | `^DJI` | 50,106.46 | +0.65% | 美股 | 2026/12/24 05:35 |\n| 費城半導體 | `^SOX` | 9,831.27 | +1.75% | 美股 | 2026/12/24 06:15 |\n| NVIDIA | `NVDA` | 140.81 | +4.36% | 美股 | 2026/12/24 05:00 |\n| Apple | `AAPL` | 342.43 | +0.26% | 美股 | 2026/12/24 05:00 |\n| Microsoft | `MSFT` | 460.21 | +0.28% | 美股 | 2026/12/24 05:00 |\n| 台積電 ADR | `TSM` | 349.85 | +0.80% | 美股 | 2026/12/24 05:00 |\n| 美元 / 台幣 | `TWD=X` | 33.04 | -0.11% | 總經/大宗 | 2026/12/24 14:32 |\n| 美元指數 DXY | `DX-Y.NYB` | 106.23 | -0.13% | 總經/大宗 | 2026/12/24 14:23 |\n| 美債10年殖利率 | `^TNX` | 5.03 | +0.34% | 總經/大宗 | 2026/12/24 03:59 |\n| VIX 恐慌指數 | `^VIX` | 15.68 | -9.63% | 總經/大宗 | 2026/12/24 05:15 |\n| 黃金期貨 | `GC=F` | 3,675.00 | +1.56% | 總經/大宗 | 2026/12/24 14:23 |\n| WTI 原油 | `CL=F` | 80.58 | -0.87% | 總經/大宗 | 2026/12/24 14:23 |\n| Bitcoin | `BTC-USD` | 47,781.72 | -0.42% | 加密資產 | 2026/12/24 14:33 |\n| Ethereum | `ETH-USD` | 1,546.38 | +0.09% | 加密資產 | 2026/12/24 14:33 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：NVIDIA (+4.36%)、台積電 (+2.66%)、鴻海 (+2.51%)、廣達 (+2.25%)\n- **相對弱勢**：元大台灣50 (-1.33%)、WTI 原油 (-0.87%)、Bitcoin (-0.42%)、美元指數 DXY (-0.13%)\n\n## 四、分類新聞焦點匯總\n### 半導體與AI (46 則)\n- [中性] [超商福袋搭台股熱！7-11頭獎300萬買0050 萊爾富抽台積電2張](https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E7%A6%8F%E8%A2%8B%E6%90%AD%E5%8F%B0%E8%82%A1%E7%86%B1-7-11%E9%A0%AD%E7%8D%8E300%E8%90%AC%E8%B2%B70050-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%8A%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%BC%B5-060900833.html)（Yahoo 奇摩台股）\n- [利多] [台積電領軍！台股大漲768點 收復38000大關](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2768%E9%BB%9E-%E6%94%B6%E5%BE%A938000%E5%A4%A7%E9%97%9C-060300946.html)（Yahoo 奇摩台股）\n- [利多] [台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%90%B9%E9%9F%BF%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92-%E7%B5%82%E5%A0%B4%E9%A3%86768%E9%BB%9E-%E6%94%B6%E5%BE%A93%E8%90%AC8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B62120%E5%85%83-055649232.html)（Yahoo 奇摩台股）\n\n### 美股市場 (33 則)\n- [中性] [超商福袋搭台股熱！7-11頭獎300萬買0050 萊爾富抽台積電2張](https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E7%A6%8F%E8%A2%8B%E6%90%AD%E5%8F%B0%E8%82%A1%E7%86%B1-7-11%E9%A0%AD%E7%8D%8E300%E8%90%AC%E8%B2%B70050-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%8A%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%BC%B5-060900833.html)（Yahoo 奇摩台股）\n- [利多] [台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%90%B9%E9%9F%BF%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92-%E7%B5%82%E5%A0%B4%E9%A3%86768%E9%BB%9E-%E6%94%B6%E5%BE%A93%E8%90%AC8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B62120%E5%85%83-055649232.html)（Yahoo 奇摩台股）\n- [利多] [台積電上漲55元 台股收漲768點站穩38000點大關](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8A%E6%BC%B255%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2768%E9%BB%9E%E7%AB%99%E7%A9%A938000%E9%BB%9E%E5%A4%A7%E9%97%9C-055217178.html)（Yahoo 奇摩台股）\n\n### 台股焦點 (26 則)\n- [利空] [普發1萬元不要現金、改領ETF？他提議全民持股帶動台股 網點最大隱憂：先暴漲再暴跌](https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC1%E8%90%AC%E5%85%83%E4%B8%8D%E8%A6%81%E7%8F%BE%E9%87%91-%E6%94%B9%E9%A0%98etf-%E4%BB%96%E6%8F%90%E8%AD%B0%E5%85%A8%E6%B0%91%E6%8C%81%E8%82%A1%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1-%E7%B6%B2%E9%BB%9E%E6%9C%80%E5%A4%A7%E9%9A%B1%E6%86%82-%E5%85%88%E6%9A%B4%E6%BC%B2%E5%86%8D%E6%9A%B4%E8%B7%8C-062500016.html)（Yahoo 奇摩台股）\n- [利多] [台股收漲768.89點 收38040.02點](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2768-89%E9%BB%9E-%E6%94%B638040-02%E9%BB%9E-061000860.html)（Yahoo 奇摩台股）\n- [中性] [超商福袋搭台股熱！7-11頭獎300萬買0050 萊爾富抽台積電2張](https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E7%A6%8F%E8%A2%8B%E6%90%AD%E5%8F%B0%E8%82%A1%E7%86%B1-7-11%E9%A0%AD%E7%8D%8E300%E8%90%AC%E8%B2%B70050-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%8A%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%BC%B5-060900833.html)（Yahoo 奇摩台股）\n\n### 總經與央行 (11 則)\n- [中性] [美中貿易戰休兵再延長半年 川普：避免關稅爭端升高](https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E6%88%B0%E4%BC%91%E5%85%B5%E5%86%8D%E5%BB%B6%E9%95%B7%E5%8D%8A%E5%B9%B4-%E5%B7%9D%E6%99%AE-%E9%81%BF%E5%85%8D%E9%97%9C%E7%A8%85%E7%88%AD%E7%AB%AF%E5%8D%87%E9%AB%98-044500373.html)（Yahoo 奇摩國際財經）\n- [中性] [央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTnVoZm1ySmc3SElHWXNnZWhCMmRPMkRVbzFRLTFIZzZtQWZEVzB2azE5ZDRwUU5YVHM1bXFiNk9YaEJZTWRjWHkxNDFTaXpjNE55aC00ZE9tMXdpUmMtVEdYMU5sVjdXSWtPaXdIYnF6NEVuYkJ2OGRHY3ZPT2ZVTnRMc21HSDc4c2VObkVGQk80b1ZmUFRfdG9GUWFrdXNEeXdwRFVwRDhXUVE5NDRmcHBSa2NpTHNjdjRmT2tYMU5HOE5jLUpMNW80YzZMNUNhczhuYW9ZdHA5YkU5a1RoVnJnQmY5UFR4MkpmSHNPcTQzaGpBN2ZTcFhzMGFPSW9KN0JIdGRYUU1LWWk1UDU1ZFlEUllEU2g5QmxUWkNGUDlFRXU0TGo1NTEyaUVVdktpQzdjMTlkZHVPY0thb2ZGdVJsWFNaYTJSRHZJY1dVY1dYUV9ReXctYjlWWkxtUQ?oc=5)（Yahoo股市）\n- [中性] [美中關稅休兵、科技戰未停！台經院示警AI代工廠新挑戰](https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E9%97%9C%E7%A8%85%E4%BC%91%E5%85%B5-%E7%A7%91%E6%8A%80%E6%88%B0%E6%9C%AA%E5%81%9C-%E5%8F%B0%E7%B6%93%E9%99%A2%E7%A4%BA%E8%AD%A6ai%E4%BB%A3%E5%B7%A5%E5%BB%A0%E6%96%B0%E6%8C%91%E6%88%B0-042353041.html)（Yahoo 奇摩國際財經）\n\n### 匯率與債市 (9 則)\n- [利多] [台股漲768.89點](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%BC%B2768-89%E9%BB%9E-054915687.html)（Yahoo 奇摩台股）\n- [利多] [Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates](https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5)（CNBC）\n- [中性] [《強勢美股特報》LPG,AXTI等2檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-lpg-axti%E7%AD%892%E6%AA%94-050400052.html)（Yahoo 奇摩國際財經）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "noon",
+  "sessionLabel": "台股午報 (13:30)"
+}
