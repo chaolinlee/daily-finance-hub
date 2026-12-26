@@ -1,0 +1,612 @@
+{
+  "id": "2026-12-26-evening",
+  "dateKey": "2026-12-26",
+  "generatedAt": "2026-12-26T11:49:33.826Z",
+  "taipeiTime": "2026/12/26 19:49",
+  "mode": "live",
+  "headline": "[美股晚報] 台股走揚 +2.06%、美股標普收紅 +0.71%，焦點聚焦「半導體與AI」",
+  "sentiment": {
+    "score": 77,
+    "label": "偏多樂觀",
+    "tone": "bullish",
+    "breakdown": {
+      "upCount": 12,
+      "downCount": 2,
+      "flatCount": 0,
+      "avgEquityChange": 1.14,
+      "vixPrice": 14.82,
+      "bullNews": 19,
+      "bearNews": 5,
+      "neutralNews": 56
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,040.02 點（+2.06%）；台積電報 2,120.00 元（+2.66%）。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,430.93（+0.71%），NASDAQ +0.63%，費城半導體 -0.90%，焦點強勢股為 Microsoft（+1.40%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 32.98（-0.21%）；美債10年殖利率 5.03%；VIX 恐慌指數 14.82（-5.48%）；黃金 3,646.70；WTI原油 80.93；BTC 49,255 美元（-1.21%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（44 則）、美股市場（37 則）、台股焦點（29 則）；語意統計偏多 19 則、偏空 5 則、中性 56 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2120,
+      "changePercent": 2.663438256658596,
+      "category": "tw"
+    },
+    {
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "price": 89.25,
+      "changePercent": 2.5272795762386395,
+      "category": "tw"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "price": 225,
+      "changePercent": 2.5056947608200453,
+      "category": "tw"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 296,
+      "changePercent": 2.2452504317789295,
+      "category": "tw"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 49255.04,
+      "changePercent": -1.2056469674576884,
+      "category": "crypto"
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1572.59,
+      "changePercent": -0.9594703347156222,
+      "category": "crypto"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "changePercent": -0.8952712665462697,
+      "category": "us"
+    },
+    {
+      "symbol": "TSM",
+      "name": "台積電 ADR",
+      "price": 348.11,
+      "changePercent": -0.49735774565079427,
+      "category": "us"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "半導體與AI",
+      "count": 44,
+      "bullish": 14,
+      "bearish": 2,
+      "items": [
+        {
+          "id": "18a0e559178a",
+          "title": "台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡 年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道",
+          "summary": "本周【投資早知道】聚焦在台股ETF新兵00428A 主動選股＋月配息 1月4日開募；2026最後3個交易日看這裡，半導體ETF稱霸一整年，年初換股效應要注意；聯準會12月升息會議紀錄12月30日出爐，",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1etf%E6%96%B0%E5%85%B5%EF%BC%8100428a-1%E6%9C%884%E6%97%A5%E9%96%8B%E5%8B%9F-2026%E6%9C%80%E5%BE%8C3%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E7%9C%8B%E9%80%99%E8%A3%A1-%E5%B9%B4%E5%88%9D%E6%8F%9B%E8%82%A1%E6%95%88%E6%87%89%E8%A6%81%E6%B3%A8%E6%84%8F-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E5%8D%87%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E5%87%BA%E7%88%90-%E6%8F%AD%E9%9C%B22027%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F%E9%97%9C%E9%8D%B5%E7%B4%B0%E7%AF%80-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B2%B9%E5%83%B9%E5%87%8D%E6%BC%B2%EF%BC%81%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-114727433.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:47:27.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "fe4f80c06f9c",
+          "title": "就業下滑美聯儲仍升息！2027美股可能走勢曝",
+          "summary": "[NOWNEWS今日新聞]隨人工智慧（AI）基礎設施的鉅額投資能否帶來相應回報引來越來越多質疑，美股標普500指數與那斯達克指數於11月陷入修正區間，近期更面臨利率走升的嚴峻挑戰。美國聯準會（Fed）",
+          "link": "https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:29:33.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2a12e52037e4",
+          "title": "高階載板大缺貨！輝達攜手景碩、博通新加坡廠提前開幕 4台廠加速擴產",
+          "summary": "[FTNN新聞網]實習記者藍彥欣／台北報導全球AI晶片需求持續升溫，高階ABF載板產能供不應求。日本載板龍頭揖斐電（Ibiden）社長河島浩二透露，即使規劃投入2兆...",
+          "link": "https://tw.stock.yahoo.com/news/%E9%AB%98%E9%9A%8E%E8%BC%89%E6%9D%BF%E5%A4%A7%E7%BC%BA%E8%B2%A8-%E8%BC%9D%E9%81%94%E6%94%9C%E6%89%8B%E6%99%AF%E7%A2%A9-%E5%8D%9A%E9%80%9A%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%BB%A0%E6%8F%90%E5%89%8D%E9%96%8B%E5%B9%95-4%E5%8F%B0%E5%BB%A0%E5%8A%A0%E9%80%9F%E6%93%B4%E7%94%A2-105000314.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T10:50:00.000Z",
+          "topics": [
+            "半導體與AI"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "73d55b5e4791",
+          "title": "黃仁勳受訪反惹議！美投資大咖轟醜聞「滴水穿石」傷輝達 應下台換董事會",
+          "summary": "[FTNN新聞網]記者周孫磊／綜合報導輝達（NVIDIA）執行長黃仁勳婚外情及國安風波尚未落幕，不過他先前已出面接受媒體專訪，此舉卻引發不少輿論質疑，美國知名...",
+          "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8F%97%E8%A8%AA%E5%8F%8D%E6%83%B9%E8%AD%B0-%E7%BE%8E%E6%8A%95%E8%B3%87%E5%A4%A7%E5%92%96%E8%BD%9F%E9%86%9C%E8%81%9E-%E6%BB%B4%E6%B0%B4%E7%A9%BF%E7%9F%B3-%E5%82%B7%E8%BC%9D%E9%81%94-%E6%87%89%E4%B8%8B%E5%8F%B0%E6%8F%9B%E8%91%A3%E4%BA%8B%E6%9C%83-102500297.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T10:25:00.000Z",
+          "topics": [
+            "半導體與AI"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "美股市場",
+      "count": 37,
+      "bullish": 4,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "fe4f80c06f9c",
+          "title": "就業下滑美聯儲仍升息！2027美股可能走勢曝",
+          "summary": "[NOWNEWS今日新聞]隨人工智慧（AI）基礎設施的鉅額投資能否帶來相應回報引來越來越多質疑，美股標普500指數與那斯達克指數於11月陷入修正區間，近期更面臨利率走升的嚴峻挑戰。美國聯準會（Fed）",
+          "link": "https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:29:33.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "ec748319daaf",
+          "title": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元",
+          "summary": "高盛、野村預期Fed 2027年仍有升息空間，短期借貸成本恐難明顯下降。 大摩看標普500仍有約20%上漲空間，小摩則將目標由8200點下調至7700點。 Bernstein估四大科技2027年資本支",
+          "link": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%872027%E5%B9%B4%E5%B1%95%E6%9C%9B-%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B%E6%9C%AA%E9%80%80-%E7%BE%8E%E8%82%A1%E5%A4%9A%E7%A9%BA%E5%88%86%E6%AD%A7-ai%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E9%A3%86%E8%87%B39250%E5%84%84%E7%BE%8E%E5%85%83-101004998.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T10:10:04.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "8ca902109cf3",
+          "title": "快訊／連33度凍漲！中油宣布下週汽柴油價格維持不調整",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE81eXVaaWVYNWxmT29BN0ZDX19zQmhwaU9Zbkdqb0RzWFpmWjVpc05MZHc3dGc1VUpKZ2NZa2wzM0oyMnA5YmNDYnJuNE1kMEk4aUE4TA?oc=5\" target=\"_blank\">快訊／連33度凍漲！中油宣布下週汽柴油價格維持不調整</a> <font color=\"#6f6f6f\">東森新聞</fon...",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81eXVaaWVYNWxmT29BN0ZDX19zQmhwaU9Zbkdqb0RzWFpmWjVpc05MZHc3dGc1VUpKZ2NZa2wzM0oyMnA5YmNDYnJuNE1kMEk4aUE4TA?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "東森新聞",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T09:38:00.000Z",
+          "topics": [
+            "美股市場",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "ccaeef0cfcf9",
+          "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+          "summary": "美銀報告稱，美股2027年恐先蹲後跳，標普500首季承壓、第四季有望再走揚。 美銀估10年期美債殖利率明年上看5.6%，美元仍有上漲空間，黃金則可能先跌至3135美元。 融資餘額降溫與費半死亡交叉恐放",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E9%8A%80%E9%A0%90%E6%B8%AC2027%E7%BE%8E%E8%82%A1-%E7%BE%8E%E5%85%83-%E9%BB%83%E9%87%91%E5%92%8C%E5%8E%9F%E6%B2%B9-%E6%A8%99%E6%99%AE500%E6%81%90%E5%85%88%E8%B7%8C%E5%BE%8C%E6%BC%B2-10%E5%B9%B4%E6%9C%9F%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E4%B8%8A%E7%9C%8B5-091007533.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T09:10:07.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 29,
+      "bullish": 14,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "18a0e559178a",
+          "title": "台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡 年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道",
+          "summary": "本周【投資早知道】聚焦在台股ETF新兵00428A 主動選股＋月配息 1月4日開募；2026最後3個交易日看這裡，半導體ETF稱霸一整年，年初換股效應要注意；聯準會12月升息會議紀錄12月30日出爐，",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1etf%E6%96%B0%E5%85%B5%EF%BC%8100428a-1%E6%9C%884%E6%97%A5%E9%96%8B%E5%8B%9F-2026%E6%9C%80%E5%BE%8C3%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E7%9C%8B%E9%80%99%E8%A3%A1-%E5%B9%B4%E5%88%9D%E6%8F%9B%E8%82%A1%E6%95%88%E6%87%89%E8%A6%81%E6%B3%A8%E6%84%8F-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E5%8D%87%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E5%87%BA%E7%88%90-%E6%8F%AD%E9%9C%B22027%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F%E9%97%9C%E9%8D%B5%E7%B4%B0%E7%AF%80-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B2%B9%E5%83%B9%E5%87%8D%E6%BC%B2%EF%BC%81%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-114727433.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:47:27.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "a4dab47eff53",
+          "title": "75萬人注意！「人氣ETF」最新持股洗牌 翻倍狂掃大聯大、鴻海暴增4千張",
+          "summary": "擁有75萬受益人的熱門ETF 00406A最新持股異動曝光，近期大動作加碼大聯大讓持股翻倍，狂掃鴻海4000張，並持續敲進重電股華城；不過嘉基則成為唯一被減碼標的，苦吞連9砍。00406A近期以日均量",
+          "link": "https://tw.news.yahoo.com/75%E8%90%AC%E4%BA%BA%E6%B3%A8%E6%84%8F-%E4%BA%BA%E6%B0%A3etf-%E6%9C%80%E6%96%B0%E6%8C%81%E8%82%A1%E6%B4%97%E7%89%8C-%E7%BF%BB%E5%80%8D%E7%8B%82%E6%8E%83%E5%A4%A7%E8%81%AF%E5%A4%A7-%E9%B4%BB%E6%B5%B7%E6%9A%B4%E5%A2%9E4%E5%8D%83%E5%BC%B5-112300428.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:23:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2317.TW"
+          ]
+        },
+        {
+          "id": "a9a02b729bab",
+          "title": "「取消漲跌幅限制」更快落底？新手拋台股解方 一堆人嚇壞：腰斬變17K",
+          "summary": "台股震盪引發股民熱議，一名網友在PTT發文擔憂大盤高低點下移，大膽建議政府應暫時取消融券放空與漲跌幅限制，僅保留熔斷機制，讓賣壓一次釋放以加速落底。此話題引發兩極看法，部分網友認為能讓籌碼更乾淨，但反",
+          "link": "https://tw.news.yahoo.com/%E5%8F%96%E6%B6%88%E6%BC%B2%E8%B7%8C%E5%B9%85%E9%99%90%E5%88%B6-%E6%9B%B4%E5%BF%AB%E8%90%BD%E5%BA%95-%E6%96%B0%E6%89%8B%E6%8B%8B%E5%8F%B0%E8%82%A1%E8%A7%A3%E6%96%B9-%E5%A0%86%E4%BA%BA%E5%9A%87%E5%A3%9E-%E8%85%B0%E6%96%AC%E8%AE%8A17k-110000595.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:00:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "7a6969ec9d68",
+          "title": "台股回血驚險守住38K 不敗教主點名封關前行情「看它」",
+          "summary": "台股本週震盪，24日回彈收在38040.02點。達人陳重銘分析，外資買超後將進入聖誕長假，年底行情關鍵在於投信動向，若投信轉為買方則年底作帳行情有戲。此外，美國晶片管制法案將簽署恐令AI股波動，提醒投",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%9B%9E%E8%A1%80%E9%A9%9A%E9%9A%AA%E5%AE%88%E4%BD%8F38k-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB%E9%BB%9E%E5%90%8D%E5%B0%81%E9%97%9C%E5%89%8D%E8%A1%8C%E6%83%85-%E7%9C%8B%E5%AE%83-101300523.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T10:13:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "企業財報",
+      "count": 10,
+      "bullish": 5,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "711879211419",
+          "title": "抱緊台塑.聯發科 擎邦訂單創新高！",
+          "summary": "財經中心／綜合報導國泰證期研究部整理擎邦(6122)法說會之重點摘要：在建工程與今年簽約金額均創歷史新高。2026第四季起至2029年為認列高峰，短單比重提升。台塑新智能二次配預計2027年1月左右發",
+          "link": "https://tw.stock.yahoo.com/news/%E6%8A%B1%E7%B7%8A%E5%8F%B0%E5%A1%91-%E8%81%AF%E7%99%BC%E7%A7%91-%E6%93%8E%E9%82%A6%E8%A8%82%E5%96%AE%E5%89%B5%E6%96%B0%E9%AB%98-084430419.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T08:44:30.000Z",
+          "topics": [
+            "半導體與AI",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2454.TW"
+          ]
+        },
+        {
+          "id": "3f2267a6fb3f",
+          "title": "美中貿易休戰晶片戰卻一觸即發…下周開盤前五件值得回顧的國際大事| 全球財經| 全球",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwaW00eFdoRFAzTnY5UXktRGtLdlVoYTM0dG9adUNhaTVUZTlvRjJaRXZrM1FpZU0yd2hzREtpcDNWZ1lDVVlIaWVJeDBwZHQ3?oc=5\" target=\"_blank\">美中貿易休戰晶片戰卻一觸即發…下周開盤前五件值得回顧的國際大事| 全球財經| 全球</a> <font color=\"#6f6f6f\">...",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwaW00eFdoRFAzTnY5UXktRGtLdlVoYTM0dG9adUNhaTVUZTlvRjJaRXZrM1FpZU0yd2hzREtpcDNWZ1lDVVlIaWVJeDBwZHQ3?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "UDN",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T08:25:01.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "49a79b9325c0",
+          "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
+          "summary": "[FTNN新聞網]記者蕭廷芬／綜合報導台股2026年封關倒數，本週加權指數下跌397.36點、跌幅1.03%，收在38040.02點，外資卻逆勢買超上市股票約671億元。其中，華...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A11%E6%9C%88%E5%BA%95%E6%8B%9A4%E8%90%AC4%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%A9%AB%E6%8E%83-%E9%80%9915%E6%AA%94-%E5%8F%B0%E5%85%89%E9%9B%BBeps%E6%9A%B4%E5%A2%9E165-%E5%8F%97%E9%9D%92%E7%9D%9E-080700844.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T08:07:00.000Z",
+          "topics": [
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "f7ef341d7b33",
+          "title": "2027台股》AI需求太強反成隱憂？法人揭4大關卡 ASIC出貨估增8成",
+          "summary": "AI需求過於強勁，反而成為產業發展的隱憂？統一投顧總經理廖婉婷指出，AI供應鏈因供需失衡，利潤過度集中於上游，下游業者卻面臨獲利不佳、融資需求暴增等壓力，加上資金、電力、政策及規格升級等四大關卡，AI",
+          "link": "https://tw.news.yahoo.com/2027%E5%8F%B0%E8%82%A1-ai%E9%9C%80%E6%B1%82%E5%A4%AA%E5%BC%B7%E5%8F%8D%E6%88%90%E9%9A%B1%E6%86%82-%E6%B3%95%E4%BA%BA%E6%8F%AD4%E5%A4%A7%E9%97%9C%E5%8D%A1-asic%E5%87%BA%E8%B2%A8%E4%BC%B0%E5%A2%9E8%E6%88%90-065936384.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T06:59:36.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 9,
+      "bullish": 0,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "18a0e559178a",
+          "title": "台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡 年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道",
+          "summary": "本周【投資早知道】聚焦在台股ETF新兵00428A 主動選股＋月配息 1月4日開募；2026最後3個交易日看這裡，半導體ETF稱霸一整年，年初換股效應要注意；聯準會12月升息會議紀錄12月30日出爐，",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1etf%E6%96%B0%E5%85%B5%EF%BC%8100428a-1%E6%9C%884%E6%97%A5%E9%96%8B%E5%8B%9F-2026%E6%9C%80%E5%BE%8C3%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E7%9C%8B%E9%80%99%E8%A3%A1-%E5%B9%B4%E5%88%9D%E6%8F%9B%E8%82%A1%E6%95%88%E6%87%89%E8%A6%81%E6%B3%A8%E6%84%8F-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E5%8D%87%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E5%87%BA%E7%88%90-%E6%8F%AD%E9%9C%B22027%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F%E9%97%9C%E9%8D%B5%E7%B4%B0%E7%AF%80-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B2%B9%E5%83%B9%E5%87%8D%E6%BC%B2%EF%BC%81%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-114727433.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:47:27.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "fe4f80c06f9c",
+          "title": "就業下滑美聯儲仍升息！2027美股可能走勢曝",
+          "summary": "[NOWNEWS今日新聞]隨人工智慧（AI）基礎設施的鉅額投資能否帶來相應回報引來越來越多質疑，美股標普500指數與那斯達克指數於11月陷入修正區間，近期更面臨利率走升的嚴峻挑戰。美國聯準會（Fed）",
+          "link": "https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T11:29:33.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "ccaeef0cfcf9",
+          "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+          "summary": "美銀報告稱，美股2027年恐先蹲後跳，標普500首季承壓、第四季有望再走揚。 美銀估10年期美債殖利率明年上看5.6%，美元仍有上漲空間，黃金則可能先跌至3135美元。 融資餘額降溫與費半死亡交叉恐放",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E9%8A%80%E9%A0%90%E6%B8%AC2027%E7%BE%8E%E8%82%A1-%E7%BE%8E%E5%85%83-%E9%BB%83%E9%87%91%E5%92%8C%E5%8E%9F%E6%B2%B9-%E6%A8%99%E6%99%AE500%E6%81%90%E5%85%88%E8%B7%8C%E5%BE%8C%E6%BC%B2-10%E5%B9%B4%E6%9C%9F%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E4%B8%8A%E7%9C%8B5-091007533.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T09:10:07.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "2d019ed1f0a1",
+          "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUc...",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "AP News",
+          "lang": "en",
+          "publishedAt": "2026-12-26T09:00:00.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 4,
+      "bullish": 1,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "1c4c383feaee",
+          "title": "台股2027有望挑戰4萬4000 驚見外資押寶15檔",
+          "summary": "新台幣雖貶值，但外資近期在台股逆勢買超逾700億元，積極布局新年行情。法人點名華南金、台光電、智邦、奇鋐等15檔具備累計EPS年增、本益比低於近三年平均優勢的個股受關注。展望後市，隨著美國新國會開議、",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A12027%E6%9C%89%E6%9C%9B%E6%8C%91%E6%88%B04%E8%90%AC4000-%E9%A9%9A%E8%A6%8B%E5%A4%96%E8%B3%87%E6%8A%BC%E5%AF%B615%E6%AA%94-065500799.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T06:55:00.000Z",
+          "topics": [
+            "台股焦點",
+            "匯率與債市",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "8c3a3116b44b",
+          "title": "軟銀SB Energy IPO無限期喊停！OpenAI星際之門5000億美元資料中心面臨融資危機",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KSUFtZG15aUJuSlFUbE9Xc1dRRVA5RDNWQW4xYS16aVNvZ0RpNG5raVp5Y2xSaGhlQmg3N01qbUd3M2cydXVneERndXlrRDg?oc=5\" target=\"_blank\">軟銀SB Energy IPO無限期喊停！OpenAI星際之門5000億美元資料中心面臨融資危機</a> <font color=\"#6f...",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KSUFtZG15aUJuSlFUbE9Xc1dRRVA5RDNWQW4xYS16aVNvZ0RpNG5raVp5Y2xSaGhlQmg3N01qbUd3M2cydXVneERndXlrRDg?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "鉅亨網",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T06:10:02.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "539dce84967c",
+          "title": "金價13年來最慘！華爾街看好明年彈逾兩成重返5000美元靠兩關鍵| 全球財經| 全球",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMcmlpZ0M0TElBNXBGVnNzSU11dFRlTElvbU9fNjBUSzdIQlk2WjdaR2RfM2VXeWtqdE1qM3NYOXlYZ1BpbHNacFo1N3NmMVRq?oc=5\" target=\"_blank\">金價13年來最慘！華爾街看好明年彈逾兩成重返5000美元靠兩關鍵| 全球財經| 全球</a> <font color=\"#6f6f6f\"...",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMcmlpZ0M0TElBNXBGVnNzSU11dFRlTElvbU9fNjBUSzdIQlk2WjdaR2RfM2VXeWtqdE1qM3NYOXlYZ1BpbHNacFo1N3NmMVRq?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "UDN",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T03:18:59.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "7fbb99a74a00",
+          "title": "女股神「二顧茅廬」搶進 加碼台積電ADR近2千萬美元",
+          "summary": "財經網站24/7 Wall St.揭露，方舟投資在15至23日的台積電ADR持股增加20.1%。方舟投資23日透過旗下兩檔ETF，買進25733股台積電ADR，其中「方舟創新ETF」買進16557股，",
+          "link": "https://tw.news.yahoo.com/%E5%A5%B3%E8%82%A1%E7%A5%9E-%E4%BA%8C%E9%A1%A7%E8%8C%85%E5%BB%AC-%E6%90%B6%E9%80%B2-%E5%8A%A0%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%BF%912%E5%8D%83%E8%90%AC%E7%BE%8E%E5%85%83-015713990.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-26T01:57:13.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-26 · 美股晚報 (22:00))\n\n> **產出時間**：2026/12/26 19:49 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：77/100（偏多樂觀）\n\n## 一、今日核心摘要\n**台股走揚 +2.06%、美股標普收紅 +0.71%，焦點聚焦「半導體與AI」**\n\n- **台股動向**：加權指數報 38,040.02 點（+2.06%）；台積電報 2,120.00 元（+2.66%）。\n- **美股與科技**：S&P 500 報 7,430.93（+0.71%），NASDAQ +0.63%，費城半導體 -0.90%，焦點強勢股為 Microsoft（+1.40%）。\n- **總經匯率與大宗**：美元/台幣 32.98（-0.21%）；美債10年殖利率 5.03%；VIX 恐慌指數 14.82（-5.48%）；黃金 3,646.70；WTI原油 80.93；BTC 49,255 美元（-1.21%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（44 則）、美股市場（37 則）、台股焦點（29 則）；語意統計偏多 19 則、偏空 5 則、中性 56 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,040.02 | +2.06% | 台股 | 2026/12/24 13:33 |\n| 台積電 | `2330.TW` | 2,120.00 | +2.66% | 台股 | 2026/12/24 13:30 |\n| 鴻海 | `2317.TW` | 225.00 | +2.51% | 台股 | 2026/12/24 13:30 |\n| 聯發科 | `2454.TW` | 3,515.00 | +0.14% | 台股 | 2026/12/24 13:30 |\n| 廣達 | `2382.TW` | 296.00 | +2.25% | 台股 | 2026/12/24 13:30 |\n| 元大台灣50 | `0050.TW` | 89.25 | +2.53% | 台股 | 2026/12/24 13:30 |\n| S&P 500 | `^GSPC` | 7,430.93 | +0.71% | 美股 | 2026/12/25 02:41 |\n| NASDAQ | `^IXIC` | 25,187.15 | +0.63% | 美股 | 2026/12/25 03:15 |\n| 道瓊工業 | `^DJI` | 50,539.15 | +0.86% | 美股 | 2026/12/25 02:50 |\n| 費城半導體 | `^SOX` | 9,743.25 | -0.90% | 美股 | 2026/12/25 03:15 |\n| NVIDIA | `NVDA` | 141.83 | +0.72% | 美股 | 2026/12/25 02:00 |\n| Apple | `AAPL` | 345.67 | +0.95% | 美股 | 2026/12/25 02:00 |\n| Microsoft | `MSFT` | 466.63 | +1.40% | 美股 | 2026/12/25 02:00 |\n| 台積電 ADR | `TSM` | 348.11 | -0.50% | 美股 | 2026/12/25 02:00 |\n| 美元 / 台幣 | `TWD=X` | 32.98 | -0.21% | 總經/大宗 | 2026/12/26 12:31 |\n| 美元指數 DXY | `DX-Y.NYB` | 106.06 | -0.29% | 總經/大宗 | 2026/12/25 07:04 |\n| 美債10年殖利率 | `^TNX` | 5.03 | +0.00% | 總經/大宗 | 2026/12/25 03:59 |\n| VIX 恐慌指數 | `^VIX` | 14.82 | -5.48% | 總經/大宗 | 2026/12/25 02:15 |\n| 黃金期貨 | `GC=F` | 3,646.70 | +0.78% | 總經/大宗 | 2026/12/25 02:44 |\n| WTI 原油 | `CL=F` | 80.93 | -0.44% | 總經/大宗 | 2026/12/25 02:44 |\n| Bitcoin | `BTC-USD` | 49,255.04 | -1.21% | 加密資產 | 2026/12/26 19:49 |\n| Ethereum | `ETH-USD` | 1,572.59 | -0.96% | 加密資產 | 2026/12/26 19:49 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：台積電 (+2.66%)、元大台灣50 (+2.53%)、鴻海 (+2.51%)、廣達 (+2.25%)\n- **相對弱勢**：Bitcoin (-1.21%)、Ethereum (-0.96%)、費城半導體 (-0.90%)、台積電 ADR (-0.50%)\n\n## 四、分類新聞焦點匯總\n### 半導體與AI (44 則)\n- [中性] [台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡 年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1etf%E6%96%B0%E5%85%B5%EF%BC%8100428a-1%E6%9C%884%E6%97%A5%E9%96%8B%E5%8B%9F-2026%E6%9C%80%E5%BE%8C3%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E7%9C%8B%E9%80%99%E8%A3%A1-%E5%B9%B4%E5%88%9D%E6%8F%9B%E8%82%A1%E6%95%88%E6%87%89%E8%A6%81%E6%B3%A8%E6%84%8F-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E5%8D%87%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E5%87%BA%E7%88%90-%E6%8F%AD%E9%9C%B22027%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F%E9%97%9C%E9%8D%B5%E7%B4%B0%E7%AF%80-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B2%B9%E5%83%B9%E5%87%8D%E6%BC%B2%EF%BC%81%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-114727433.html)（Yahoo 奇摩台股）\n- [中性] [就業下滑美聯儲仍升息！2027美股可能走勢曝](https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html)（Yahoo 奇摩國際財經）\n- [中性] [高階載板大缺貨！輝達攜手景碩、博通新加坡廠提前開幕 4台廠加速擴產](https://tw.stock.yahoo.com/news/%E9%AB%98%E9%9A%8E%E8%BC%89%E6%9D%BF%E5%A4%A7%E7%BC%BA%E8%B2%A8-%E8%BC%9D%E9%81%94%E6%94%9C%E6%89%8B%E6%99%AF%E7%A2%A9-%E5%8D%9A%E9%80%9A%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%BB%A0%E6%8F%90%E5%89%8D%E9%96%8B%E5%B9%95-4%E5%8F%B0%E5%BB%A0%E5%8A%A0%E9%80%9F%E6%93%B4%E7%94%A2-105000314.html)（Yahoo 奇摩國際財經）\n\n### 美股市場 (37 則)\n- [中性] [就業下滑美聯儲仍升息！2027美股可能走勢曝](https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html)（Yahoo 奇摩國際財經）\n- [中性] [外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元](https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%872027%E5%B9%B4%E5%B1%95%E6%9C%9B-%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B%E6%9C%AA%E9%80%80-%E7%BE%8E%E8%82%A1%E5%A4%9A%E7%A9%BA%E5%88%86%E6%AD%A7-ai%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E9%A3%86%E8%87%B39250%E5%84%84%E7%BE%8E%E5%85%83-101004998.html)（Yahoo 奇摩國際財經）\n- [中性] [快訊／連33度凍漲！中油宣布下週汽柴油價格維持不調整](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81eXVaaWVYNWxmT29BN0ZDX19zQmhwaU9Zbkdqb0RzWFpmWjVpc05MZHc3dGc1VUpKZ2NZa2wzM0oyMnA5YmNDYnJuNE1kMEk4aUE4TA?oc=5)（東森新聞）\n\n### 台股焦點 (29 則)\n- [中性] [台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡 年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1etf%E6%96%B0%E5%85%B5%EF%BC%8100428a-1%E6%9C%884%E6%97%A5%E9%96%8B%E5%8B%9F-2026%E6%9C%80%E5%BE%8C3%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E7%9C%8B%E9%80%99%E8%A3%A1-%E5%B9%B4%E5%88%9D%E6%8F%9B%E8%82%A1%E6%95%88%E6%87%89%E8%A6%81%E6%B3%A8%E6%84%8F-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E5%8D%87%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E5%87%BA%E7%88%90-%E6%8F%AD%E9%9C%B22027%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F%E9%97%9C%E9%8D%B5%E7%B4%B0%E7%AF%80-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B2%B9%E5%83%B9%E5%87%8D%E6%BC%B2%EF%BC%81%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-114727433.html)（Yahoo 奇摩台股）\n- [中性] [75萬人注意！「人氣ETF」最新持股洗牌 翻倍狂掃大聯大、鴻海暴增4千張](https://tw.news.yahoo.com/75%E8%90%AC%E4%BA%BA%E6%B3%A8%E6%84%8F-%E4%BA%BA%E6%B0%A3etf-%E6%9C%80%E6%96%B0%E6%8C%81%E8%82%A1%E6%B4%97%E7%89%8C-%E7%BF%BB%E5%80%8D%E7%8B%82%E6%8E%83%E5%A4%A7%E8%81%AF%E5%A4%A7-%E9%B4%BB%E6%B5%B7%E6%9A%B4%E5%A2%9E4%E5%8D%83%E5%BC%B5-112300428.html)（Yahoo 奇摩台股）\n- [中性] [「取消漲跌幅限制」更快落底？新手拋台股解方 一堆人嚇壞：腰斬變17K](https://tw.news.yahoo.com/%E5%8F%96%E6%B6%88%E6%BC%B2%E8%B7%8C%E5%B9%85%E9%99%90%E5%88%B6-%E6%9B%B4%E5%BF%AB%E8%90%BD%E5%BA%95-%E6%96%B0%E6%89%8B%E6%8B%8B%E5%8F%B0%E8%82%A1%E8%A7%A3%E6%96%B9-%E5%A0%86%E4%BA%BA%E5%9A%87%E5%A3%9E-%E8%85%B0%E6%96%AC%E8%AE%8A17k-110000595.html)（Yahoo 奇摩台股）\n\n### 企業財報 (10 則)\n- [利多] [抱緊台塑.聯發科 擎邦訂單創新高！](https://tw.stock.yahoo.com/news/%E6%8A%B1%E7%B7%8A%E5%8F%B0%E5%A1%91-%E8%81%AF%E7%99%BC%E7%A7%91-%E6%93%8E%E9%82%A6%E8%A8%82%E5%96%AE%E5%89%B5%E6%96%B0%E9%AB%98-084430419.html)（Yahoo 奇摩台股）\n- [中性] [美中貿易休戰晶片戰卻一觸即發…下周開盤前五件值得回顧的國際大事| 全球財經| 全球](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwaW00eFdoRFAzTnY5UXktRGtLdlVoYTM0dG9adUNhaTVUZTlvRjJaRXZrM1FpZU0yd2hzREtpcDNWZ1lDVVlIaWVJeDBwZHQ3?oc=5)（UDN）\n- [利多] [台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A11%E6%9C%88%E5%BA%95%E6%8B%9A4%E8%90%AC4%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%A9%AB%E6%8E%83-%E9%80%9915%E6%AA%94-%E5%8F%B0%E5%85%89%E9%9B%BBeps%E6%9A%B4%E5%A2%9E165-%E5%8F%97%E9%9D%92%E7%9D%9E-080700844.html)（Yahoo 奇摩台股）\n\n### 總經與央行 (9 則)\n- [中性] [台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡 年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1etf%E6%96%B0%E5%85%B5%EF%BC%8100428a-1%E6%9C%884%E6%97%A5%E9%96%8B%E5%8B%9F-2026%E6%9C%80%E5%BE%8C3%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E7%9C%8B%E9%80%99%E8%A3%A1-%E5%B9%B4%E5%88%9D%E6%8F%9B%E8%82%A1%E6%95%88%E6%87%89%E8%A6%81%E6%B3%A8%E6%84%8F-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E5%8D%87%E6%81%AF%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E5%87%BA%E7%88%90-%E6%8F%AD%E9%9C%B22027%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F%E9%97%9C%E9%8D%B5%E7%B4%B0%E7%AF%80-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B2%B9%E5%83%B9%E5%87%8D%E6%BC%B2%EF%BC%81%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-114727433.html)（Yahoo 奇摩台股）\n- [中性] [就業下滑美聯儲仍升息！2027美股可能走勢曝](https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html)（Yahoo 奇摩國際財經）\n- [利空] [美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%](https://tw.stock.yahoo.com/news/%E7%BE%8E%E9%8A%80%E9%A0%90%E6%B8%AC2027%E7%BE%8E%E8%82%A1-%E7%BE%8E%E5%85%83-%E9%BB%83%E9%87%91%E5%92%8C%E5%8E%9F%E6%B2%B9-%E6%A8%99%E6%99%AE500%E6%81%90%E5%85%88%E8%B7%8C%E5%BE%8C%E6%BC%B2-10%E5%B9%B4%E6%9C%9F%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E4%B8%8A%E7%9C%8B5-091007533.html)（Yahoo 奇摩國際財經）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "evening",
+  "sessionLabel": "美股晚報 (22:00)"
+}
