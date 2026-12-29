@@ -1,0 +1,601 @@
+{
+  "id": "2026-12-30-morning",
+  "dateKey": "2026-12-30",
+  "generatedAt": "2026-12-29T20:59:27.518Z",
+  "taipeiTime": "2026/12/30 04:59",
+  "mode": "live",
+  "headline": "[早盤晨報] 台股走揚 +2.39%、美股標普承壓 -0.33%，焦點聚焦「半導體與AI」",
+  "sentiment": {
+    "score": 52,
+    "label": "中性觀望",
+    "tone": "neutral",
+    "breakdown": {
+      "upCount": 5,
+      "downCount": 9,
+      "flatCount": 0,
+      "avgEquityChange": 0.48,
+      "vixPrice": 15.55,
+      "bullNews": 18,
+      "bearNews": 12,
+      "neutralNews": 50
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,774.44 點（+2.39%）；台積電報 2,140.00 元（+0.94%）；追蹤標的中以 聯發科（+5.76%）表現最突出。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,394.46（-0.33%），NASDAQ -0.60%，費城半導體 -1.92%，焦點強勢股為 道瓊工業（-0.04%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 32.99（+0.02%）；美債10年殖利率 5.06%；VIX 恐慌指數 15.55（+0.78%）；黃金 3,556.50；WTI原油 78.74；BTC 47,897 美元（-2.18%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（31 則）、美股市場（25 則）、台股焦點（22 則）；語意統計偏多 18 則、偏空 12 則、中性 50 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "2454.TW",
+      "name": "聯發科",
+      "price": 3675,
+      "changePercent": 5.755395683453238,
+      "category": "tw"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "price": 229,
+      "changePercent": 2.690582959641256,
+      "category": "tw"
+    },
+    {
+      "symbol": "^TWII",
+      "name": "台灣加權指數",
+      "price": 38774.44,
+      "changePercent": 2.387356860224248,
+      "category": "tw"
+    },
+    {
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "price": 90.8,
+      "changePercent": 2.1947119407625775,
+      "category": "tw"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1533.22,
+      "changePercent": -2.522087196448116,
+      "category": "crypto"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 47897.21,
+      "changePercent": -2.180783352405194,
+      "category": "crypto"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "費城半導體",
+      "price": 9636.082,
+      "changePercent": -1.9235313996639622,
+      "category": "us"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油",
+      "price": 78.74,
+      "changePercent": -1.4394785310230596,
+      "category": "macro"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "半導體與AI",
+      "count": 31,
+      "bullish": 11,
+      "bearish": 7,
+      "items": [
+        {
+          "id": "4bd6ccdb0273",
+          "title": "馬斯克、奧特曼宿敵同場！民主黨掌權後 5大AI執行長2月赴國會作證",
+          "summary": "美眾院能源與商務委員會明年2月9日將就AI安全性聽證，馬斯克、奧特曼、祖克柏、皮查伊、阿莫迪同場出席。 民主黨擬加強AI監管，Pallone稱將起草強制規範，Jeffries 10點計畫含AI系統須能",
+          "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B-%E5%A5%A7%E7%89%B9%E6%9B%BC%E5%AE%BF%E6%95%B5%E5%90%8C%E5%A0%B4-%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%8E%8C%E6%AC%8A%E5%BE%8C-5%E5%A4%A7ai%E5%9F%B7%E8%A1%8C%E9%95%B72%E6%9C%88%E8%B5%B4%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89-200506361.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T20:05:06.000Z",
+          "topics": [
+            "半導體與AI"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "a51b81de7bce",
+          "title": "跌深是最大利多！台股最快元月衝4萬 法人點名「這7檔跌深股」蓄勢待發",
+          "summary": "台股12月29日大漲904點，收復38,000點。市場看好2027年元月行情，最快第一季挑戰4萬點，聯發科、瑞昱、世芯-KY、欣興、廣達、國巨及南亞科等7檔跌深股受到關注。(記者唐家興)",
+          "link": "https://tw.news.yahoo.com/%E8%B7%8C%E6%B7%B1%E6%98%AF%E6%9C%80%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8F%B0%E8%82%A1%E6%9C%80%E5%BF%AB%E5%85%83%E6%9C%88%E8%A1%9D4%E8%90%AC-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D-%E9%80%997%E6%AA%94%E8%B7%8C%E6%B7%B1%E8%82%A1-%E8%93%84%E5%8B%A2%E5%BE%85%E7%99%BC-200500027.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T20:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2454.TW",
+            "2382.TW"
+          ]
+        },
+        {
+          "id": "ac8c39ace70a",
+          "title": "本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性",
+          "summary": "統計過去3次台股的大波段修正，包括2020年新冠疫情、2022年烏俄戰爭、2025年川普對等關稅等，台股指數波段跌幅分別為30.1%、32.2%、27.7%；台新臺灣中小主動式ETF基金（00416A",
+          "link": "https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:35:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "1329034f4a4f",
+          "title": "輝達今年崩2成！分析師卻看好2027跑贏大盤 原因曝光",
+          "summary": "輝達2026年股價重挫，跌幅逾兩成，但分析師德魯里看好其明年強勢反彈。隨著本益比降至8.5倍，加上2030年全球AI支出上看4兆美元及大客戶亞馬遜業務持續擴張，他預估現在投資1萬美元，到2030年至少",
+          "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E4%BB%8A%E5%B9%B4%E5%B4%A92%E6%88%90-%E5%88%86%E6%9E%90%E5%B8%AB%E5%8D%BB%E7%9C%8B%E5%A5%BD2027%E8%B7%91%E8%B4%8F%E5%A4%A7%E7%9B%A4-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-191500577.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "美股市場",
+      "count": 25,
+      "bullish": 4,
+      "bearish": 4,
+      "items": [
+        {
+          "id": "0dd1667f003b",
+          "title": "《強勢美股特報》BMRN,OVV等2檔",
+          "summary": "MoneyDJ新聞 2026-12-30 03:46:47 數位內容中心 發佈BioMarin（BMRN.US）：成交價64.17美元，上漲0.9%，開盤63.6美元，盤中高點64.59美元，盤中低點",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bmrn-ovv%E7%AD%892%E6%AA%94-194600299.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:46:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "23487d95ac1c",
+          "title": "《跌勢美股特報》CHYM,CAR等2檔",
+          "summary": "MoneyDJ新聞 2026-12-30 03:45:13 數位內容中心 發佈Chime（CHYM.US）：成交價32.09美元，下跌4.68%，開盤33.65美元，盤中高點33.79美元，盤中低點3",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-chym-car%E7%AD%892%E6%AA%94-194500911.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "39663d5b101b",
+          "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+          "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+          "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-29T19:41:00.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "^GSPC"
+          ]
+        },
+        {
+          "id": "1329034f4a4f",
+          "title": "輝達今年崩2成！分析師卻看好2027跑贏大盤 原因曝光",
+          "summary": "輝達2026年股價重挫，跌幅逾兩成，但分析師德魯里看好其明年強勢反彈。隨著本益比降至8.5倍，加上2030年全球AI支出上看4兆美元及大客戶亞馬遜業務持續擴張，他預估現在投資1萬美元，到2030年至少",
+          "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E4%BB%8A%E5%B9%B4%E5%B4%A92%E6%88%90-%E5%88%86%E6%9E%90%E5%B8%AB%E5%8D%BB%E7%9C%8B%E5%A5%BD2027%E8%B7%91%E8%B4%8F%E5%A4%A7%E7%9B%A4-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-191500577.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 22,
+      "bullish": 9,
+      "bearish": 4,
+      "items": [
+        {
+          "id": "5c2c0ec81dab",
+          "title": "台股週跌397點！資金轉向藏玄機 這族群逆勢飆近10％",
+          "summary": "根據臺灣證券交易所統計，115年12月24日發行量加權股價指數收盤為38,040.02點，較(115年12月18日)的38,437.38點下跌397.36點，跌幅約為1.03%。產業別指數方面，漲幅以",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E8%B7%8C397%E9%BB%9E-%E8%B3%87%E9%87%91%E8%BD%89%E5%90%91%E8%97%8F%E7%8E%84%E6%A9%9F-%E9%80%99%E6%97%8F%E7%BE%A4%E9%80%86%E5%8B%A2%E9%A3%86%E8%BF%9110-202800922.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T20:28:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "a51b81de7bce",
+          "title": "跌深是最大利多！台股最快元月衝4萬 法人點名「這7檔跌深股」蓄勢待發",
+          "summary": "台股12月29日大漲904點，收復38,000點。市場看好2027年元月行情，最快第一季挑戰4萬點，聯發科、瑞昱、世芯-KY、欣興、廣達、國巨及南亞科等7檔跌深股受到關注。(記者唐家興)",
+          "link": "https://tw.news.yahoo.com/%E8%B7%8C%E6%B7%B1%E6%98%AF%E6%9C%80%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8F%B0%E8%82%A1%E6%9C%80%E5%BF%AB%E5%85%83%E6%9C%88%E8%A1%9D4%E8%90%AC-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D-%E9%80%997%E6%AA%94%E8%B7%8C%E6%B7%B1%E8%82%A1-%E8%93%84%E5%8B%A2%E5%BE%85%E7%99%BC-200500027.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T20:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2454.TW",
+            "2382.TW"
+          ]
+        },
+        {
+          "id": "ac8c39ace70a",
+          "title": "本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性",
+          "summary": "統計過去3次台股的大波段修正，包括2020年新冠疫情、2022年烏俄戰爭、2025年川普對等關稅等，台股指數波段跌幅分別為30.1%、32.2%、27.7%；台新臺灣中小主動式ETF基金（00416A",
+          "link": "https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:35:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "7f256e5f644a",
+          "title": "大華銀投信：美中貿易休兵護體 台股築底墊高",
+          "summary": "【記者柯安聰台北報導】隨著2026年進入最後封關倒數，面對歲末盤勢呈現「底部墊高、量縮整理」的架構，大華銀投信指數量化投資部門主管暨大華優利高填息30 ETF（00918）經理人郭修誠表示，短期雖仍須",
+          "link": "https://tw.news.yahoo.com/%E5%A4%A7%E8%8F%AF%E9%8A%80%E6%8A%95%E4%BF%A1-%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E5%85%B5%E8%AD%B7%E9%AB%94-%E5%8F%B0%E8%82%A1%E7%AF%89%E5%BA%95%E5%A2%8A%E9%AB%98-183913359.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T18:39:13.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 18,
+      "bullish": 2,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "0dd1667f003b",
+          "title": "《強勢美股特報》BMRN,OVV等2檔",
+          "summary": "MoneyDJ新聞 2026-12-30 03:46:47 數位內容中心 發佈BioMarin（BMRN.US）：成交價64.17美元，上漲0.9%，開盤63.6美元，盤中高點64.59美元，盤中低點",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bmrn-ovv%E7%AD%892%E6%AA%94-194600299.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:46:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "23487d95ac1c",
+          "title": "《跌勢美股特報》CHYM,CAR等2檔",
+          "summary": "MoneyDJ新聞 2026-12-30 03:45:13 數位內容中心 發佈Chime（CHYM.US）：成交價32.09美元，下跌4.68%，開盤33.65美元，盤中高點33.79美元，盤中低點3",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-chym-car%E7%AD%892%E6%AA%94-194500911.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "1329034f4a4f",
+          "title": "輝達今年崩2成！分析師卻看好2027跑贏大盤 原因曝光",
+          "summary": "輝達2026年股價重挫，跌幅逾兩成，但分析師德魯里看好其明年強勢反彈。隨著本益比降至8.5倍，加上2030年全球AI支出上看4兆美元及大客戶亞馬遜業務持續擴張，他預估現在投資1萬美元，到2030年至少",
+          "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E4%BB%8A%E5%B9%B4%E5%B4%A92%E6%88%90-%E5%88%86%E6%9E%90%E5%B8%AB%E5%8D%BB%E7%9C%8B%E5%A5%BD2027%E8%B7%91%E8%B4%8F%E5%A4%A7%E7%9B%A4-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-191500577.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "b5fe1e3d03da",
+          "title": "《跌勢美股特報》UBER,XYZ,RKT等3檔",
+          "summary": "MoneyDJ新聞 2026-12-30 03:05:48 數位內容中心 發佈Uber（UBER.US）：成交價59.21美元，下跌2.71%，開盤60.81美元，盤中高點60.95美元，盤中低點59",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-uber-xyz-rkt%E7%AD%893%E6%AA%94-190500340.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:05:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "全球市場",
+      "count": 16,
+      "bullish": 2,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "6b7f8817b79a",
+          "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+          "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+          "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-29T19:33:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "bf2cd7d08246",
+          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+          "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-29T18:05:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "28d25b5b2920",
+          "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+          "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+          "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-29T17:52:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "b53704957f5c",
+          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+          "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-29T17:30:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 11,
+      "bullish": 2,
+      "bearish": 2,
+      "items": [
+        {
+          "id": "ac8c39ace70a",
+          "title": "本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性",
+          "summary": "統計過去3次台股的大波段修正，包括2020年新冠疫情、2022年烏俄戰爭、2025年川普對等關稅等，台股指數波段跌幅分別為30.1%、32.2%、27.7%；台新臺灣中小主動式ETF基金（00416A",
+          "link": "https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T19:35:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "c897bc79aad0",
+          "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+          "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+          "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-29T18:43:00.000Z",
+          "topics": [
+            "總經與央行"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "817212823931",
+          "title": "美國攻打地緣政治風險升溫 美股3大指數開盤小跌",
+          "summary": "即時中心／廖予瑄報導市場擔憂美國加強管制對中晶片出口，可能衝擊對人工智慧產業的投資，再加上美債殖利率持續攀升，壓抑投資人風險偏好。美國攻打古巴再度引起對地緣政治的緊張情緒。華爾街3大指數今（29）日開",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%94%BB%E6%89%93%E5%9C%B0%E7%B7%A3%E6%94%BF%E6%B2%BB%E9%A2%A8%E9%9A%AA%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%82%A13%E5%A4%A7%E6%8C%87%E6%95%B8%E9%96%8B%E7%9B%A4%E5%B0%8F%E8%B7%8C-145644550.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T14:56:44.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "e3958e3b7a5a",
+          "title": "本週交易日減 美股漲跌互見、10年債殖利率走高",
+          "summary": "美股本週因新年假期交易日減少，加上美國週一（12/28）轟炸古巴，主要指數週二（12/29）搖擺不定，美國公債殖利率則走高。",
+          "link": "https://tw.news.yahoo.com/%E6%9C%AC%E9%80%B1%E4%BA%A4%E6%98%93%E6%97%A5%E6%B8%9B-%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-10%E5%B9%B4%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%B5%B0%E9%AB%98-145546251.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-29T14:55:46.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-30 · 早盤晨報 (08:30))\n\n> **產出時間**：2026/12/30 04:59 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：52/100（中性觀望）\n\n## 一、今日核心摘要\n**台股走揚 +2.39%、美股標普承壓 -0.33%，焦點聚焦「半導體與AI」**\n\n- **台股動向**：加權指數報 38,774.44 點（+2.39%）；台積電報 2,140.00 元（+0.94%）；追蹤標的中以 聯發科（+5.76%）表現最突出。\n- **美股與科技**：S&P 500 報 7,394.46（-0.33%），NASDAQ -0.60%，費城半導體 -1.92%，焦點強勢股為 道瓊工業（-0.04%）。\n- **總經匯率與大宗**：美元/台幣 32.99（+0.02%）；美債10年殖利率 5.06%；VIX 恐慌指數 15.55（+0.78%）；黃金 3,556.50；WTI原油 78.74；BTC 47,897 美元（-2.18%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（31 則）、美股市場（25 則）、台股焦點（22 則）；語意統計偏多 18 則、偏空 12 則、中性 50 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,774.44 | +2.39% | 台股 | 2026/12/29 13:33 |\n| 台積電 | `2330.TW` | 2,140.00 | +0.94% | 台股 | 2026/12/29 13:30 |\n| 鴻海 | `2317.TW` | 229.00 | +2.69% | 台股 | 2026/12/29 13:30 |\n| 聯發科 | `2454.TW` | 3,675.00 | +5.76% | 台股 | 2026/12/29 13:30 |\n| 廣達 | `2382.TW` | 292.00 | -1.18% | 台股 | 2026/12/29 13:30 |\n| 元大台灣50 | `0050.TW` | 90.80 | +2.19% | 台股 | 2026/12/29 13:30 |\n| S&P 500 | `^GSPC` | 7,394.46 | -0.33% | 美股 | 2026/12/30 04:59 |\n| NASDAQ | `^IXIC` | 24,940.12 | -0.60% | 美股 | 2026/12/30 04:59 |\n| 道瓊工業 | `^DJI` | 50,459.81 | -0.04% | 美股 | 2026/12/30 04:59 |\n| 費城半導體 | `^SOX` | 9,636.08 | -1.92% | 美股 | 2026/12/30 04:59 |\n| NVIDIA | `NVDA` | 140.08 | -1.25% | 美股 | 2026/12/30 04:59 |\n| Apple | `AAPL` | 343.49 | -0.08% | 美股 | 2026/12/30 04:59 |\n| Microsoft | `MSFT` | 461.96 | -0.38% | 美股 | 2026/12/30 04:59 |\n| 台積電 ADR | `TSM` | 343.09 | -1.42% | 美股 | 2026/12/30 04:59 |\n| 美元 / 台幣 | `TWD=X` | 32.99 | +0.02% | 總經/大宗 | 2026/12/30 04:58 |\n| 美元指數 DXY | `DX-Y.NYB` | 106.80 | +0.38% | 總經/大宗 | 2026/12/30 04:49 |\n| 美債10年殖利率 | `^TNX` | 5.06 | +0.56% | 總經/大宗 | 2026/12/30 03:59 |\n| VIX 恐慌指數 | `^VIX` | 15.55 | +0.78% | 總經/大宗 | 2026/12/30 04:44 |\n| 黃金期貨 | `GC=F` | 3,556.50 | -1.29% | 總經/大宗 | 2026/12/30 04:49 |\n| WTI 原油 | `CL=F` | 78.74 | -1.44% | 總經/大宗 | 2026/12/30 04:49 |\n| Bitcoin | `BTC-USD` | 47,897.21 | -2.18% | 加密資產 | 2026/12/30 04:59 |\n| Ethereum | `ETH-USD` | 1,533.22 | -2.52% | 加密資產 | 2026/12/30 04:59 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：聯發科 (+5.76%)、鴻海 (+2.69%)、台灣加權指數 (+2.39%)、元大台灣50 (+2.19%)\n- **相對弱勢**：Ethereum (-2.52%)、Bitcoin (-2.18%)、費城半導體 (-1.92%)、WTI 原油 (-1.44%)\n\n## 四、分類新聞焦點匯總\n### 半導體與AI (31 則)\n- [中性] [馬斯克、奧特曼宿敵同場！民主黨掌權後 5大AI執行長2月赴國會作證](https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B-%E5%A5%A7%E7%89%B9%E6%9B%BC%E5%AE%BF%E6%95%B5%E5%90%8C%E5%A0%B4-%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%8E%8C%E6%AC%8A%E5%BE%8C-5%E5%A4%A7ai%E5%9F%B7%E8%A1%8C%E9%95%B72%E6%9C%88%E8%B5%B4%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89-200506361.html)（Yahoo 奇摩國際財經）\n- [利多] [跌深是最大利多！台股最快元月衝4萬 法人點名「這7檔跌深股」蓄勢待發](https://tw.news.yahoo.com/%E8%B7%8C%E6%B7%B1%E6%98%AF%E6%9C%80%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8F%B0%E8%82%A1%E6%9C%80%E5%BF%AB%E5%85%83%E6%9C%88%E8%A1%9D4%E8%90%AC-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D-%E9%80%997%E6%AA%94%E8%B7%8C%E6%B7%B1%E8%82%A1-%E8%93%84%E5%8B%A2%E5%BE%85%E7%99%BC-200500027.html)（Yahoo 奇摩台股）\n- [中性] [本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性](https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html)（Yahoo 奇摩台股）\n\n### 美股市場 (25 則)\n- [中性] [《強勢美股特報》BMRN,OVV等2檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bmrn-ovv%E7%AD%892%E6%AA%94-194600299.html)（Yahoo 奇摩國際財經）\n- [中性] [《跌勢美股特報》CHYM,CAR等2檔](https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-chym-car%E7%AD%892%E6%AA%94-194500911.html)（Yahoo 奇摩國際財經）\n- [中性] [Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025](https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories)（MarketWatch）\n\n### 台股焦點 (22 則)\n- [中性] [台股週跌397點！資金轉向藏玄機 這族群逆勢飆近10％](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E8%B7%8C397%E9%BB%9E-%E8%B3%87%E9%87%91%E8%BD%89%E5%90%91%E8%97%8F%E7%8E%84%E6%A9%9F-%E9%80%99%E6%97%8F%E7%BE%A4%E9%80%86%E5%8B%A2%E9%A3%86%E8%BF%9110-202800922.html)（Yahoo 奇摩台股）\n- [利多] [跌深是最大利多！台股最快元月衝4萬 法人點名「這7檔跌深股」蓄勢待發](https://tw.news.yahoo.com/%E8%B7%8C%E6%B7%B1%E6%98%AF%E6%9C%80%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8F%B0%E8%82%A1%E6%9C%80%E5%BF%AB%E5%85%83%E6%9C%88%E8%A1%9D4%E8%90%AC-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D-%E9%80%997%E6%AA%94%E8%B7%8C%E6%B7%B1%E8%82%A1-%E8%93%84%E5%8B%A2%E5%BE%85%E7%99%BC-200500027.html)（Yahoo 奇摩台股）\n- [中性] [本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性](https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html)（Yahoo 奇摩台股）\n\n### 匯率與債市 (18 則)\n- [中性] [《強勢美股特報》BMRN,OVV等2檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bmrn-ovv%E7%AD%892%E6%AA%94-194600299.html)（Yahoo 奇摩國際財經）\n- [中性] [《跌勢美股特報》CHYM,CAR等2檔](https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-chym-car%E7%AD%892%E6%AA%94-194500911.html)（Yahoo 奇摩國際財經）\n- [利多] [輝達今年崩2成！分析師卻看好2027跑贏大盤 原因曝光](https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E4%BB%8A%E5%B9%B4%E5%B4%A92%E6%88%90-%E5%88%86%E6%9E%90%E5%B8%AB%E5%8D%BB%E7%9C%8B%E5%A5%BD2027%E8%B7%91%E8%B4%8F%E5%A4%A7%E7%9B%A4-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-191500577.html)（Yahoo 奇摩國際財經）\n\n### 全球市場 (16 則)\n- [中性] [Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way](https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories)（MarketWatch）\n- [利多] [What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.](https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [Want to work less but not ready to retire? Here’s how to make the shift.](https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories)（MarketWatch）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "morning",
+  "sessionLabel": "早盤晨報 (08:30)"
+}
