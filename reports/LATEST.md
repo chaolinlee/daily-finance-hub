@@ -1,71 +1,71 @@
-# FinPulse 每日財經匯總報告 (2026-12-30 · 早盤晨報 (08:30))
+# FinPulse 每日財經匯總報告 (2026-12-30 · 台股午報 (13:30))
 
-> **產出時間**：2026/12/30 04:59 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：52/100（中性觀望）
+> **產出時間**：2026/12/30 14:58 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：51/100（中性觀望）
 
 ## 一、今日核心摘要
-**台股走揚 +2.39%、美股標普承壓 -0.33%，焦點聚焦「半導體與AI」**
+**台股走揚 +0.78%、美股標普承壓 -0.34%，焦點聚焦「半導體與AI」**
 
-- **台股動向**：加權指數報 38,774.44 點（+2.39%）；台積電報 2,140.00 元（+0.94%）；追蹤標的中以 聯發科（+5.76%）表現最突出。
-- **美股與科技**：S&P 500 報 7,394.46（-0.33%），NASDAQ -0.60%，費城半導體 -1.92%，焦點強勢股為 道瓊工業（-0.04%）。
-- **總經匯率與大宗**：美元/台幣 32.99（+0.02%）；美債10年殖利率 5.06%；VIX 恐慌指數 15.55（+0.78%）；黃金 3,556.50；WTI原油 78.74；BTC 47,897 美元（-2.18%）。
-- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（31 則）、美股市場（25 則）、台股焦點（22 則）；語意統計偏多 18 則、偏空 12 則、中性 50 則。
+- **台股動向**：加權指數報 39,075.91 點（+0.78%）；台積電報 2,175.00 元（+1.64%）；追蹤標的中以 元大台灣50（+2.98%）表現最突出。
+- **美股與科技**：S&P 500 報 7,393.40（-0.34%），NASDAQ -0.61%，費城半導體 -1.94%，焦點強勢股為 道瓊工業（-0.05%）。
+- **總經匯率與大宗**：美元/台幣 33.06（-0.01%）；美債10年殖利率 5.06%；VIX 恐慌指數 15.55（+0.78%）；黃金 3,578.40；WTI原油 78.12；BTC 48,627 美元（-0.69%）。
+- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（46 則）、美股市場（45 則）、台股焦點（28 則）；語意統計偏多 19 則、偏空 4 則、中性 57 則。
 
 ## 二、重點市場行情總覽
 
 | 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |
 | --- | --- | ---: | ---: | --- | --- |
-| 台灣加權指數 | `^TWII` | 38,774.44 | +2.39% | 台股 | 2026/12/29 13:33 |
-| 台積電 | `2330.TW` | 2,140.00 | +0.94% | 台股 | 2026/12/29 13:30 |
-| 鴻海 | `2317.TW` | 229.00 | +2.69% | 台股 | 2026/12/29 13:30 |
-| 聯發科 | `2454.TW` | 3,675.00 | +5.76% | 台股 | 2026/12/29 13:30 |
-| 廣達 | `2382.TW` | 292.00 | -1.18% | 台股 | 2026/12/29 13:30 |
-| 元大台灣50 | `0050.TW` | 90.80 | +2.19% | 台股 | 2026/12/29 13:30 |
-| S&P 500 | `^GSPC` | 7,394.46 | -0.33% | 美股 | 2026/12/30 04:59 |
-| NASDAQ | `^IXIC` | 24,940.12 | -0.60% | 美股 | 2026/12/30 04:59 |
-| 道瓊工業 | `^DJI` | 50,459.81 | -0.04% | 美股 | 2026/12/30 04:59 |
-| 費城半導體 | `^SOX` | 9,636.08 | -1.92% | 美股 | 2026/12/30 04:59 |
-| NVIDIA | `NVDA` | 140.08 | -1.25% | 美股 | 2026/12/30 04:59 |
-| Apple | `AAPL` | 343.49 | -0.08% | 美股 | 2026/12/30 04:59 |
-| Microsoft | `MSFT` | 461.96 | -0.38% | 美股 | 2026/12/30 04:59 |
-| 台積電 ADR | `TSM` | 343.09 | -1.42% | 美股 | 2026/12/30 04:59 |
-| 美元 / 台幣 | `TWD=X` | 32.99 | +0.02% | 總經/大宗 | 2026/12/30 04:58 |
-| 美元指數 DXY | `DX-Y.NYB` | 106.80 | +0.38% | 總經/大宗 | 2026/12/30 04:49 |
+| 台灣加權指數 | `^TWII` | 39,075.91 | +0.78% | 台股 | 2026/12/30 13:33 |
+| 台積電 | `2330.TW` | 2,175.00 | +1.64% | 台股 | 2026/12/30 13:30 |
+| 鴻海 | `2317.TW` | 225.50 | -1.53% | 台股 | 2026/12/30 13:30 |
+| 聯發科 | `2454.TW` | 3,720.00 | +1.22% | 台股 | 2026/12/30 13:30 |
+| 廣達 | `2382.TW` | 289.00 | -1.03% | 台股 | 2026/12/30 13:30 |
+| 元大台灣50 | `0050.TW` | 91.50 | +2.98% | 台股 | 2026/12/30 13:30 |
+| S&P 500 | `^GSPC` | 7,393.40 | -0.34% | 美股 | 2026/12/30 05:36 |
+| NASDAQ | `^IXIC` | 24,936.33 | -0.61% | 美股 | 2026/12/30 06:15 |
+| 道瓊工業 | `^DJI` | 50,455.94 | -0.05% | 美股 | 2026/12/30 05:37 |
+| 費城半導體 | `^SOX` | 9,634.80 | -1.94% | 美股 | 2026/12/30 06:15 |
+| NVIDIA | `NVDA` | 140.11 | -1.23% | 美股 | 2026/12/30 05:00 |
+| Apple | `AAPL` | 343.40 | -0.10% | 美股 | 2026/12/30 05:00 |
+| Microsoft | `MSFT` | 461.84 | -0.41% | 美股 | 2026/12/30 05:00 |
+| 台積電 ADR | `TSM` | 342.59 | -1.56% | 美股 | 2026/12/30 05:00 |
+| 美元 / 台幣 | `TWD=X` | 33.06 | -0.01% | 總經/大宗 | 2026/12/30 14:58 |
+| 美元指數 DXY | `DX-Y.NYB` | 106.77 | -0.04% | 總經/大宗 | 2026/12/30 14:48 |
 | 美債10年殖利率 | `^TNX` | 5.06 | +0.56% | 總經/大宗 | 2026/12/30 03:59 |
-| VIX 恐慌指數 | `^VIX` | 15.55 | +0.78% | 總經/大宗 | 2026/12/30 04:44 |
-| 黃金期貨 | `GC=F` | 3,556.50 | -1.29% | 總經/大宗 | 2026/12/30 04:49 |
-| WTI 原油 | `CL=F` | 78.74 | -1.44% | 總經/大宗 | 2026/12/30 04:49 |
-| Bitcoin | `BTC-USD` | 47,897.21 | -2.18% | 加密資產 | 2026/12/30 04:59 |
-| Ethereum | `ETH-USD` | 1,533.22 | -2.52% | 加密資產 | 2026/12/30 04:59 |
+| VIX 恐慌指數 | `^VIX` | 15.55 | +0.78% | 總經/大宗 | 2026/12/30 05:15 |
+| 黃金期貨 | `GC=F` | 3,578.40 | +0.40% | 總經/大宗 | 2026/12/30 14:48 |
+| WTI 原油 | `CL=F` | 78.12 | -1.03% | 總經/大宗 | 2026/12/30 14:48 |
+| Bitcoin | `BTC-USD` | 48,627.13 | -0.69% | 加密資產 | 2026/12/30 14:58 |
+| Ethereum | `ETH-USD` | 1,570.77 | -0.13% | 加密資產 | 2026/12/30 14:58 |
 
 ## 三、今日強弱勢排行
-- **漲幅領先**：聯發科 (+5.76%)、鴻海 (+2.69%)、台灣加權指數 (+2.39%)、元大台灣50 (+2.19%)
-- **相對弱勢**：Ethereum (-2.52%)、Bitcoin (-2.18%)、費城半導體 (-1.92%)、WTI 原油 (-1.44%)
+- **漲幅領先**：元大台灣50 (+2.98%)、台積電 (+1.64%)、聯發科 (+1.22%)、台灣加權指數 (+0.78%)
+- **相對弱勢**：費城半導體 (-1.94%)、台積電 ADR (-1.56%)、鴻海 (-1.53%)、NVIDIA (-1.23%)
 
 ## 四、分類新聞焦點匯總
-### 半導體與AI (31 則)
-- [中性] [馬斯克、奧特曼宿敵同場！民主黨掌權後 5大AI執行長2月赴國會作證](https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B-%E5%A5%A7%E7%89%B9%E6%9B%BC%E5%AE%BF%E6%95%B5%E5%90%8C%E5%A0%B4-%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%8E%8C%E6%AC%8A%E5%BE%8C-5%E5%A4%A7ai%E5%9F%B7%E8%A1%8C%E9%95%B72%E6%9C%88%E8%B5%B4%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89-200506361.html)（Yahoo 奇摩國際財經）
-- [利多] [跌深是最大利多！台股最快元月衝4萬 法人點名「這7檔跌深股」蓄勢待發](https://tw.news.yahoo.com/%E8%B7%8C%E6%B7%B1%E6%98%AF%E6%9C%80%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8F%B0%E8%82%A1%E6%9C%80%E5%BF%AB%E5%85%83%E6%9C%88%E8%A1%9D4%E8%90%AC-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D-%E9%80%997%E6%AA%94%E8%B7%8C%E6%B7%B1%E8%82%A1-%E8%93%84%E5%8B%A2%E5%BE%85%E7%99%BC-200500027.html)（Yahoo 奇摩台股）
-- [中性] [本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性](https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html)（Yahoo 奇摩台股）
+### 半導體與AI (46 則)
+- [利多] [台股收復39000點 台積電撐盤、資安股多檔漲停](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A939000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%92%90%E7%9B%A4-%E8%B3%87%E5%AE%89%E8%82%A1%E5%A4%9A%E6%AA%94%E6%BC%B2%E5%81%9C-064656347.html)（Yahoo 奇摩台股）
+- [中性] [否認SpaceX買輝達晶片有優惠！馬斯克親留言：我們給的錢跟別人一樣](https://tw.stock.yahoo.com/news/%E5%90%A6%E8%AA%8Dspacex%E8%B2%B7%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E6%9C%89%E5%84%AA%E6%83%A0-%E9%A6%AC%E6%96%AF%E5%85%8B%E8%A6%AA%E7%95%99%E8%A8%80-%E6%88%91%E5%80%91%E7%B5%A6%E7%9A%84%E9%8C%A2%E8%B7%9F%E5%88%A5%E4%BA%BA-%E6%A8%A3-064500147.html)（Yahoo 奇摩國際財經）
+- [利多] [台積電尾盤發動了！台股收漲301點 站回39K](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%BE%E7%9B%A4%E7%99%BC%E5%8B%95%E4%BA%86-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2301%E9%BB%9E-%E7%AB%99%E5%9B%9E39k-061400829.html)（Yahoo 奇摩台股）
 
-### 美股市場 (25 則)
-- [中性] [《強勢美股特報》BMRN,OVV等2檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bmrn-ovv%E7%AD%892%E6%AA%94-194600299.html)（Yahoo 奇摩國際財經）
-- [中性] [《跌勢美股特報》CHYM,CAR等2檔](https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-chym-car%E7%AD%892%E6%AA%94-194500911.html)（Yahoo 奇摩國際財經）
-- [中性] [Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025](https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories)（MarketWatch）
+### 美股市場 (45 則)
+- [利多] [台股收復39000點 台積電撐盤、資安股多檔漲停](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A939000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%92%90%E7%9B%A4-%E8%B3%87%E5%AE%89%E8%82%A1%E5%A4%9A%E6%AA%94%E6%BC%B2%E5%81%9C-064656347.html)（Yahoo 奇摩台股）
+- [中性] [Severe weather across the U.S. continues to disrupt thousands of flights. Here's what to do if yours is delayed or canceled.](https://news.google.com/rss/articles/CBMihAJBVV95cUxQcmRBWHhJd2JMVWtLS3pabEtWcmd3U2VJcERWT3F1dGpadDllV2dsak1oaG9PMWJmREZGZDlqSVV4X0N2NmVyX3V0YVRzbE03Wng1RzRjTTMxNTE4NHpxYURkeUtSXzhuWi1rTHNvbWRBbDdxRVB6VVFxUFBWOTlvM1pZNVhDZHcydm54WTUteU44VDhOYWdQbEV2UlBQWXR5amJFOUhuMDBWZG1CencyeV9OSW0tSWdHZWVnOHJhUERvZDZvMEFvblZiWHNkd29vbGZJRTFVZE10ZWRKVThBeWF6X0t6Uy1NbzIwdmFYUFU2cEc4dXRRdmRoX3hMdzZxWktXeQ?oc=5)（Yahoo）
+- [中性] [2027年投資風向揭曉！28家機構最愛美股、台股 卻也最怕AI熄火](https://tw.news.yahoo.com/2027%E5%B9%B4%E6%8A%95%E8%B3%87%E9%A2%A8%E5%90%91%E6%8F%AD%E6%9B%89-28%E5%AE%B6%E6%A9%9F%E6%A7%8B%E6%9C%80%E6%84%9B%E7%BE%8E%E8%82%A1-%E5%8F%B0%E8%82%A1-%E5%8D%BB%E4%B9%9F%E6%9C%80%E6%80%95ai%E7%86%84%E7%81%AB-060751696.html)（Yahoo 奇摩台股）
 
-### 台股焦點 (22 則)
-- [中性] [台股週跌397點！資金轉向藏玄機 這族群逆勢飆近10％](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E8%B7%8C397%E9%BB%9E-%E8%B3%87%E9%87%91%E8%BD%89%E5%90%91%E8%97%8F%E7%8E%84%E6%A9%9F-%E9%80%99%E6%97%8F%E7%BE%A4%E9%80%86%E5%8B%A2%E9%A3%86%E8%BF%9110-202800922.html)（Yahoo 奇摩台股）
-- [利多] [跌深是最大利多！台股最快元月衝4萬 法人點名「這7檔跌深股」蓄勢待發](https://tw.news.yahoo.com/%E8%B7%8C%E6%B7%B1%E6%98%AF%E6%9C%80%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8F%B0%E8%82%A1%E6%9C%80%E5%BF%AB%E5%85%83%E6%9C%88%E8%A1%9D4%E8%90%AC-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D-%E9%80%997%E6%AA%94%E8%B7%8C%E6%B7%B1%E8%82%A1-%E8%93%84%E5%8B%A2%E5%BE%85%E7%99%BC-200500027.html)（Yahoo 奇摩台股）
-- [中性] [本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性](https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html)（Yahoo 奇摩台股）
+### 台股焦點 (28 則)
+- [利多] [台股收復39000點 台積電撐盤、資安股多檔漲停](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A939000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%92%90%E7%9B%A4-%E8%B3%87%E5%AE%89%E8%82%A1%E5%A4%9A%E6%AA%94%E6%BC%B2%E5%81%9C-064656347.html)（Yahoo 奇摩台股）
+- [利多] [台積電尾盤發動了！台股收漲301點 站回39K](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%BE%E7%9B%A4%E7%99%BC%E5%8B%95%E4%BA%86-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2301%E9%BB%9E-%E7%AB%99%E5%9B%9E39k-061400829.html)（Yahoo 奇摩台股）
+- [中性] [2027年投資風向揭曉！28家機構最愛美股、台股 卻也最怕AI熄火](https://tw.news.yahoo.com/2027%E5%B9%B4%E6%8A%95%E8%B3%87%E9%A2%A8%E5%90%91%E6%8F%AD%E6%9B%89-28%E5%AE%B6%E6%A9%9F%E6%A7%8B%E6%9C%80%E6%84%9B%E7%BE%8E%E8%82%A1-%E5%8F%B0%E8%82%A1-%E5%8D%BB%E4%B9%9F%E6%9C%80%E6%80%95ai%E7%86%84%E7%81%AB-060751696.html)（Yahoo 奇摩台股）
 
-### 匯率與債市 (18 則)
-- [中性] [《強勢美股特報》BMRN,OVV等2檔](https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bmrn-ovv%E7%AD%892%E6%AA%94-194600299.html)（Yahoo 奇摩國際財經）
-- [中性] [《跌勢美股特報》CHYM,CAR等2檔](https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-chym-car%E7%AD%892%E6%AA%94-194500911.html)（Yahoo 奇摩國際財經）
-- [利多] [輝達今年崩2成！分析師卻看好2027跑贏大盤 原因曝光](https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E4%BB%8A%E5%B9%B4%E5%B4%A92%E6%88%90-%E5%88%86%E6%9E%90%E5%B8%AB%E5%8D%BB%E7%9C%8B%E5%A5%BD2027%E8%B7%91%E8%B4%8F%E5%A4%A7%E7%9B%A4-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-191500577.html)（Yahoo 奇摩國際財經）
+### 匯率與債市 (11 則)
+- [利多] [輝達助攻封測商機大爆發！日月光先進封測營收拚翻倍 京元電明年營收估大增45％](https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%8A%A9%E6%94%BB%E5%B0%81%E6%B8%AC%E5%95%86%E6%A9%9F%E5%A4%A7%E7%88%86%E7%99%BC-%E6%97%A5%E6%9C%88%E5%85%89%E5%85%88%E9%80%B2%E5%B0%81%E6%B8%AC%E7%87%9F%E6%94%B6%E6%8B%9A%E7%BF%BB%E5%80%8D-%E4%BA%AC%E5%85%83%E9%9B%BB%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E4%BC%B0%E5%A4%A7%E5%A2%9E45-060500102.html)（Yahoo 奇摩國際財經）
+- [利多] [全球十大晶片設計Q3營收破千億美元 聯發科穩居前五](https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E6%99%B6%E7%89%87%E8%A8%AD%E8%A8%88q3%E7%87%9F%E6%94%B6%E7%A0%B4%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83-%E8%81%AF%E7%99%BC%E7%A7%91%E7%A9%A9%E5%B1%85%E5%89%8D%E4%BA%94-055901952.html)（Yahoo 奇摩台股）
+- [利多] [台股漲301.47點](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%BC%B2301-47%E9%BB%9E-055055897.html)（Yahoo 奇摩台股）
 
-### 全球市場 (16 則)
-- [中性] [Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way](https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories)（MarketWatch）
-- [利多] [What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.](https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories)（MarketWatch）
-- [中性] [Want to work less but not ready to retire? Here’s how to make the shift.](https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories)（MarketWatch）
+### 企業財報 (5 則)
+- [利多] [輝達助攻封測商機大爆發！日月光先進封測營收拚翻倍 京元電明年營收估大增45％](https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%8A%A9%E6%94%BB%E5%B0%81%E6%B8%AC%E5%95%86%E6%A9%9F%E5%A4%A7%E7%88%86%E7%99%BC-%E6%97%A5%E6%9C%88%E5%85%89%E5%85%88%E9%80%B2%E5%B0%81%E6%B8%AC%E7%87%9F%E6%94%B6%E6%8B%9A%E7%BF%BB%E5%80%8D-%E4%BA%AC%E5%85%83%E9%9B%BB%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E4%BC%B0%E5%A4%A7%E5%A2%9E45-060500102.html)（Yahoo 奇摩國際財經）
+- [利空] [三星本季重挫34%、SK海力士創18年最慘！KOSPI跌25%全球墊底 台股居次](https://tw.stock.yahoo.com/news/%E4%B8%89%E6%98%9F%E6%9C%AC%E5%AD%A3%E9%87%8D%E6%8C%AB34-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%89%B518%E5%B9%B4%E6%9C%80%E6%85%98-kospi%E8%B7%8C25-%E5%85%A8%E7%90%83%E5%A2%8A%E5%BA%95-%E5%8F%B0%E8%82%A1%E5%B1%85%E6%AC%A1-060240143.html)（Yahoo 奇摩台股）
+- [利多] [全球十大晶片設計Q3營收破千億美元 聯發科穩居前五](https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E6%99%B6%E7%89%87%E8%A8%AD%E8%A8%88q3%E7%87%9F%E6%94%B6%E7%A0%B4%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83-%E8%81%AF%E7%99%BC%E7%A7%91%E7%A9%A9%E5%B1%85%E5%89%8D%E4%BA%94-055901952.html)（Yahoo 奇摩台股）
 
 ---
 *由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*
