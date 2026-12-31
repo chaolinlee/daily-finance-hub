@@ -1,0 +1,607 @@
+{
+  "id": "2026-12-31-noon",
+  "dateKey": "2026-12-31",
+  "generatedAt": "2026-12-31T07:01:51.050Z",
+  "taipeiTime": "2026/12/31 15:01",
+  "mode": "live",
+  "headline": "[台股午報] 台股拉回 -0.62%、美股標普承壓 -0.84%，焦點聚焦「美股市場」",
+  "sentiment": {
+    "score": 40,
+    "label": "震盪偏弱",
+    "tone": "bearish",
+    "breakdown": {
+      "upCount": 3,
+      "downCount": 11,
+      "flatCount": 0,
+      "avgEquityChange": -0.81,
+      "vixPrice": 16.82,
+      "bullNews": 14,
+      "bearNews": 10,
+      "neutralNews": 56
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,331.44（-0.84%），NASDAQ -0.83%，費城半導體 -1.49%，焦點強勢股為 Microsoft（+0.07%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 33.06（+0.16%）；美債10年殖利率 5.06%；VIX 恐慌指數 16.82（+8.17%）；黃金 3,576.10；WTI原油 79.39；BTC 50,850 美元（+5.86%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（36 則）、半導體與AI（31 則）、台股焦點（29 則）；語意統計偏多 14 則、偏空 10 則、中性 56 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1639.4,
+      "changePercent": 6.715690855196208,
+      "category": "crypto"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 50850,
+      "changePercent": 5.864545819173441,
+      "category": "crypto"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油",
+      "price": 79.39,
+      "changePercent": 3.9680452664083448,
+      "category": "macro"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "黃金期貨",
+      "price": 3576.1,
+      "changePercent": 1.2027366190061815,
+      "category": "macro"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 136.67,
+      "changePercent": -2.455214185544313,
+      "category": "us"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 283.5,
+      "changePercent": -1.9031141868512111,
+      "category": "tw"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "費城半導體",
+      "price": 9491.351,
+      "changePercent": -1.4888612902751654,
+      "category": "us"
+    },
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2150,
+      "changePercent": -1.1494252873563218,
+      "category": "tw"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "美股市場",
+      "count": 36,
+      "bullish": 2,
+      "bearish": 5,
+      "items": [
+        {
+          "id": "b77d230ae9e5",
+          "title": "台達電創辦人鄭崇華辭世享耆壽92歲 一生致力提升能源效率、環境保護",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMivwNBVV95cUxOQWlXM2gtdGdIUG9uOW1HS0U1MjU1anlvcHo0MnJuM1JEXy1GeEJ4NGp6eEFiVkZ3QUVjc3pQYUpXc0xlV2V6UXd1V1BITDBBNGdjcTM3UFBZSUphczQyb3BvdHAzTHdfZEdTLWtLX1F4c3ptM0Z6R2xxX1RsUHFQTVQ0VE4wdjFJMEE0WUdBQjkyUkJ...",
+          "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOQWlXM2gtdGdIUG9uOW1HS0U1MjU1anlvcHo0MnJuM1JEXy1GeEJ4NGp6eEFiVkZ3QUVjc3pQYUpXc0xlV2V6UXd1V1BITDBBNGdjcTM3UFBZSUphczQyb3BvdHAzTHdfZEdTLWtLX1F4c3ptM0Z6R2xxX1RsUHFQTVQ0VE4wdjFJMEE0WUdBQjkyUkJrNXNucTc5bVlpT2lnNllPSEhOVTBDRVRqeFJjOUZhMlF2dEswVFNIY3NuUUJzQVM1bVJTZFZjQmNJYnZKQUtpZkJ1MVlJVGs1Tzl6bEpzQUxIME04M0lyVW5UajczNy1KZEM1UmMtTUN0ampNYmxkVlJlUGpSSXowS1o2SzgtUm9kU3JsRGZQRkF2a2E2XzlYckhIeHBrbjRPS3liZFNTYzdrelFOc25SMjNpNjJPTUV6UnAwOWVfZU5EUF9md25NOVFxY01LVG9BRmN0Q3VzOVVCOGd0dkhVU0MwT2Y1Nm9NV2l6c2NFSm5rLXdrVG9jUXY4TnNld3JuanZJanFQb1k3dF9yYXNnM0w4SUNCOFJZaExLazF0TzdvY3hES0hIR0picmkwR1doYkU?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "Yahoo新聞",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:37:20.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2d4dc3f58ce7",
+          "title": "2027年美股行情恐變天？投顧揭市場意外劇本 非美股、AI成焦點",
+          "summary": "[FTNN新聞網]實習記者林子云／綜合報導當華爾街普遍看好美國經濟穩健時，《巴隆周刊》訪談的4位投資顧問，卻點出多套不同於主流的2027劇本：有人喊非美股市含...",
+          "link": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E7%BE%8E%E8%82%A1%E8%A1%8C%E6%83%85%E6%81%90%E8%AE%8A%E5%A4%A9-%E6%8A%95%E9%A1%A7%E6%8F%AD%E5%B8%82%E5%A0%B4%E6%84%8F%E5%A4%96%E5%8A%87%E6%9C%AC-%E9%9D%9E%E7%BE%8E%E8%82%A1-ai%E6%88%90%E7%84%A6%E9%BB%9E-060000447.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:00:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "4cf032752bf7",
+          "title": "台股封關日難翻紅！終場挫240點、台積電先跌1.15% 台達電、聯發科逆勢撐場",
+          "summary": "[FTNN新聞網]記者陳思穎／綜合報導台股今（31）日迎來2026年封關之戰，卻在美股主要指數周三收黑的拖累下開低走低。加權指數開盤下跌171.97點至38903.94點，...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E6%97%A5%E9%9B%A3%E7%BF%BB%E7%B4%85-%E7%B5%82%E5%A0%B4%E6%8C%AB240%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%85%88%E8%B7%8C1-15-%E5%8F%B0%E9%81%94%E9%9B%BB-055500265.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T05:55:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW",
+            "2454.TW"
+          ]
+        },
+        {
+          "id": "f38fd4a8fdc8",
+          "title": "2026封關！台股收跌240點 全年仍大漲9871點、收盤未能站上39K 台積電收跌25元",
+          "summary": "受美國聯準會（Fed）12月會議紀要態度持續放鷹拖累，市場對AI浪潮能否繼續存疑，前夜美股四大指數全面收黑，拖累台股今（31）日開盤一度下跌585.89點，低探38490.02點；臨近中午時分一度奮力",
+          "link": "https://tw.news.yahoo.com/2026%E5%B0%81%E9%97%9C-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C240%E9%BB%9E-%E5%85%A8%E5%B9%B4%E4%BB%8D%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E6%94%B6%E7%9B%A4%E6%9C%AA%E8%83%BD%E7%AB%99%E4%B8%8A39k-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B6%E8%B7%8C25%E5%85%83-054736287.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T05:47:36.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "半導體與AI",
+      "count": 31,
+      "bullish": 5,
+      "bearish": 4,
+      "items": [
+        {
+          "id": "1ede2e3e827c",
+          "title": "台股2026年封關收黑、月線連3黑！台新新光金爆量15萬張奪成交王 「這檔」搭AI玻纖布、CCL雙題材再添利多",
+          "summary": "[FTNN新聞網]記者邱梓欣／綜合報導封關日收黑！台股今（31）日開低走低，加權指數終場大跌240.64點，以38835.27點作收，跌幅0.62％，成交量5356.59億元，月線...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E5%B9%B4%E5%B0%81%E9%97%9C%E6%94%B6%E9%BB%91-%E6%9C%88%E7%B7%9A%E9%80%A33%E9%BB%91-%E5%8F%B0%E6%96%B0%E6%96%B0%E5%85%89%E9%87%91%E7%88%86%E9%87%8F15%E8%90%AC%E5%BC%B5%E5%A5%AA%E6%88%90%E4%BA%A4%E7%8E%8B-%E9%80%99%E6%AA%94-%E6%90%ADai%E7%8E%BB%E7%BA%96%E5%B8%83-064500882.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:45:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "91983cb11a70",
+          "title": "盤後／台股封關跌240點 戰犯是它",
+          "summary": "台股今（31）日迎來2026年封關，受美聯準會鷹派升息預期及AI資安疑慮影響，加權指數終場下跌240點，收在38835點，但全年累計漲幅仍突破3成。封關盤面聚焦資安、機器人及航太軍工3大族群，受惠CE",
+          "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E8%B7%8C240%E9%BB%9E-%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-064000698.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:40:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "59bf1640fdc7",
+          "title": "台股2026年上漲9871.67點、漲幅34％ 台積電一年市值增加15兆",
+          "summary": "整個2026年台股從28963.6點上漲到38835.27點一共上漲9871....",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A12026%E5%B9%B4%E4%B8%8A%E6%BC%B29871-67%E9%BB%9E-%E6%BC%B2%E5%B9%8534-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%B9%B4%E5%B8%82%E5%80%BC%E5%A2%9E%E5%8A%A015%E5%85%86-062052150.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:20:52.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "a77c5569e909",
+          "title": "【2026封關秀】台積電漲600元史上最狂！大股東帳上增近1兆元 狂勝魏哲家198倍",
+          "summary": "2026年台股今（31）日封關，權王台積電（2330）終場下跌25元，收在2,150元。儘管封關日收黑，但相較去年底收盤價1,550元，今年累計大漲600元，改寫上市以來「年度最大漲價金額」紀錄。在股",
+          "link": "https://tw.stock.yahoo.com/news/%E3%80%902026%E5%B0%81%E9%97%9C%E7%A7%80%E3%80%91%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B2600%E5%85%83%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%8B%82%EF%BC%81%E5%A4%A7%E8%82%A1%E6%9D%B1%E5%B8%B3%E4%B8%8A%E5%A2%9E%E8%BF%911%E5%85%86%E5%85%83-%E7%8B%82%E5%8B%9D%E9%AD%8F%E5%93%B2%E5%AE%B6198%E5%80%8D-061857519.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:16:35.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 29,
+      "bullish": 9,
+      "bearish": 7,
+      "items": [
+        {
+          "id": "1ede2e3e827c",
+          "title": "台股2026年封關收黑、月線連3黑！台新新光金爆量15萬張奪成交王 「這檔」搭AI玻纖布、CCL雙題材再添利多",
+          "summary": "[FTNN新聞網]記者邱梓欣／綜合報導封關日收黑！台股今（31）日開低走低，加權指數終場大跌240.64點，以38835.27點作收，跌幅0.62％，成交量5356.59億元，月線...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E5%B9%B4%E5%B0%81%E9%97%9C%E6%94%B6%E9%BB%91-%E6%9C%88%E7%B7%9A%E9%80%A33%E9%BB%91-%E5%8F%B0%E6%96%B0%E6%96%B0%E5%85%89%E9%87%91%E7%88%86%E9%87%8F15%E8%90%AC%E5%BC%B5%E5%A5%AA%E6%88%90%E4%BA%A4%E7%8E%8B-%E9%80%99%E6%AA%94-%E6%90%ADai%E7%8E%BB%E7%BA%96%E5%B8%83-064500882.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:45:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "77e39b88cedb",
+          "title": "加權跌240點、櫃買翻紅！台股2026封關 全年噴漲9872點",
+          "summary": "2026台股封關！今（31）日收在38835點，下跌240點，跌幅0.26%，成交量略增至5356億，年線收紅，相較2025年12月31日的收盤28963點，全年大漲9872點，月線部分則連三月收跌；",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8A%A0%E6%AC%8A%E8%B7%8C240%E9%BB%9E-%E6%AB%83%E8%B2%B7%E7%BF%BB%E7%B4%85-%E5%8F%B0%E8%82%A12026%E5%B0%81%E9%97%9C-%E5%85%A8%E5%B9%B4%E5%99%B4%E6%BC%B29872%E9%BB%9E-064000130.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:40:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "91983cb11a70",
+          "title": "盤後／台股封關跌240點 戰犯是它",
+          "summary": "台股今（31）日迎來2026年封關，受美聯準會鷹派升息預期及AI資安疑慮影響，加權指數終場下跌240點，收在38835點，但全年累計漲幅仍突破3成。封關盤面聚焦資安、機器人及航太軍工3大族群，受惠CE",
+          "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E8%B7%8C240%E9%BB%9E-%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-064000698.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:40:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "1896c8f73aed",
+          "title": "失守3萬9！台股2026封關日下跌240點收3萬8835.27點 全年漲近萬點",
+          "summary": "2026台股封關日，今（31）天台股開盤一度重挫超過500點，失守3萬9，盤中震盪收斂，然而尾盤仍現跌勢，終場以下跌240.64點、跌幅0.62%，收3萬8835.27點，仍沒能重返4萬點，成交金額5",
+          "link": "https://tw.news.yahoo.com/%E5%A4%B1%E5%AE%883%E8%90%AC9-%E5%8F%B0%E8%82%A12026%E5%B0%81%E9%97%9C%E6%97%A5%E4%B8%8B%E8%B7%8C240%E9%BB%9E%E6%94%B63%E8%90%AC8835-27%E9%BB%9E-%E5%85%A8%E5%B9%B4%E6%BC%B2%E8%BF%91%E8%90%AC%E9%BB%9E-063743603.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:37:43.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 13,
+      "bullish": 5,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "91983cb11a70",
+          "title": "盤後／台股封關跌240點 戰犯是它",
+          "summary": "台股今（31）日迎來2026年封關，受美聯準會鷹派升息預期及AI資安疑慮影響，加權指數終場下跌240點，收在38835點，但全年累計漲幅仍突破3成。封關盤面聚焦資安、機器人及航太軍工3大族群，受惠CE",
+          "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E8%B7%8C240%E9%BB%9E-%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-064000698.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:40:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "bade2af2c769",
+          "title": "美國開徵精煉銅關稅15% 2028年再翻倍至30%",
+          "summary": "火報記者 范承恩／報導 川普簽署公告，明年元旦起對進口精煉銅課徵15%關稅，美國銅期貨夜盤應聲急漲。 美國總統 …",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E9%96%8B%E5%BE%B5%E7%B2%BE%E7%85%89%E9%8A%85%E9%97%9C%E7%A8%8515-2028%E5%B9%B4%E5%86%8D%E7%BF%BB%E5%80%8D%E8%87%B330-061000972.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:10:00.000Z",
+          "topics": [
+            "總經與央行"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "7b5d27f1b34e",
+          "title": "經貿關係回暖 中國對加拿大部分農漁產品取消加徵關稅2年",
+          "summary": "（中央社台北2026年12月31日電）中國與加拿大領導人11月同意相互擴大關稅減免範圍後，中國財政部今天公布2027年起擴大對加拿大進口商品的加徵關稅豁免範圍，涉及豬肉、魚類和海鮮等產品，並且延續對豌",
+          "link": "https://tw.stock.yahoo.com/news/%E7%B6%93%E8%B2%BF%E9%97%9C%E4%BF%82%E5%9B%9E%E6%9A%96-%E4%B8%AD%E5%9C%8B%E5%B0%8D%E5%8A%A0%E6%8B%BF%E5%A4%A7%E9%83%A8%E5%88%86%E8%BE%B2%E6%BC%81%E7%94%A2%E5%93%81%E5%8F%96%E6%B6%88%E5%8A%A0%E5%BE%B5%E9%97%9C%E7%A8%852%E5%B9%B4-060702234.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:07:02.000Z",
+          "topics": [
+            "總經與央行"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "720ea97b50f2",
+          "title": "明年15%後年翻倍！ 川普拍板精煉銅關稅 第一銅亮燈攻漲停",
+          "summary": "美國白宮今（31）日宣布重磅消息！將自明年1月1日起，對進口精煉銅課徵15%關稅，並在2028年1月1日再調高至30%。消息曝光後，銅價大漲17%，台股銅價概念股也同步噴出，第一銅漲停鎖死，華榮、大亞",
+          "link": "https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B415-%E5%BE%8C%E5%B9%B4%E7%BF%BB%E5%80%8D-%E5%B7%9D%E6%99%AE%E6%8B%8D%E6%9D%BF%E7%B2%BE%E7%85%89%E9%8A%85%E9%97%9C%E7%A8%85-%E7%AC%AC-%E9%8A%85%E4%BA%AE%E7%87%88%E6%94%BB%E6%BC%B2%E5%81%9C-052500055.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T05:25:00.000Z",
+          "topics": [
+            "台股焦點",
+            "總經與央行",
+            "大宗商品"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 9,
+      "bullish": 1,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "5c81eb480b6f",
+          "title": "年底交投清淡遇出口商拋匯，韓元/美元盤中升值0.8%，創兩週新高",
+          "summary": "【財訊快報／劉敏夫】外電報導指出，週四韓元兌美元一度升值0.8%，年底流動性清淡之際，出口商拋售美元幫助提振了該匯率。韓元/美元一度升值0.8%，報1,325.75韓元兌1美元，為12月15日以來最強",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B9%B4%E5%BA%95%E4%BA%A4%E6%8A%95%E6%B8%85%E6%B7%A1%E9%81%87%E5%87%BA%E5%8F%A3%E5%95%86%E6%8B%8B%E5%8C%AF-%E9%9F%93%E5%85%83-%E7%BE%8E%E5%85%83%E7%9B%A4%E4%B8%AD%E5%8D%87%E5%80%BC0-8-%E5%89%B5%E5%85%A9%E9%80%B1%E6%96%B0%E9%AB%98-065717447.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:57:17.000Z",
+          "topics": [
+            "匯率與債市"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "09ec2a376c4b",
+          "title": "台積電傳鎖定2027年資本支出800億美元 先進製程擬調漲最高一成",
+          "summary": "商傳媒｜何映辰／台北報導根據《Yahoo Finance》報導，晶圓代工龍頭台積電規劃在 2027 年將資本支出——也就是公司用來購買廠房與高階設備等長期資產的資金——目標推升至 800 億美元，同時",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%82%B3%E9%8E%96%E5%AE%9A2027%E5%B9%B4%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA800%E5%84%84%E7%BE%8E%E5%85%83-%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%93%AC%E8%AA%BF%E6%BC%B2%E6%9C%80%E9%AB%98-%E6%88%90-060431237.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T06:04:31.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "cd35ca1979a6",
+          "title": "台股跌240.64點",
+          "summary": "（中央社台北31日電）台北股市今天開低震盪，收盤跌240.64點，為38835.27點，跌幅0.62%，成交金額新台幣5356.59億元。",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C240-64%E9%BB%9E-055325022.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T05:53:25.000Z",
+          "topics": [
+            "台股焦點",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "11e2cb338430",
+          "title": "《跌勢美股特報》LPG,PLAB,MBC,ABM等10檔",
+          "summary": "MoneyDJ新聞 2026-12-31 13:28:49 數位內容中心 發佈Dorian LPG Ltd.（LPG.US）：成交價47.19美元，下跌6.39%，開盤47.19美元，盤中高點47.1",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-lpg-plab-mbc-abm%E7%AD%8910%E6%AA%94-052800342.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T05:28:00.000Z",
+          "topics": [
+            "美股市場",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "大宗商品",
+      "count": 5,
+      "bullish": 3,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "720ea97b50f2",
+          "title": "明年15%後年翻倍！ 川普拍板精煉銅關稅 第一銅亮燈攻漲停",
+          "summary": "美國白宮今（31）日宣布重磅消息！將自明年1月1日起，對進口精煉銅課徵15%關稅，並在2028年1月1日再調高至30%。消息曝光後，銅價大漲17%，台股銅價概念股也同步噴出，第一銅漲停鎖死，華榮、大亞",
+          "link": "https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B415-%E5%BE%8C%E5%B9%B4%E7%BF%BB%E5%80%8D-%E5%B7%9D%E6%99%AE%E6%8B%8D%E6%9D%BF%E7%B2%BE%E7%85%89%E9%8A%85%E9%97%9C%E7%A8%85-%E7%AC%AC-%E9%8A%85%E4%BA%AE%E7%87%88%E6%94%BB%E6%BC%B2%E5%81%9C-052500055.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T05:25:00.000Z",
+          "topics": [
+            "台股焦點",
+            "總經與央行",
+            "大宗商品"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "4653c9b89de6",
+          "title": "美國元旦起對進口精煉銅課15%關稅！2028年升至30% 紐約銅價一度飆18%",
+          "summary": "川普政府將自2027年1月1日起對進口精煉銅課徵15%關稅，2028年1月1日升至30%，LME銅價一度漲8.5%、Comex漲18%。 白宮稱措施涵蓋銅合金，商務部將研議納入更多銅衍生產品；分析師估",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%85%83%E6%97%A6%E8%B5%B7%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%B2%BE%E7%85%89%E9%8A%85%E8%AA%B215-%E9%97%9C%E7%A8%85-2028%E5%B9%B4%E5%8D%87%E8%87%B330-%E7%B4%90%E7%B4%84%E9%8A%85%E5%83%B9-%E5%BA%A6%E9%A3%8618-044213960.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T04:42:13.000Z",
+          "topics": [
+            "總經與央行",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "f096eedbfd45",
+          "title": "〈焦點股〉川普拍板精煉銅關稅推升銅價大漲 線纜族群急拉走揚",
+          "summary": "受惠台電強韌電網計畫持續釋單，加上美國總統川普宣布，自2027年1月1日起，對進口精煉銅課徵15%關稅，並在2028年1月1日進一步調高至30%，倫敦銅價應聲大漲逾8%，激勵線纜族群今(31)日紛紛於",
+          "link": "https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E5%B7%9D%E6%99%AE%E6%8B%8D%E6%9D%BF%E7%B2%BE%E7%85%89%E9%8A%85%E9%97%9C%E7%A8%85%E6%8E%A8%E5%8D%87%E9%8A%85%E5%83%B9%E5%A4%A7%E6%BC%B2-%E7%B7%9A%E7%BA%9C%E6%97%8F%E7%BE%A4%E6%80%A5%E6%8B%89%E8%B5%B0%E6%8F%9A-040339828.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T04:03:39.000Z",
+          "topics": [
+            "總經與央行",
+            "大宗商品"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": []
+        },
+        {
+          "id": "bc96a97f0b8b",
+          "title": "美國關稅措施推動銅價大幅走升，澳幣兌美元盤中漲0.4%",
+          "summary": "【財訊快報／劉敏夫】外電報導指出，週四澳幣匯價走升，因美國關稅措施推動銅價大幅走升。週四盤中，澳幣/美元一度上漲0.4%，至1澳幣兌0.6497美元。根據白宮發布聲明，美國將從2027年1月1日起對進",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%97%9C%E7%A8%85%E6%8E%AA%E6%96%BD%E6%8E%A8%E5%8B%95%E9%8A%85%E5%83%B9%E5%A4%A7%E5%B9%85%E8%B5%B0%E5%8D%87-%E6%BE%B3%E5%B9%A3%E5%85%8C%E7%BE%8E%E5%85%83%E7%9B%A4%E4%B8%AD%E6%BC%B20-4-033743239.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T03:37:43.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-31 · 台股午報 (13:30))\n\n> **產出時間**：2026/12/31 15:01 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：40/100（震盪偏弱）\n\n## 一、今日核心摘要\n**台股拉回 -0.62%、美股標普承壓 -0.84%，焦點聚焦「美股市場」**\n\n- **台股動向**：加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。\n- **美股與科技**：S&P 500 報 7,331.44（-0.84%），NASDAQ -0.83%，費城半導體 -1.49%，焦點強勢股為 Microsoft（+0.07%）。\n- **總經匯率與大宗**：美元/台幣 33.06（+0.16%）；美債10年殖利率 5.06%；VIX 恐慌指數 16.82（+8.17%）；黃金 3,576.10；WTI原油 79.39；BTC 50,850 美元（+5.86%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（36 則）、半導體與AI（31 則）、台股焦點（29 則）；語意統計偏多 14 則、偏空 10 則、中性 56 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,835.27 | -0.62% | 台股 | 2026/12/31 13:33 |\n| 台積電 | `2330.TW` | 2,150.00 | -1.15% | 台股 | 2026/12/31 13:30 |\n| 鴻海 | `2317.TW` | 224.50 | -0.44% | 台股 | 2026/12/31 13:30 |\n| 聯發科 | `2454.TW` | 3,740.00 | +0.54% | 台股 | 2026/12/31 13:30 |\n| 廣達 | `2382.TW` | 283.50 | -1.90% | 台股 | 2026/12/31 13:30 |\n| 元大台灣50 | `0050.TW` | 90.90 | +0.11% | 台股 | 2026/12/31 13:30 |\n| S&P 500 | `^GSPC` | 7,331.44 | -0.84% | 美股 | 2026/12/31 05:31 |\n| NASDAQ | `^IXIC` | 24,729.82 | -0.83% | 美股 | 2026/12/31 06:15 |\n| 道瓊工業 | `^DJI` | 49,962.51 | -0.98% | 美股 | 2026/12/31 05:32 |\n| 費城半導體 | `^SOX` | 9,491.35 | -1.49% | 美股 | 2026/12/31 06:15 |\n| NVIDIA | `NVDA` | 136.67 | -2.46% | 美股 | 2026/12/31 05:00 |\n| Apple | `AAPL` | 339.98 | -1.00% | 美股 | 2026/12/31 05:00 |\n| Microsoft | `MSFT` | 462.17 | +0.07% | 美股 | 2026/12/31 05:00 |\n| 台積電 ADR | `TSM` | 341.38 | -0.35% | 美股 | 2026/12/31 05:00 |\n| 美元 / 台幣 | `TWD=X` | 33.06 | +0.16% | 總經/大宗 | 2026/12/31 15:01 |\n| 美元指數 DXY | `DX-Y.NYB` | 107.05 | +0.04% | 總經/大宗 | 2026/12/31 14:51 |\n| 美債10年殖利率 | `^TNX` | 5.06 | -0.16% | 總經/大宗 | 2026/12/31 03:59 |\n| VIX 恐慌指數 | `^VIX` | 16.82 | +8.17% | 總經/大宗 | 2026/12/31 05:15 |\n| 黃金期貨 | `GC=F` | 3,576.10 | +1.20% | 總經/大宗 | 2026/12/31 14:04 |\n| WTI 原油 | `CL=F` | 79.39 | +3.97% | 總經/大宗 | 2026/12/31 14:04 |\n| Bitcoin | `BTC-USD` | 50,850.00 | +5.86% | 加密資產 | 2026/12/31 15:01 |\n| Ethereum | `ETH-USD` | 1,639.40 | +6.72% | 加密資產 | 2026/12/31 15:01 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：Ethereum (+6.72%)、Bitcoin (+5.86%)、WTI 原油 (+3.97%)、黃金期貨 (+1.20%)\n- **相對弱勢**：NVIDIA (-2.46%)、廣達 (-1.90%)、費城半導體 (-1.49%)、台積電 (-1.15%)\n\n## 四、分類新聞焦點匯總\n### 美股市場 (36 則)\n- [中性] [台達電創辦人鄭崇華辭世享耆壽92歲 一生致力提升能源效率、環境保護](https://news.google.com/rss/articles/CBMivwNBVV95cUxOQWlXM2gtdGdIUG9uOW1HS0U1MjU1anlvcHo0MnJuM1JEXy1GeEJ4NGp6eEFiVkZ3QUVjc3pQYUpXc0xlV2V6UXd1V1BITDBBNGdjcTM3UFBZSUphczQyb3BvdHAzTHdfZEdTLWtLX1F4c3ptM0Z6R2xxX1RsUHFQTVQ0VE4wdjFJMEE0WUdBQjkyUkJrNXNucTc5bVlpT2lnNllPSEhOVTBDRVRqeFJjOUZhMlF2dEswVFNIY3NuUUJzQVM1bVJTZFZjQmNJYnZKQUtpZkJ1MVlJVGs1Tzl6bEpzQUxIME04M0lyVW5UajczNy1KZEM1UmMtTUN0ampNYmxkVlJlUGpSSXowS1o2SzgtUm9kU3JsRGZQRkF2a2E2XzlYckhIeHBrbjRPS3liZFNTYzdrelFOc25SMjNpNjJPTUV6UnAwOWVfZU5EUF9md25NOVFxY01LVG9BRmN0Q3VzOVVCOGd0dkhVU0MwT2Y1Nm9NV2l6c2NFSm5rLXdrVG9jUXY4TnNld3JuanZJanFQb1k3dF9yYXNnM0w4SUNCOFJZaExLazF0TzdvY3hES0hIR0picmkwR1doYkU?oc=5)（Yahoo新聞）\n- [中性] [2027年美股行情恐變天？投顧揭市場意外劇本 非美股、AI成焦點](https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E7%BE%8E%E8%82%A1%E8%A1%8C%E6%83%85%E6%81%90%E8%AE%8A%E5%A4%A9-%E6%8A%95%E9%A1%A7%E6%8F%AD%E5%B8%82%E5%A0%B4%E6%84%8F%E5%A4%96%E5%8A%87%E6%9C%AC-%E9%9D%9E%E7%BE%8E%E8%82%A1-ai%E6%88%90%E7%84%A6%E9%BB%9E-060000447.html)（Yahoo 奇摩國際財經）\n- [中性] [台股封關日難翻紅！終場挫240點、台積電先跌1.15% 台達電、聯發科逆勢撐場](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E6%97%A5%E9%9B%A3%E7%BF%BB%E7%B4%85-%E7%B5%82%E5%A0%B4%E6%8C%AB240%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%85%88%E8%B7%8C1-15-%E5%8F%B0%E9%81%94%E9%9B%BB-055500265.html)（Yahoo 奇摩台股）\n\n### 半導體與AI (31 則)\n- [利空] [台股2026年封關收黑、月線連3黑！台新新光金爆量15萬張奪成交王 「這檔」搭AI玻纖布、CCL雙題材再添利多](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E5%B9%B4%E5%B0%81%E9%97%9C%E6%94%B6%E9%BB%91-%E6%9C%88%E7%B7%9A%E9%80%A33%E9%BB%91-%E5%8F%B0%E6%96%B0%E6%96%B0%E5%85%89%E9%87%91%E7%88%86%E9%87%8F15%E8%90%AC%E5%BC%B5%E5%A5%AA%E6%88%90%E4%BA%A4%E7%8E%8B-%E9%80%99%E6%AA%94-%E6%90%ADai%E7%8E%BB%E7%BA%96%E5%B8%83-064500882.html)（Yahoo 奇摩台股）\n- [利多] [盤後／台股封關跌240點 戰犯是它](https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E8%B7%8C240%E9%BB%9E-%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-064000698.html)（Yahoo 奇摩台股）\n- [中性] [台股2026年上漲9871.67點、漲幅34％ 台積電一年市值增加15兆](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A12026%E5%B9%B4%E4%B8%8A%E6%BC%B29871-67%E9%BB%9E-%E6%BC%B2%E5%B9%8534-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%B9%B4%E5%B8%82%E5%80%BC%E5%A2%9E%E5%8A%A015%E5%85%86-062052150.html)（Yahoo 奇摩台股）\n\n### 台股焦點 (29 則)\n- [利空] [台股2026年封關收黑、月線連3黑！台新新光金爆量15萬張奪成交王 「這檔」搭AI玻纖布、CCL雙題材再添利多](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E5%B9%B4%E5%B0%81%E9%97%9C%E6%94%B6%E9%BB%91-%E6%9C%88%E7%B7%9A%E9%80%A33%E9%BB%91-%E5%8F%B0%E6%96%B0%E6%96%B0%E5%85%89%E9%87%91%E7%88%86%E9%87%8F15%E8%90%AC%E5%BC%B5%E5%A5%AA%E6%88%90%E4%BA%A4%E7%8E%8B-%E9%80%99%E6%AA%94-%E6%90%ADai%E7%8E%BB%E7%BA%96%E5%B8%83-064500882.html)（Yahoo 奇摩台股）\n- [利多] [加權跌240點、櫃買翻紅！台股2026封關 全年噴漲9872點](https://tw.stock.yahoo.com/news/%E5%8A%A0%E6%AC%8A%E8%B7%8C240%E9%BB%9E-%E6%AB%83%E8%B2%B7%E7%BF%BB%E7%B4%85-%E5%8F%B0%E8%82%A12026%E5%B0%81%E9%97%9C-%E5%85%A8%E5%B9%B4%E5%99%B4%E6%BC%B29872%E9%BB%9E-064000130.html)（Yahoo 奇摩台股）\n- [利多] [盤後／台股封關跌240點 戰犯是它](https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E8%B7%8C240%E9%BB%9E-%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-064000698.html)（Yahoo 奇摩台股）\n\n### 總經與央行 (13 則)\n- [利多] [盤後／台股封關跌240點 戰犯是它](https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E8%B7%8C240%E9%BB%9E-%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-064000698.html)（Yahoo 奇摩台股）\n- [中性] [美國開徵精煉銅關稅15% 2028年再翻倍至30%](https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E9%96%8B%E5%BE%B5%E7%B2%BE%E7%85%89%E9%8A%85%E9%97%9C%E7%A8%8515-2028%E5%B9%B4%E5%86%8D%E7%BF%BB%E5%80%8D%E8%87%B330-061000972.html)（Yahoo 奇摩國際財經）\n- [利多] [經貿關係回暖 中國對加拿大部分農漁產品取消加徵關稅2年](https://tw.stock.yahoo.com/news/%E7%B6%93%E8%B2%BF%E9%97%9C%E4%BF%82%E5%9B%9E%E6%9A%96-%E4%B8%AD%E5%9C%8B%E5%B0%8D%E5%8A%A0%E6%8B%BF%E5%A4%A7%E9%83%A8%E5%88%86%E8%BE%B2%E6%BC%81%E7%94%A2%E5%93%81%E5%8F%96%E6%B6%88%E5%8A%A0%E5%BE%B5%E9%97%9C%E7%A8%852%E5%B9%B4-060702234.html)（Yahoo 奇摩國際財經）\n\n### 匯率與債市 (9 則)\n- [利多] [年底交投清淡遇出口商拋匯，韓元/美元盤中升值0.8%，創兩週新高](https://tw.stock.yahoo.com/news/%E5%B9%B4%E5%BA%95%E4%BA%A4%E6%8A%95%E6%B8%85%E6%B7%A1%E9%81%87%E5%87%BA%E5%8F%A3%E5%95%86%E6%8B%8B%E5%8C%AF-%E9%9F%93%E5%85%83-%E7%BE%8E%E5%85%83%E7%9B%A4%E4%B8%AD%E5%8D%87%E5%80%BC0-8-%E5%89%B5%E5%85%A9%E9%80%B1%E6%96%B0%E9%AB%98-065717447.html)（Yahoo 奇摩國際財經）\n- [中性] [台積電傳鎖定2027年資本支出800億美元 先進製程擬調漲最高一成](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%82%B3%E9%8E%96%E5%AE%9A2027%E5%B9%B4%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA800%E5%84%84%E7%BE%8E%E5%85%83-%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%93%AC%E8%AA%BF%E6%BC%B2%E6%9C%80%E9%AB%98-%E6%88%90-060431237.html)（Yahoo 奇摩台股）\n- [中性] [台股跌240.64點](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C240-64%E9%BB%9E-055325022.html)（Yahoo 奇摩台股）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "noon",
+  "sessionLabel": "台股午報 (13:30)"
+}
