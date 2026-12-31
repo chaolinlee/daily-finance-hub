@@ -1,0 +1,597 @@
+{
+  "id": "2026-12-31-evening",
+  "dateKey": "2026-12-31",
+  "generatedAt": "2026-12-31T13:20:13.141Z",
+  "taipeiTime": "2026/12/31 21:20",
+  "mode": "live",
+  "headline": "[美股晚報] 台股拉回 -0.62%、美股標普承壓 -0.84%，焦點聚焦「美股市場」",
+  "sentiment": {
+    "score": 35,
+    "label": "震盪偏弱",
+    "tone": "bearish",
+    "breakdown": {
+      "upCount": 2,
+      "downCount": 12,
+      "flatCount": 0,
+      "avgEquityChange": -0.86,
+      "vixPrice": 18.06,
+      "bullNews": 12,
+      "bearNews": 12,
+      "neutralNews": 56
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,331.44（-0.84%），NASDAQ -0.83%，費城半導體 -1.49%，焦點強勢股為 Microsoft（+0.07%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 33.11（+0.32%）；美債10年殖利率 5.06%；VIX 恐慌指數 18.06（+7.37%）；黃金 3,564.00；WTI原油 80.71；BTC 50,866 美元（+1.86%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（35 則）、半導體與AI（30 則）、台股焦點（27 則）；語意統計偏多 12 則、偏空 12 則、中性 56 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油",
+      "price": 80.71,
+      "changePercent": 5.696698998007517,
+      "category": "macro"
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1633.84,
+      "changePercent": 2.4635756560136093,
+      "category": "crypto"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 50865.6,
+      "changePercent": 1.8570889959309056,
+      "category": "crypto"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "黃金期貨",
+      "price": 3564,
+      "changePercent": 0.8603096418271413,
+      "category": "macro"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 136.67,
+      "changePercent": -2.455214185544313,
+      "category": "us"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 283.5,
+      "changePercent": -1.9031141868512111,
+      "category": "tw"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "費城半導體",
+      "price": 9491.351,
+      "changePercent": -1.4888612902751654,
+      "category": "us"
+    },
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2150,
+      "changePercent": -1.1494252873563218,
+      "category": "tw"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "美股市場",
+      "count": 35,
+      "bullish": 1,
+      "bearish": 8,
+      "items": [
+        {
+          "id": "1eda4ead2331",
+          "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V...",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "CNBC",
+          "lang": "en",
+          "publishedAt": "2026-12-31T13:00:28.000Z",
+          "topics": [
+            "美股市場",
+            "加密資產"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "1d9d69575a45",
+          "title": "全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNS1VNjVaVGJvckFKZE5CSVUzUGg2XzNvMUh6RmkzOFYzWUsyZTdpODZ1cVJzUFIzUVY0aVp6VDZsejVmVi1SNzc1eTQxdUhh?oc=5\" target=\"_blank\">全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球</a> <font color=\"#6f6f6f\">...",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNS1VNjVaVGJvckFKZE5CSVUzUGg2XzNvMUh6RmkzOFYzWUsyZTdpODZ1cVJzUFIzUVY0aVp6VDZsejVmVi1SNzc1eTQxdUhh?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "UDN",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T12:48:10.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "72785c50f8bc",
+          "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+          "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+          "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:31:00.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "a6aae57a729c",
+          "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+          "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
+          "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:30:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "半導體與AI",
+      "count": 30,
+      "bullish": 7,
+      "bearish": 2,
+      "items": [
+        {
+          "id": "d769b050643b",
+          "title": "不是0050！2026台股ETF十強出爐 這檔狂賺63%逆襲登頂",
+          "summary": "台股全年大漲9871點，2026年ETF績效排行出爐，半導體ETF成最大贏家，包辦前5名並有4檔報酬率突破6成，中信關鍵半導體以63.44%奪冠。受惠AI與ASIC題材助攻，半導體類股強勢，十強全數由",
+          "link": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%AF0050-2026%E5%8F%B0%E8%82%A1etf%E5%8D%81%E5%BC%B7%E5%87%BA%E7%88%90-%E9%80%99%E6%AA%94%E7%8B%82%E8%B3%BA63-%E9%80%86%E8%A5%B2%E7%99%BB%E9%A0%82-130600036.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T13:06:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": [
+            "0050.TW"
+          ]
+        },
+        {
+          "id": "a1f5b8b8551b",
+          "title": "台股封關！一度距5萬點僅差32點 阮慕驊點破「體感天差地別」關鍵",
+          "summary": "台股今封關收跌240點至38,835點，但全年仍累計大漲9,871點，寫下歷史最大漲點紀錄。財經專家阮慕驊發文回顧今年行情「先狂後震」，前3季受AI推動一度逼近5萬點，第4季卻回檔約3成，中小型股震盪",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C-%E5%BA%A6%E8%B7%9D5%E8%90%AC%E9%BB%9E%E5%83%85%E5%B7%AE32%E9%BB%9E-%E9%98%AE%E6%85%95%E9%A9%8A%E9%BB%9E%E7%A0%B4-%E9%AB%94%E6%84%9F%E5%A4%A9%E5%B7%AE%E5%9C%B0%E5%88%A5-%E9%97%9C%E9%8D%B5-124900156.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T12:49:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "1d9d69575a45",
+          "title": "全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNS1VNjVaVGJvckFKZE5CSVUzUGg2XzNvMUh6RmkzOFYzWUsyZTdpODZ1cVJzUFIzUVY0aVp6VDZsejVmVi1SNzc1eTQxdUhh?oc=5\" target=\"_blank\">全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球</a> <font color=\"#6f6f6f\">...",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNS1VNjVaVGJvckFKZE5CSVUzUGg2XzNvMUh6RmkzOFYzWUsyZTdpODZ1cVJzUFIzUVY0aVp6VDZsejVmVi1SNzc1eTQxdUhh?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "UDN",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T12:48:10.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "262692c1c427",
+          "title": "2026台股「38檔」違約交割！總額飆27.41億 創2020年來新高",
+          "summary": "2026年台股震盪劇烈，違約交割金額暴增至27.41億元，創下2020年以來最高紀錄。其中以科技股為重災區，半導體與PCB族群成核心，單筆最高違約達3.19億元。證交所提醒投資人應審慎評估財務能力，注",
+          "link": "https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1-38%E6%AA%94-%E9%81%95%E7%B4%84%E4%BA%A4%E5%89%B2-%E7%B8%BD%E9%A1%8D%E9%A3%8627-41%E5%84%84-123800293.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T12:38:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 27,
+      "bullish": 8,
+      "bearish": 5,
+      "items": [
+        {
+          "id": "d769b050643b",
+          "title": "不是0050！2026台股ETF十強出爐 這檔狂賺63%逆襲登頂",
+          "summary": "台股全年大漲9871點，2026年ETF績效排行出爐，半導體ETF成最大贏家，包辦前5名並有4檔報酬率突破6成，中信關鍵半導體以63.44%奪冠。受惠AI與ASIC題材助攻，半導體類股強勢，十強全數由",
+          "link": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%AF0050-2026%E5%8F%B0%E8%82%A1etf%E5%8D%81%E5%BC%B7%E5%87%BA%E7%88%90-%E9%80%99%E6%AA%94%E7%8B%82%E8%B3%BA63-%E9%80%86%E8%A5%B2%E7%99%BB%E9%A0%82-130600036.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T13:06:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 1,
+          "tickers": [
+            "0050.TW"
+          ]
+        },
+        {
+          "id": "52b37370cec9",
+          "title": "台股封關日三大法人不留情！這「電子材料大廠」遭重砍2萬張 金融股10進9成淪慘苦主",
+          "summary": "[FTNN新聞網]記者周雅琦／綜合報導台股今（31）日迎來2026年封關日，不過加權指數走勢仍十分低迷，終場下跌240.64點，跌幅0.62%，終場收在38,835.27點，無緣4...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E6%97%A5%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E4%B8%8D%E7%95%99%E6%83%85-%E9%80%99-%E9%9B%BB%E5%AD%90%E6%9D%90%E6%96%99%E5%A4%A7%E5%BB%A0-%E9%81%AD%E9%87%8D%E7%A0%8D2%E8%90%AC%E5%BC%B5-%E9%87%91%E8%9E%8D%E8%82%A110%E9%80%B29%E6%88%90%E6%B7%AA%E6%85%98%E8%8B%A6%E4%B8%BB-130000077.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T13:00:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "a1f5b8b8551b",
+          "title": "台股封關！一度距5萬點僅差32點 阮慕驊點破「體感天差地別」關鍵",
+          "summary": "台股今封關收跌240點至38,835點，但全年仍累計大漲9,871點，寫下歷史最大漲點紀錄。財經專家阮慕驊發文回顧今年行情「先狂後震」，前3季受AI推動一度逼近5萬點，第4季卻回檔約3成，中小型股震盪",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C-%E5%BA%A6%E8%B7%9D5%E8%90%AC%E9%BB%9E%E5%83%85%E5%B7%AE32%E9%BB%9E-%E9%98%AE%E6%85%95%E9%A9%8A%E9%BB%9E%E7%A0%B4-%E9%AB%94%E6%84%9F%E5%A4%A9%E5%B7%AE%E5%9C%B0%E5%88%A5-%E9%97%9C%E9%8D%B5-124900156.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T12:49:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "55ec379b8fd1",
+          "title": "台股封關收黑 全年仍漲9871點",
+          "summary": "記者陳建興∕台北報導 台股十二月三十一日封關，加權指數終場以三萬八千八百三十五點二七…",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E6%94%B6%E9%BB%91-%E5%85%A8%E5%B9%B4%E4%BB%8D%E6%BC%B29871%E9%BB%9E-124435819.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T12:44:35.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 9,
+      "bullish": 0,
+      "bearish": 3,
+      "items": [
+        {
+          "id": "9856cc2e7425",
+          "title": "油價急漲推升美債殖利率 10年期衝破5.1%",
+          "summary": "火報記者 余晏蓉／報導 美國10年期公債殖利率31日升至5.139%，若守住將是2000年來首度以5.1%以上 …",
+          "link": "https://tw.news.yahoo.com/%E6%B2%B9%E5%83%B9%E6%80%A5%E6%BC%B2%E6%8E%A8%E5%8D%87%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87-10%E5%B9%B4%E6%9C%9F%E8%A1%9D%E7%A0%B45-1-130000646.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T13:00:00.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "72785c50f8bc",
+          "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+          "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+          "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:31:00.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "d0a557d23826",
+          "title": "吹哨者指輝達查核員工遭「收買」！美超微股東訴狀控晶片運台灣或日本重新包裝轉賣中國",
+          "summary": "美超微股東於2026年12月22日向舊金山聯邦法院提交修正起訴狀，針對涉嫌將價值25億美元先進人工智慧晶片走私至中國一案爆出新指控。根據美國哥倫比亞廣播公司新聞網報導，一名匿名吹哨者指稱，輝達一名負責",
+          "link": "https://tw.news.yahoo.com/%E5%90%B9%E5%93%A8%E8%80%85%E6%8C%87%E8%BC%9D%E9%81%94%E6%9F%A5%E6%A0%B8%E5%93%A1%E5%B7%A5%E9%81%AD-%E6%94%B6%E8%B2%B7-%E7%BE%8E%E8%B6%85%E5%BE%AE%E8%82%A1%E6%9D%B1%E8%A8%B4%E7%8B%80%E6%8E%A7%E6%99%B6%E7%89%87%E9%81%8B%E5%8F%B0%E7%81%A3%E6%88%96%E6%97%A5%E6%9C%AC%E9%87%8D%E6%96%B0%E5%8C%85%E8%A3%9D%E8%BD%89%E8%B3%A3%E4%B8%AD%E5%9C%8B-114152359.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T11:41:52.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "f28fb72e4fde",
+          "title": "25億美元晶片走私中國！美超微遭投資人提告 爆高層授意、輝達員工也被買通",
+          "summary": "輝達大客戶、伺服器製造商美超微高層今年稍早被控將25億美元的輝達晶片走私到中國後，該公司也在美國遭投資人提出集體訴訟。美媒引述訴訟文件稱，輝達一名負責查核亞洲地區資料中心的員工被「買通」，對晶片被走私",
+          "link": "https://tw.news.yahoo.com/25%E5%84%84%E7%BE%8E%E5%85%83%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81%E4%B8%AD%E5%9C%8B-%E7%BE%8E%E8%B6%85%E5%BE%AE%E9%81%AD%E6%8A%95%E8%B3%87%E4%BA%BA%E6%8F%90%E5%91%8A-%E7%88%86%E9%AB%98%E5%B1%A4%E6%8E%88%E6%84%8F-%E8%BC%9D%E9%81%94%E5%93%A1%E5%B7%A5%E4%B9%9F%E8%A2%AB%E8%B2%B7%E9%80%9A-083106186.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T08:31:06.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 7,
+      "bullish": 0,
+      "bearish": 4,
+      "items": [
+        {
+          "id": "9856cc2e7425",
+          "title": "油價急漲推升美債殖利率 10年期衝破5.1%",
+          "summary": "火報記者 余晏蓉／報導 美國10年期公債殖利率31日升至5.139%，若守住將是2000年來首度以5.1%以上 …",
+          "link": "https://tw.news.yahoo.com/%E6%B2%B9%E5%83%B9%E6%80%A5%E6%BC%B2%E6%8E%A8%E5%8D%87%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87-10%E5%B9%B4%E6%9C%9F%E8%A1%9D%E7%A0%B45-1-130000646.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T13:00:00.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "72785c50f8bc",
+          "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+          "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+          "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:31:00.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        },
+        {
+          "id": "57ca865973f4",
+          "title": "川普跨年前再祭關稅大刀！元旦起精煉銅課徵15%、後年翻倍 上海銅價飆9%漲停",
+          "summary": "[FTNN新聞網]記者蕭廷芬／綜合報導美國總統川普（DonaldTrump）於美東時間30日簽署公告，宣布自2027年1月1日起，對進口精煉銅及銅合金加徵15%關稅，2028年起...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E8%B7%A8%E5%B9%B4%E5%89%8D%E5%86%8D%E7%A5%AD%E9%97%9C%E7%A8%85%E5%A4%A7%E5%88%80-%E5%85%83%E6%97%A6%E8%B5%B7%E7%B2%BE%E7%85%89%E9%8A%85%E8%AA%B2%E5%BE%B515-%E5%BE%8C%E5%B9%B4%E7%BF%BB%E5%80%8D-%E4%B8%8A%E6%B5%B7%E9%8A%85%E5%83%B9%E9%A3%869-%E6%BC%B2%E5%81%9C-115000701.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2026-12-31T11:50:00.000Z",
+          "topics": [
+            "總經與央行",
+            "大宗商品"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "fd6badb6a13f",
+          "title": "Trump hits refined copper imports with 15% tariff",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g...",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "Reuters",
+          "lang": "en",
+          "publishedAt": "2026-12-31T11:10:14.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "全球市場",
+      "count": 5,
+      "bullish": 1,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "2395f1777a1d",
+          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+          "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T13:15:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "983fd24e6807",
+          "title": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
+          "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+          "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T13:15:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "61125875392c",
+          "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
+          "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+          "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:48:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "6b169c4b1250",
+          "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+          "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+          "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+          "sourceId": "marketwatch-top",
+          "sourceName": "MarketWatch",
+          "publisher": "MarketWatch",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:15:00.000Z",
+          "topics": [
+            "全球市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2026-12-31 · 美股晚報 (22:00))\n\n> **產出時間**：2026/12/31 21:20 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：35/100（震盪偏弱）\n\n## 一、今日核心摘要\n**台股拉回 -0.62%、美股標普承壓 -0.84%，焦點聚焦「美股市場」**\n\n- **台股動向**：加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。\n- **美股與科技**：S&P 500 報 7,331.44（-0.84%），NASDAQ -0.83%，費城半導體 -1.49%，焦點強勢股為 Microsoft（+0.07%）。\n- **總經匯率與大宗**：美元/台幣 33.11（+0.32%）；美債10年殖利率 5.06%；VIX 恐慌指數 18.06（+7.37%）；黃金 3,564.00；WTI原油 80.71；BTC 50,866 美元（+1.86%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（35 則）、半導體與AI（30 則）、台股焦點（27 則）；語意統計偏多 12 則、偏空 12 則、中性 56 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,835.27 | -0.62% | 台股 | 2026/12/31 13:33 |\n| 台積電 | `2330.TW` | 2,150.00 | -1.15% | 台股 | 2026/12/31 13:30 |\n| 鴻海 | `2317.TW` | 224.50 | -0.44% | 台股 | 2026/12/31 13:30 |\n| 聯發科 | `2454.TW` | 3,740.00 | +0.54% | 台股 | 2026/12/31 13:30 |\n| 廣達 | `2382.TW` | 283.50 | -1.90% | 台股 | 2026/12/31 13:30 |\n| 元大台灣50 | `0050.TW` | 90.90 | -0.66% | 台股 | 2026/12/31 13:30 |\n| S&P 500 | `^GSPC` | 7,331.44 | -0.84% | 美股 | 2026/12/31 05:31 |\n| NASDAQ | `^IXIC` | 24,729.82 | -0.83% | 美股 | 2026/12/31 06:15 |\n| 道瓊工業 | `^DJI` | 49,962.51 | -0.98% | 美股 | 2026/12/31 05:32 |\n| 費城半導體 | `^SOX` | 9,491.35 | -1.49% | 美股 | 2026/12/31 06:15 |\n| NVIDIA | `NVDA` | 136.67 | -2.46% | 美股 | 2026/12/31 05:00 |\n| Apple | `AAPL` | 339.98 | -1.00% | 美股 | 2026/12/31 05:00 |\n| Microsoft | `MSFT` | 462.17 | +0.07% | 美股 | 2026/12/31 05:00 |\n| 台積電 ADR | `TSM` | 341.38 | -0.35% | 美股 | 2026/12/31 05:00 |\n| 美元 / 台幣 | `TWD=X` | 33.11 | +0.32% | 總經/大宗 | 2026/12/31 21:18 |\n| 美元指數 DXY | `DX-Y.NYB` | 107.08 | +0.07% | 總經/大宗 | 2026/12/31 21:10 |\n| 美債10年殖利率 | `^TNX` | 5.06 | -0.16% | 總經/大宗 | 2026/12/31 03:59 |\n| VIX 恐慌指數 | `^VIX` | 18.06 | +7.37% | 總經/大宗 | 2026/12/31 21:05 |\n| 黃金期貨 | `GC=F` | 3,564.00 | +0.86% | 總經/大宗 | 2026/12/31 21:04 |\n| WTI 原油 | `CL=F` | 80.71 | +5.70% | 總經/大宗 | 2026/12/31 21:04 |\n| Bitcoin | `BTC-USD` | 50,865.60 | +1.86% | 加密資產 | 2026/12/31 21:20 |\n| Ethereum | `ETH-USD` | 1,633.84 | +2.46% | 加密資產 | 2026/12/31 21:20 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：WTI 原油 (+5.70%)、Ethereum (+2.46%)、Bitcoin (+1.86%)、黃金期貨 (+0.86%)\n- **相對弱勢**：NVIDIA (-2.46%)、廣達 (-1.90%)、費城半導體 (-1.49%)、台積電 (-1.15%)\n\n## 四、分類新聞焦點匯總\n### 美股市場 (35 則)\n- [利空] [Stock futures fall as traders limp into final trading day of 2026: Live updates](https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5)（CNBC）\n- [中性] [全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNS1VNjVaVGJvckFKZE5CSVUzUGg2XzNvMUh6RmkzOFYzWUsyZTdpODZ1cVJzUFIzUVY0aVp6VDZsejVmVi1SNzc1eTQxdUhh?oc=5)（UDN）\n- [利空] [Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.](https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories)（MarketWatch）\n\n### 半導體與AI (30 則)\n- [利多] [不是0050！2026台股ETF十強出爐 這檔狂賺63%逆襲登頂](https://tw.news.yahoo.com/%E4%B8%8D%E6%98%AF0050-2026%E5%8F%B0%E8%82%A1etf%E5%8D%81%E5%BC%B7%E5%87%BA%E7%88%90-%E9%80%99%E6%AA%94%E7%8B%82%E8%B3%BA63-%E9%80%86%E8%A5%B2%E7%99%BB%E9%A0%82-130600036.html)（Yahoo 奇摩台股）\n- [利多] [台股封關！一度距5萬點僅差32點 阮慕驊點破「體感天差地別」關鍵](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C-%E5%BA%A6%E8%B7%9D5%E8%90%AC%E9%BB%9E%E5%83%85%E5%B7%AE32%E9%BB%9E-%E9%98%AE%E6%85%95%E9%A9%8A%E9%BB%9E%E7%A0%B4-%E9%AB%94%E6%84%9F%E5%A4%A9%E5%B7%AE%E5%9C%B0%E5%88%A5-%E9%97%9C%E9%8D%B5-124900156.html)（Yahoo 奇摩台股）\n- [中性] [全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNS1VNjVaVGJvckFKZE5CSVUzUGg2XzNvMUh6RmkzOFYzWUsyZTdpODZ1cVJzUFIzUVY0aVp6VDZsejVmVi1SNzc1eTQxdUhh?oc=5)（UDN）\n\n### 台股焦點 (27 則)\n- [利多] [不是0050！2026台股ETF十強出爐 這檔狂賺63%逆襲登頂](https://tw.news.yahoo.com/%E4%B8%8D%E6%98%AF0050-2026%E5%8F%B0%E8%82%A1etf%E5%8D%81%E5%BC%B7%E5%87%BA%E7%88%90-%E9%80%99%E6%AA%94%E7%8B%82%E8%B3%BA63-%E9%80%86%E8%A5%B2%E7%99%BB%E9%A0%82-130600036.html)（Yahoo 奇摩台股）\n- [中性] [台股封關日三大法人不留情！這「電子材料大廠」遭重砍2萬張 金融股10進9成淪慘苦主](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E6%97%A5%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E4%B8%8D%E7%95%99%E6%83%85-%E9%80%99-%E9%9B%BB%E5%AD%90%E6%9D%90%E6%96%99%E5%A4%A7%E5%BB%A0-%E9%81%AD%E9%87%8D%E7%A0%8D2%E8%90%AC%E5%BC%B5-%E9%87%91%E8%9E%8D%E8%82%A110%E9%80%B29%E6%88%90%E6%B7%AA%E6%85%98%E8%8B%A6%E4%B8%BB-130000077.html)（Yahoo 奇摩台股）\n- [利多] [台股封關！一度距5萬點僅差32點 阮慕驊點破「體感天差地別」關鍵](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C-%E5%BA%A6%E8%B7%9D5%E8%90%AC%E9%BB%9E%E5%83%85%E5%B7%AE32%E9%BB%9E-%E9%98%AE%E6%85%95%E9%A9%8A%E9%BB%9E%E7%A0%B4-%E9%AB%94%E6%84%9F%E5%A4%A9%E5%B7%AE%E5%9C%B0%E5%88%A5-%E9%97%9C%E9%8D%B5-124900156.html)（Yahoo 奇摩台股）\n\n### 匯率與債市 (9 則)\n- [中性] [油價急漲推升美債殖利率 10年期衝破5.1%](https://tw.news.yahoo.com/%E6%B2%B9%E5%83%B9%E6%80%A5%E6%BC%B2%E6%8E%A8%E5%8D%87%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87-10%E5%B9%B4%E6%9C%9F%E8%A1%9D%E7%A0%B45-1-130000646.html)（Yahoo 奇摩國際財經）\n- [利空] [Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.](https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [吹哨者指輝達查核員工遭「收買」！美超微股東訴狀控晶片運台灣或日本重新包裝轉賣中國](https://tw.news.yahoo.com/%E5%90%B9%E5%93%A8%E8%80%85%E6%8C%87%E8%BC%9D%E9%81%94%E6%9F%A5%E6%A0%B8%E5%93%A1%E5%B7%A5%E9%81%AD-%E6%94%B6%E8%B2%B7-%E7%BE%8E%E8%B6%85%E5%BE%AE%E8%82%A1%E6%9D%B1%E8%A8%B4%E7%8B%80%E6%8E%A7%E6%99%B6%E7%89%87%E9%81%8B%E5%8F%B0%E7%81%A3%E6%88%96%E6%97%A5%E6%9C%AC%E9%87%8D%E6%96%B0%E5%8C%85%E8%A3%9D%E8%BD%89%E8%B3%A3%E4%B8%AD%E5%9C%8B-114152359.html)（Yahoo 奇摩國際財經）\n\n### 總經與央行 (7 則)\n- [中性] [油價急漲推升美債殖利率 10年期衝破5.1%](https://tw.news.yahoo.com/%E6%B2%B9%E5%83%B9%E6%80%A5%E6%BC%B2%E6%8E%A8%E5%8D%87%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87-10%E5%B9%B4%E6%9C%9F%E8%A1%9D%E7%A0%B45-1-130000646.html)（Yahoo 奇摩國際財經）\n- [利空] [Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.](https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories)（MarketWatch）\n- [中性] [川普跨年前再祭關稅大刀！元旦起精煉銅課徵15%、後年翻倍 上海銅價飆9%漲停](https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E8%B7%A8%E5%B9%B4%E5%89%8D%E5%86%8D%E7%A5%AD%E9%97%9C%E7%A8%85%E5%A4%A7%E5%88%80-%E5%85%83%E6%97%A6%E8%B5%B7%E7%B2%BE%E7%85%89%E9%8A%85%E8%AA%B2%E5%BE%B515-%E5%BE%8C%E5%B9%B4%E7%BF%BB%E5%80%8D-%E4%B8%8A%E6%B5%B7%E9%8A%85%E5%83%B9%E9%A3%869-%E6%BC%B2%E5%81%9C-115000701.html)（Yahoo 奇摩國際財經）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "evening",
+  "sessionLabel": "美股晚報 (22:00)"
+}
