@@ -1,0 +1,619 @@
+{
+  "id": "2027-01-02-noon",
+  "dateKey": "2027-01-02",
+  "generatedAt": "2027-01-02T06:55:15.467Z",
+  "taipeiTime": "2027/01/02 14:55",
+  "mode": "live",
+  "headline": "[台股午報] 台股拉回 -0.62%、美股標普承壓 -0.90%，焦點聚焦「半導體與AI」",
+  "sentiment": {
+    "score": 40,
+    "label": "震盪偏弱",
+    "tone": "bearish",
+    "breakdown": {
+      "upCount": 1,
+      "downCount": 13,
+      "flatCount": 0,
+      "avgEquityChange": -0.89,
+      "vixPrice": 17.69,
+      "bullNews": 19,
+      "bearNews": 3,
+      "neutralNews": 58
+    }
+  },
+  "takeaways": [
+    {
+      "category": "台股動向",
+      "text": "加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。"
+    },
+    {
+      "category": "美股與科技",
+      "text": "S&P 500 報 7,265.61（-0.90%），NASDAQ -0.96%，費城半導體 -1.60%，焦點強勢股為 台積電 ADR（-0.67%）。"
+    },
+    {
+      "category": "總經匯率與大宗",
+      "text": "美元/台幣 33.11（+0.33%）；美債10年殖利率 5.20%；VIX 恐慌指數 17.69（+5.17%）；黃金 3,588.90；WTI原油 80.64；BTC 46,903 美元（-4.91%）。"
+    },
+    {
+      "category": "新聞熱點分布",
+      "text": "今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（31 則）、美股市場（28 則）、台股焦點（23 則）；語意統計偏多 19 則、偏空 3 則、中性 58 則。"
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油",
+      "price": 80.64,
+      "changePercent": 5.605027966786357,
+      "category": "macro"
+    },
+    {
+      "symbol": "^TNX",
+      "name": "美債10年殖利率",
+      "price": 5.2,
+      "changePercent": 2.8480965323584866,
+      "category": "macro"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "黃金期貨",
+      "price": 3588.9,
+      "changePercent": 1.5649734213112898,
+      "category": "macro"
+    },
+    {
+      "symbol": "2454.TW",
+      "name": "聯發科",
+      "price": 3740,
+      "changePercent": 0.5376344086021506,
+      "category": "tw"
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 46902.98,
+      "changePercent": -4.90683514726212,
+      "category": "crypto"
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "price": 1524.39,
+      "changePercent": -4.583058671648062,
+      "category": "crypto"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 283.5,
+      "changePercent": -1.9031141868512111,
+      "category": "tw"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "費城半導體",
+      "price": 9339.921,
+      "changePercent": -1.5954381158336788,
+      "category": "us"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "半導體與AI",
+      "count": 31,
+      "bullish": 11,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "896647d14d63",
+          "title": "台股去年第4季劇烈震盪 分析師︰已滿足技術面修正空間 2027年由基本面驅動新行情",
+          "summary": "受美國期中選舉民主黨勝出，引發AI資料中心建置延遲，加上輝達（NVIDIA）執行長黃仁勳婚外情引發國安疑慮衝擊，台股2026年第4季劇烈震盪逾萬點，但全年仍大漲9871.67點。法人表示，從歷史經驗來",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%B8%B0%E5%B7%B2%E6%BB%BF%E8%B6%B3%E6%8A%80%E8%A1%93%E9%9D%A2%E4%BF%AE%E6%AD%A3%E7%A9%BA%E9%96%93-2027%E5%B9%B4%E7%94%B1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E9%A9%85%E5%8B%95%E6%96%B0%E8%A1%8C%E6%83%85-064129966.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:41:29.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "id": "3ab4139d633f",
+          "title": "當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額",
+          "summary": "台股在2026年創下大漲近萬點的亮眼成績，價量都有不錯表現，其中當沖交易貢獻良多。根據統計，全年度當沖總收益金額高達2,715億元，若扣掉手續費與證交稅等成本後，全年當沖客淨獲利僅剩49.83億元，平",
+          "link": "https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:08:23.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "4f8390630659",
+          "title": "對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力",
+          "summary": "華為2026年營收創紀錄達1兆人民幣（1500億美元）之際，輪值董事長徐直軍卻在新年致辭中對全球供應鏈拉響警報。徐直軍宣告2027年將是華為未來發展的關鍵一年，公司將集中「有限資源」投入人工智慧工廠、",
+          "link": "https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T04:45:32.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2ed5a0cd886d",
+          "title": "台積電今年獲利估增34%！股價跌近3成反而有吸引力？美媒揭估值優勢",
+          "summary": "[FTNN新聞網]實習記者林子云／綜合報導邁入2027年，AI市場競爭愈發激烈，美國投資媒體《TheMotleyFool》最新點名台積電仍是布局這波AI熱潮的熱門標的之一。報...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BB%8A%E5%B9%B4%E7%8D%B2%E5%88%A9%E4%BC%B0%E5%A2%9E34-%E8%82%A1%E5%83%B9%E8%B7%8C%E8%BF%913%E6%88%90%E5%8F%8D%E8%80%8C%E6%9C%89%E5%90%B8%E5%BC%95%E5%8A%9B-%E7%BE%8E%E5%AA%92%E6%8F%AD%E4%BC%B0%E5%80%BC%E5%84%AA%E5%8B%A2-040500679.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T04:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "美股市場",
+      "count": 28,
+      "bullish": 1,
+      "bearish": 2,
+      "items": [
+        {
+          "id": "d000d6fd4147",
+          "title": "台股周一緊張了？2026證交稅驚人數據曝光 外資狂賣3.5兆壓不垮「他改坐國際主桌」",
+          "summary": "2026年12月31日台股封關，加權指數收在3萬8835點，2026全年共計大漲近萬點（9871點），漲幅約34%，寫下歷史新高；當天美股全面收黑拖累台指期夜盤逾500點，投資人關注周一新年開市表態。",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8-%E7%B7%8A%E5%BC%B5%E4%BA%86-2026%E8%AD%89%E4%BA%A4%E7%A8%85%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A%E6%9B%9D%E5%85%89-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-5%E5%85%86%E5%A3%93%E4%B8%8D%E5%9E%AE-053738868.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T05:37:38.000Z",
+          "topics": [
+            "台股焦點",
+            "美股市場"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "c27f09062494",
+          "title": "川普跨年派對「神祕台灣嘉賓」曝光！竟與馬斯克等大咖同場",
+          "summary": "國際中心／張祐嘉報導美國總統川普（Donald Trump）海湖莊園跨年派對星光熠熠，除了特斯拉執行長馬斯克（Elon Musk）、美國國務卿盧比歐（Marco Rubio）及國防部長赫格塞斯（Pet",
+          "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%B0%8D-%E7%A5%9E%E7%A5%95%E5%8F%B0%E7%81%A3%E5%98%89%E8%B3%93-%E6%9B%9D%E5%85%89-%E7%AB%9F%E8%88%87%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AD%89%E5%A4%A7%E5%92%96%E5%90%8C%E5%A0%B4-052709842.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T05:27:09.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2fe2e4e022d1",
+          "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3R...",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3RYQ0VONElFbWRoMEpRc0FTblBR?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "CBS News",
+          "lang": "en",
+          "publishedAt": "2027-01-02T05:03:39.000Z",
+          "topics": [
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "db8d32255ff1",
+          "title": "魏哲家「經典一句話」點破關鍵！外媒曝台積電難以超車原因",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sSURXS2R4QWdaYlNIVmJiY1pZRG8xNUEzZm9sLWFhS3BkNlNMOWZpSjE0bldKbWloRy1PbjNzTGY3MGNaT1BJLThvOXJ0WHhGOHVzOUVfalFZZXNEYVQw0gFkQVVfeXFMTXdXRGhyYnh5cVY4WVFqekdPa3pFSFpYZ2dGTVE4QWVlaTZkdDgwR3BsZVlUT1VpLUR...",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sSURXS2R4QWdaYlNIVmJiY1pZRG8xNUEzZm9sLWFhS3BkNlNMOWZpSjE0bldKbWloRy1PbjNzTGY3MGNaT1BJLThvOXJ0WHhGOHVzOUVfalFZZXNEYVQw0gFkQVVfeXFMTXdXRGhyYnh5cVY4WVFqekdPa3pFSFpYZ2dGTVE4QWVlaTZkdDgwR3BsZVlUT1VpLURNZEdVaUhuUzN5c0JKVGMtUElSbW9LYUlGTG1CS0xJSDV1MktESjNrWnZHRg?oc=5",
+          "sourceId": "google-tw-biz",
+          "sourceName": "Google 台灣財經",
+          "publisher": "自由財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T03:49:18.000Z",
+          "topics": [
+            "半導體與AI",
+            "美股市場"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "台股焦點",
+      "count": 23,
+      "bullish": 13,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "8a0fb5703b4c",
+          "title": "台股2026漲近萬點卻感慘賠？財經作家揭最大原因 喊話2027別再碰「這2類」標的",
+          "summary": "[FTNN新聞網]記者陳思穎／綜合報導台股上周四（12/31）迎來收官之戰，雖終場收黑在38835點，但較2026年1月2日的29016點相比，全年上漲9819點，漲幅約33.84%。...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E6%BC%B2%E8%BF%91%E8%90%AC%E9%BB%9E%E5%8D%BB%E6%84%9F%E6%85%98%E8%B3%A0-%E8%B2%A1%E7%B6%93%E4%BD%9C%E5%AE%B6%E6%8F%AD%E6%9C%80%E5%A4%A7%E5%8E%9F%E5%9B%A0-%E5%96%8A%E8%A9%B12027%E5%88%A5%E5%86%8D%E7%A2%B0-%E9%80%992%E9%A1%9E-%E6%A8%99%E7%9A%84-064500322.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:45:00.000Z",
+          "topics": [
+            "台股焦點"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "896647d14d63",
+          "title": "台股去年第4季劇烈震盪 分析師︰已滿足技術面修正空間 2027年由基本面驅動新行情",
+          "summary": "受美國期中選舉民主黨勝出，引發AI資料中心建置延遲，加上輝達（NVIDIA）執行長黃仁勳婚外情引發國安疑慮衝擊，台股2026年第4季劇烈震盪逾萬點，但全年仍大漲9871.67點。法人表示，從歷史經驗來",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%B8%B0%E5%B7%B2%E6%BB%BF%E8%B6%B3%E6%8A%80%E8%A1%93%E9%9D%A2%E4%BF%AE%E6%AD%A3%E7%A9%BA%E9%96%93-2027%E5%B9%B4%E7%94%B1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E9%A9%85%E5%8B%95%E6%96%B0%E8%A1%8C%E6%83%85-064129966.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:41:29.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "id": "3a4c720f8b99",
+          "title": "2026台股封關大漲9871點 股民感嘆為何白忙一場？",
+          "summary": "2026年台股封關收在38835點，全年大漲9871點，但因上下半年走勢反轉、資金集中權值股，近六成個股全年下跌，加上高檔追價與融資等槓桿疊加，使許多散戶在第四季急殺中將獲利吐回甚至轉虧。專家提醒，投",
+          "link": "https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E8%82%A1%E6%B0%91%E6%84%9F%E5%98%86%E7%82%BA%E4%BD%95%E7%99%BD%E5%BF%99-%E5%A0%B4-062900399.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:29:00.000Z",
+          "topics": [
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "3ab4139d633f",
+          "title": "當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額",
+          "summary": "台股在2026年創下大漲近萬點的亮眼成績，價量都有不錯表現，其中當沖交易貢獻良多。根據統計，全年度當沖總收益金額高達2,715億元，若扣掉手續費與證交稅等成本後，全年當沖客淨獲利僅剩49.83億元，平",
+          "link": "https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:08:23.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "企業財報",
+      "count": 10,
+      "bullish": 3,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "3a4c720f8b99",
+          "title": "2026台股封關大漲9871點 股民感嘆為何白忙一場？",
+          "summary": "2026年台股封關收在38835點，全年大漲9871點，但因上下半年走勢反轉、資金集中權值股，近六成個股全年下跌，加上高檔追價與融資等槓桿疊加，使許多散戶在第四季急殺中將獲利吐回甚至轉虧。專家提醒，投",
+          "link": "https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E8%82%A1%E6%B0%91%E6%84%9F%E5%98%86%E7%82%BA%E4%BD%95%E7%99%BD%E5%BF%99-%E5%A0%B4-062900399.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:29:00.000Z",
+          "topics": [
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.4,
+          "tickers": []
+        },
+        {
+          "id": "3ab4139d633f",
+          "title": "當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額",
+          "summary": "台股在2026年創下大漲近萬點的亮眼成績，價量都有不錯表現，其中當沖交易貢獻良多。根據統計，全年度當沖總收益金額高達2,715億元，若扣掉手續費與證交稅等成本後，全年當沖客淨獲利僅剩49.83億元，平",
+          "link": "https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T06:08:23.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "企業財報"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": [
+            "2330.TW"
+          ]
+        },
+        {
+          "id": "4f8390630659",
+          "title": "對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力",
+          "summary": "華為2026年營收創紀錄達1兆人民幣（1500億美元）之際，輪值董事長徐直軍卻在新年致辭中對全球供應鏈拉響警報。徐直軍宣告2027年將是華為未來發展的關鍵一年，公司將集中「有限資源」投入人工智慧工廠、",
+          "link": "https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T04:45:32.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "2ed5a0cd886d",
+          "title": "台積電今年獲利估增34%！股價跌近3成反而有吸引力？美媒揭估值優勢",
+          "summary": "[FTNN新聞網]實習記者林子云／綜合報導邁入2027年，AI市場競爭愈發激烈，美國投資媒體《TheMotleyFool》最新點名台積電仍是布局這波AI熱潮的熱門標的之一。報...",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BB%8A%E5%B9%B4%E7%8D%B2%E5%88%A9%E4%BC%B0%E5%A2%9E34-%E8%82%A1%E5%83%B9%E8%B7%8C%E8%BF%913%E6%88%90%E5%8F%8D%E8%80%8C%E6%9C%89%E5%90%B8%E5%BC%95%E5%8A%9B-%E7%BE%8E%E5%AA%92%E6%8F%AD%E4%BC%B0%E5%80%BC%E5%84%AA%E5%8B%A2-040500679.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T04:05:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "總經與央行",
+      "count": 8,
+      "bullish": 2,
+      "bearish": 1,
+      "items": [
+        {
+          "id": "260b0007ffb0",
+          "title": "美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%，聯準會恐被迫再升息",
+          "summary": "當全球主要金融市場還處於元旦週末休市之際，美國與以色列在台灣時間1月2日清晨聯手對伊朗發動至少是去年7月以來最大規模的空襲，甚至動用號稱「炸彈之母」的GBU-43巨型空爆彈打擊伊朗革命衛隊；短短數小時",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%95%9F%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E8%82%A1%E6%B2%B9%E5%82%B5%E5%B8%82%E4%B8%8B%E9%80%B1%E6%81%90%E8%BF%8E%E9%9C%87%E6%92%BC-%E5%B8%83%E8%98%AD%E7%89%B9%E5%B7%B2%E9%A3%86%E7%A0%B490%E7%BE%8E%E5%85%83-%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%A1%9D%E4%B8%8A5-21-054253681.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T05:42:53.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "408e70e9ec25",
+          "title": "美債封關5%拉警報 創1999年來最高年終新高",
+          "summary": "根據外媒報導，川普宣布自1日起對進口精煉銅產品加徵15％關稅，同時美方高層正評估對伊朗發動新一輪軍事打擊，帶動布蘭特原油期貨大漲7.1％，收在每桶90.33美元、西德州原油期貨上漲5.9％，至每桶80",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B0%81%E9%97%9C5-%E6%8B%89%E8%AD%A6%E5%A0%B1-%E5%89%B51999%E5%B9%B4%E4%BE%86%E6%9C%80%E9%AB%98%E5%B9%B4%E7%B5%82%E6%96%B0%E9%AB%98-025701113.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T02:57:01.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市",
+            "大宗商品"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "ef9abf1e23ea",
+          "title": "美債年末大拋售！10年期殖利率逼近5.2% 3因素壓抑台股高估值電子AI股",
+          "summary": "2026年終美國國債遭拋售，10年期美債殖利率飆升逼近5.2%，實質利率創下2008年以來新高。受通膨預期升溫與聯準會政策轉向升息影響，無風險利率墊高將直接衝擊台股資金動能，並對高估值的AI及電子族群",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B9%B4%E6%9C%AB%E5%A4%A7%E6%8B%8B%E5%94%AE-10%E5%B9%B4%E6%9C%9F%E6%AE%96%E5%88%A9%E7%8E%87%E9%80%BC%E8%BF%915-2-3%E5%9B%A0%E7%B4%A0%E5%A3%93%E6%8A%91%E5%8F%B0%E8%82%A1%E9%AB%98%E4%BC%B0%E5%80%BC%E9%9B%BB%E5%AD%90ai%E8%82%A1-025000783.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T02:50:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "台股焦點",
+            "總經與央行"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "ecab0d471137",
+          "title": "Cybertruck crashes into Green Lake in Seattle",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXl3WGJuLWFHWllfa3dvY2xJallBajVvLTNWV1pjQW1aUm9vc2FPcm03dHBCSTVyU1ZTN1N0UVRsWmt3LWdzNnVRbldLLVRoQVZtUUczcTNSTXNHUWJsRUNCMW5lZ1UtYVptVm1NbkNOMzUyNFJfeDN6UUxETzVpdHRfbFd5anRqMEY2d2JnYXIzVnRaZE1heTA...",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXl3WGJuLWFHWllfa3dvY2xJallBajVvLTNWV1pjQW1aUm9vc2FPcm03dHBCSTVyU1ZTN1N0UVRsWmt3LWdzNnVRbldLLVRoQVZtUUczcTNSTXNHUWJsRUNCMW5lZ1UtYVptVm1NbkNOMzUyNFJfeDN6UUxETzVpdHRfbFd5anRqMEY2d2JnYXIzVnRaZE1heTA2Q2hnMnhZY0E?oc=5",
+          "sourceId": "google-us-biz",
+          "sourceName": "Google US Business",
+          "publisher": "The Seattle Times",
+          "lang": "en",
+          "publishedAt": "2027-01-02T01:22:57.000Z",
+          "topics": [
+            "美股市場",
+            "總經與央行"
+          ],
+          "sentiment": "bearish",
+          "sentimentScore": -0.4,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "topic": "匯率與債市",
+      "count": 8,
+      "bullish": 1,
+      "bearish": 0,
+      "items": [
+        {
+          "id": "260b0007ffb0",
+          "title": "美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%，聯準會恐被迫再升息",
+          "summary": "當全球主要金融市場還處於元旦週末休市之際，美國與以色列在台灣時間1月2日清晨聯手對伊朗發動至少是去年7月以來最大規模的空襲，甚至動用號稱「炸彈之母」的GBU-43巨型空爆彈打擊伊朗革命衛隊；短短數小時",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%95%9F%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E8%82%A1%E6%B2%B9%E5%82%B5%E5%B8%82%E4%B8%8B%E9%80%B1%E6%81%90%E8%BF%8E%E9%9C%87%E6%92%BC-%E5%B8%83%E8%98%AD%E7%89%B9%E5%B7%B2%E9%A3%86%E7%A0%B490%E7%BE%8E%E5%85%83-%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%A1%9D%E4%B8%8A5-21-054253681.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T05:42:53.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "4f8390630659",
+          "title": "對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力",
+          "summary": "華為2026年營收創紀錄達1兆人民幣（1500億美元）之際，輪值董事長徐直軍卻在新年致辭中對全球供應鏈拉響警報。徐直軍宣告2027年將是華為未來發展的關鍵一年，公司將集中「有限資源」投入人工智慧工廠、",
+          "link": "https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T04:45:32.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": []
+        },
+        {
+          "id": "408e70e9ec25",
+          "title": "美債封關5%拉警報 創1999年來最高年終新高",
+          "summary": "根據外媒報導，川普宣布自1日起對進口精煉銅產品加徵15％關稅，同時美方高層正評估對伊朗發動新一輪軍事打擊，帶動布蘭特原油期貨大漲7.1％，收在每桶90.33美元、西德州原油期貨上漲5.9％，至每桶80",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B0%81%E9%97%9C5-%E6%8B%89%E8%AD%A6%E5%A0%B1-%E5%89%B51999%E5%B9%B4%E4%BE%86%E6%9C%80%E9%AB%98%E5%B9%B4%E7%B5%82%E6%96%B0%E9%AB%98-025701113.html",
+          "sourceId": "yahoo-tw-intl",
+          "sourceName": "Yahoo 奇摩國際財經",
+          "publisher": "Yahoo 奇摩國際財經",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T02:57:01.000Z",
+          "topics": [
+            "總經與央行",
+            "匯率與債市",
+            "大宗商品"
+          ],
+          "sentiment": "bullish",
+          "sentimentScore": 0.8,
+          "tickers": []
+        },
+        {
+          "id": "6d1698338d87",
+          "title": "晶圓代工每增10美元營收「台積電賺走9元」！護國神山海放同行 外媒拿數字說話",
+          "summary": "[FTNN新聞網]財經中心／綜合報導「護國神山」台積電（2330）再度被稱為全球晶圓代工市場最大贏家，科技媒體《Wccftech》引述研究機構CounterpointResearch預...",
+          "link": "https://tw.stock.yahoo.com/news/%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5%E6%AF%8F%E5%A2%9E10%E7%BE%8E%E5%85%83%E7%87%9F%E6%94%B6-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%BA%E8%B5%B09%E5%85%83-%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1%E6%B5%B7%E6%94%BE%E5%90%8C%E8%A1%8C-%E5%A4%96%E5%AA%92%E6%8B%BF%E6%95%B8%E5%AD%97%E8%AA%AA%E8%A9%B1-024500609.html",
+          "sourceId": "yahoo-tw-stock",
+          "sourceName": "Yahoo 奇摩台股",
+          "publisher": "Yahoo 奇摩台股",
+          "lang": "zh-TW",
+          "publishedAt": "2027-01-02T02:45:00.000Z",
+          "topics": [
+            "半導體與AI",
+            "匯率與債市",
+            "企業財報"
+          ],
+          "sentiment": "neutral",
+          "sentimentScore": 0,
+          "tickers": [
+            "2330.TW"
+          ]
+        }
+      ]
+    }
+  ],
+  "pinnedNewsCount": 0,
+  "customFocus": "",
+  "focusNews": [],
+  "stats": {
+    "tickerCount": 22,
+    "newsCount": 80,
+    "topicCount": 10
+  },
+  "markdown": "# FinPulse 每日財經匯總報告 (2027-01-02 · 台股午報 (13:30))\n\n> **產出時間**：2027/01/02 14:55 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：40/100（震盪偏弱）\n\n## 一、今日核心摘要\n**台股拉回 -0.62%、美股標普承壓 -0.90%，焦點聚焦「半導體與AI」**\n\n- **台股動向**：加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。\n- **美股與科技**：S&P 500 報 7,265.61（-0.90%），NASDAQ -0.96%，費城半導體 -1.60%，焦點強勢股為 台積電 ADR（-0.67%）。\n- **總經匯率與大宗**：美元/台幣 33.11（+0.33%）；美債10年殖利率 5.20%；VIX 恐慌指數 17.69（+5.17%）；黃金 3,588.90；WTI原油 80.64；BTC 46,903 美元（-4.91%）。\n- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（31 則）、美股市場（28 則）、台股焦點（23 則）；語意統計偏多 19 則、偏空 3 則、中性 58 則。\n\n## 二、重點市場行情總覽\n\n| 標的 | 代號 | 最新報價 | 漲跌幅 | 區塊 | 更新日期 |\n| --- | --- | ---: | ---: | --- | --- |\n| 台灣加權指數 | `^TWII` | 38,835.27 | -0.62% | 台股 | 2026/12/31 13:33 |\n| 台積電 | `2330.TW` | 2,150.00 | -1.15% | 台股 | 2026/12/31 13:30 |\n| 鴻海 | `2317.TW` | 224.50 | -0.44% | 台股 | 2026/12/31 13:30 |\n| 聯發科 | `2454.TW` | 3,740.00 | +0.54% | 台股 | 2026/12/31 13:30 |\n| 廣達 | `2382.TW` | 283.50 | -1.90% | 台股 | 2026/12/31 13:30 |\n| 元大台灣50 | `0050.TW` | 90.90 | -0.66% | 台股 | 2026/12/31 13:30 |\n| S&P 500 | `^GSPC` | 7,265.61 | -0.90% | 美股 | 2027/01/01 05:30 |\n| NASDAQ | `^IXIC` | 24,493.17 | -0.96% | 美股 | 2027/01/01 06:15 |\n| 道瓊工業 | `^DJI` | 49,520.78 | -0.88% | 美股 | 2027/01/01 05:30 |\n| 費城半導體 | `^SOX` | 9,339.92 | -1.60% | 美股 | 2027/01/01 06:15 |\n| NVIDIA | `NVDA` | 134.85 | -1.33% | 美股 | 2027/01/01 05:00 |\n| Apple | `AAPL` | 337.33 | -0.78% | 美股 | 2027/01/01 05:00 |\n| Microsoft | `MSFT` | 457.31 | -1.05% | 美股 | 2027/01/01 05:00 |\n| 台積電 ADR | `TSM` | 339.09 | -0.67% | 美股 | 2027/01/01 05:00 |\n| 美元 / 台幣 | `TWD=X` | 33.11 | +0.33% | 總經/大宗 | 2027/01/01 07:18 |\n| 美元指數 DXY | `DX-Y.NYB` | 107.45 | +0.42% | 總經/大宗 | 2027/01/01 07:00 |\n| 美債10年殖利率 | `^TNX` | 5.20 | +2.85% | 總經/大宗 | 2027/01/01 03:59 |\n| VIX 恐慌指數 | `^VIX` | 17.69 | +5.17% | 總經/大宗 | 2027/01/01 05:15 |\n| 黃金期貨 | `GC=F` | 3,588.90 | +1.56% | 總經/大宗 | 2027/01/01 05:59 |\n| WTI 原油 | `CL=F` | 80.64 | +5.61% | 總經/大宗 | 2027/01/01 05:59 |\n| Bitcoin | `BTC-USD` | 46,902.98 | -4.91% | 加密資產 | 2027/01/02 14:55 |\n| Ethereum | `ETH-USD` | 1,524.39 | -4.58% | 加密資產 | 2027/01/02 14:55 |\n\n## 三、今日強弱勢排行\n- **漲幅領先**：WTI 原油 (+5.61%)、美債10年殖利率 (+2.85%)、黃金期貨 (+1.56%)、聯發科 (+0.54%)\n- **相對弱勢**：Bitcoin (-4.91%)、Ethereum (-4.58%)、廣達 (-1.90%)、費城半導體 (-1.60%)\n\n## 四、分類新聞焦點匯總\n### 半導體與AI (31 則)\n- [利多] [台股去年第4季劇烈震盪 分析師︰已滿足技術面修正空間 2027年由基本面驅動新行情](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%B8%B0%E5%B7%B2%E6%BB%BF%E8%B6%B3%E6%8A%80%E8%A1%93%E9%9D%A2%E4%BF%AE%E6%AD%A3%E7%A9%BA%E9%96%93-2027%E5%B9%B4%E7%94%B1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E9%A9%85%E5%8B%95%E6%96%B0%E8%A1%8C%E6%83%85-064129966.html)（Yahoo 奇摩台股）\n- [利多] [當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額](https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html)（Yahoo 奇摩台股）\n- [中性] [對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力](https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html)（Yahoo 奇摩國際財經）\n\n### 美股市場 (28 則)\n- [利多] [台股周一緊張了？2026證交稅驚人數據曝光 外資狂賣3.5兆壓不垮「他改坐國際主桌」](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8-%E7%B7%8A%E5%BC%B5%E4%BA%86-2026%E8%AD%89%E4%BA%A4%E7%A8%85%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A%E6%9B%9D%E5%85%89-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-5%E5%85%86%E5%A3%93%E4%B8%8D%E5%9E%AE-053738868.html)（Yahoo 奇摩台股）\n- [中性] [川普跨年派對「神祕台灣嘉賓」曝光！竟與馬斯克等大咖同場](https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%B0%8D-%E7%A5%9E%E7%A5%95%E5%8F%B0%E7%81%A3%E5%98%89%E8%B3%93-%E6%9B%9D%E5%85%89-%E7%AB%9F%E8%88%87%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AD%89%E5%A4%A7%E5%92%96%E5%90%8C%E5%A0%B4-052709842.html)（Yahoo 奇摩國際財經）\n- [中性] [JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3RYQ0VONElFbWRoMEpRc0FTblBR?oc=5)（CBS News）\n\n### 台股焦點 (23 則)\n- [中性] [台股2026漲近萬點卻感慘賠？財經作家揭最大原因 喊話2027別再碰「這2類」標的](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E6%BC%B2%E8%BF%91%E8%90%AC%E9%BB%9E%E5%8D%BB%E6%84%9F%E6%85%98%E8%B3%A0-%E8%B2%A1%E7%B6%93%E4%BD%9C%E5%AE%B6%E6%8F%AD%E6%9C%80%E5%A4%A7%E5%8E%9F%E5%9B%A0-%E5%96%8A%E8%A9%B12027%E5%88%A5%E5%86%8D%E7%A2%B0-%E9%80%992%E9%A1%9E-%E6%A8%99%E7%9A%84-064500322.html)（Yahoo 奇摩台股）\n- [利多] [台股去年第4季劇烈震盪 分析師︰已滿足技術面修正空間 2027年由基本面驅動新行情](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%B8%B0%E5%B7%B2%E6%BB%BF%E8%B6%B3%E6%8A%80%E8%A1%93%E9%9D%A2%E4%BF%AE%E6%AD%A3%E7%A9%BA%E9%96%93-2027%E5%B9%B4%E7%94%B1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E9%A9%85%E5%8B%95%E6%96%B0%E8%A1%8C%E6%83%85-064129966.html)（Yahoo 奇摩台股）\n- [利多] [2026台股封關大漲9871點 股民感嘆為何白忙一場？](https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E8%82%A1%E6%B0%91%E6%84%9F%E5%98%86%E7%82%BA%E4%BD%95%E7%99%BD%E5%BF%99-%E5%A0%B4-062900399.html)（Yahoo 奇摩台股）\n\n### 企業財報 (10 則)\n- [利多] [2026台股封關大漲9871點 股民感嘆為何白忙一場？](https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E8%82%A1%E6%B0%91%E6%84%9F%E5%98%86%E7%82%BA%E4%BD%95%E7%99%BD%E5%BF%99-%E5%A0%B4-062900399.html)（Yahoo 奇摩台股）\n- [利多] [當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額](https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html)（Yahoo 奇摩台股）\n- [中性] [對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力](https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html)（Yahoo 奇摩國際財經）\n\n### 總經與央行 (8 則)\n- [中性] [美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%，聯準會恐被迫再升息](https://tw.news.yahoo.com/%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%95%9F%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E8%82%A1%E6%B2%B9%E5%82%B5%E5%B8%82%E4%B8%8B%E9%80%B1%E6%81%90%E8%BF%8E%E9%9C%87%E6%92%BC-%E5%B8%83%E8%98%AD%E7%89%B9%E5%B7%B2%E9%A3%86%E7%A0%B490%E7%BE%8E%E5%85%83-%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%A1%9D%E4%B8%8A5-21-054253681.html)（Yahoo 奇摩國際財經）\n- [利多] [美債封關5%拉警報 創1999年來最高年終新高](https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B0%81%E9%97%9C5-%E6%8B%89%E8%AD%A6%E5%A0%B1-%E5%89%B51999%E5%B9%B4%E4%BE%86%E6%9C%80%E9%AB%98%E5%B9%B4%E7%B5%82%E6%96%B0%E9%AB%98-025701113.html)（Yahoo 奇摩國際財經）\n- [利多] [美債年末大拋售！10年期殖利率逼近5.2% 3因素壓抑台股高估值電子AI股](https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B9%B4%E6%9C%AB%E5%A4%A7%E6%8B%8B%E5%94%AE-10%E5%B9%B4%E6%9C%9F%E6%AE%96%E5%88%A9%E7%8E%87%E9%80%BC%E8%BF%915-2-3%E5%9B%A0%E7%B4%A0%E5%A3%93%E6%8A%91%E5%8F%B0%E8%82%A1%E9%AB%98%E4%BC%B0%E5%80%BC%E9%9B%BB%E5%AD%90ai%E8%82%A1-025000783.html)（Yahoo 奇摩台股）\n\n---\n*由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*",
+  "sessionSlot": "noon",
+  "sessionLabel": "台股午報 (13:30)"
+}

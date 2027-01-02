@@ -1,14 +1,14 @@
-# FinPulse 每日財經匯總報告 (2027-01-02 · 早盤晨報 (08:30))
+# FinPulse 每日財經匯總報告 (2027-01-02 · 台股午報 (13:30))
 
-> **產出時間**：2027/01/02 05:03 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：39/100（震盪偏弱）
+> **產出時間**：2027/01/02 14:55 (UTC+8) ｜ **資料狀態**：即時抓取 Live ｜ **市場情緒指數**：40/100（震盪偏弱）
 
 ## 一、今日核心摘要
-**台股拉回 -0.62%、美股標普承壓 -0.90%，焦點聚焦「美股市場」**
+**台股拉回 -0.62%、美股標普承壓 -0.90%，焦點聚焦「半導體與AI」**
 
 - **台股動向**：加權指數報 38,835.27 點（-0.62%）；台積電報 2,150.00 元（-1.15%）；追蹤標的中以 聯發科（+0.54%）表現最突出。
 - **美股與科技**：S&P 500 報 7,265.61（-0.90%），NASDAQ -0.96%，費城半導體 -1.60%，焦點強勢股為 台積電 ADR（-0.67%）。
-- **總經匯率與大宗**：美元/台幣 33.11（+0.33%）；美債10年殖利率 5.20%；VIX 恐慌指數 17.69（+5.17%）；黃金 3,588.90；WTI原油 80.64；BTC 48,755 美元（-1.15%）。
-- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 美股市場（29 則）、半導體與AI（26 則）、台股焦點（17 則）；語意統計偏多 13 則、偏空 3 則、中性 64 則。
+- **總經匯率與大宗**：美元/台幣 33.11（+0.33%）；美債10年殖利率 5.20%；VIX 恐慌指數 17.69（+5.17%）；黃金 3,588.90；WTI原油 80.64；BTC 46,903 美元（-4.91%）。
+- **新聞熱點分布**：今日共匯整 80 則財經新聞，熱門主題依序為 半導體與AI（31 則）、美股市場（28 則）、台股焦點（23 則）；語意統計偏多 19 則、偏空 3 則、中性 58 則。
 
 ## 二、重點市場行情總覽
 
@@ -34,38 +34,38 @@
 | VIX 恐慌指數 | `^VIX` | 17.69 | +5.17% | 總經/大宗 | 2027/01/01 05:15 |
 | 黃金期貨 | `GC=F` | 3,588.90 | +1.56% | 總經/大宗 | 2027/01/01 05:59 |
 | WTI 原油 | `CL=F` | 80.64 | +5.61% | 總經/大宗 | 2027/01/01 05:59 |
-| Bitcoin | `BTC-USD` | 48,755.45 | -1.15% | 加密資產 | 2027/01/02 05:03 |
-| Ethereum | `ETH-USD` | 1,601.05 | +0.22% | 加密資產 | 2027/01/02 05:03 |
+| Bitcoin | `BTC-USD` | 46,902.98 | -4.91% | 加密資產 | 2027/01/02 14:55 |
+| Ethereum | `ETH-USD` | 1,524.39 | -4.58% | 加密資產 | 2027/01/02 14:55 |
 
 ## 三、今日強弱勢排行
 - **漲幅領先**：WTI 原油 (+5.61%)、美債10年殖利率 (+2.85%)、黃金期貨 (+1.56%)、聯發科 (+0.54%)
-- **相對弱勢**：廣達 (-1.90%)、費城半導體 (-1.60%)、NVIDIA (-1.33%)、Bitcoin (-1.15%)
+- **相對弱勢**：Bitcoin (-4.91%)、Ethereum (-4.58%)、廣達 (-1.90%)、費城半導體 (-1.60%)
 
 ## 四、分類新聞焦點匯總
-### 美股市場 (29 則)
-- [中性] [Bitcoin Has Flunked Every Test](https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5)（WSJ）
-- [中性] [China proposes law to curb runaway AI models, raising hope of US safety pact](https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5)（The Guardian）
-- [中性] [‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco (SPY)](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTJnVzlzaUtPcTRmcWUzUlFqY0MyWmJUR1NiZEF3VEtlYjdkdGRkdjI0ZzVFT1l5V1hJbm10ekdNTDNVQWRjbjduSWk5UEwxZU42d0JEOFp5M2dpbHZxLXVRT3UzUmw1ZzNHUkZUZmhCN1RBRHRuNmRBV1Zrb2UzMklFZ01JeGpCWkhpaDEteHlfYlQ5WFdWRUlBS2hnaEQzN1JlMjYtYw?oc=5)（Seeking Alpha）
+### 半導體與AI (31 則)
+- [利多] [台股去年第4季劇烈震盪 分析師︰已滿足技術面修正空間 2027年由基本面驅動新行情](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%B8%B0%E5%B7%B2%E6%BB%BF%E8%B6%B3%E6%8A%80%E8%A1%93%E9%9D%A2%E4%BF%AE%E6%AD%A3%E7%A9%BA%E9%96%93-2027%E5%B9%B4%E7%94%B1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E9%A9%85%E5%8B%95%E6%96%B0%E8%A1%8C%E6%83%85-064129966.html)（Yahoo 奇摩台股）
+- [利多] [當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額](https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html)（Yahoo 奇摩台股）
+- [中性] [對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力](https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html)（Yahoo 奇摩國際財經）
 
-### 半導體與AI (26 則)
-- [利多] [Anthropic秀新突破 輝達霸權不保？](https://tw.news.yahoo.com/anthropic%E7%A7%80%E6%96%B0%E7%AA%81%E7%A0%B4-%E8%BC%9D%E9%81%94%E9%9C%B8%E6%AC%8A%E4%B8%8D%E4%BF%9D-191500865.html)（Yahoo 奇摩國際財經）
-- [中性] [China proposes law to curb runaway AI models, raising hope of US safety pact](https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5)（The Guardian）
-- [中性] [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)（MarketWatch）
+### 美股市場 (28 則)
+- [利多] [台股周一緊張了？2026證交稅驚人數據曝光 外資狂賣3.5兆壓不垮「他改坐國際主桌」](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8-%E7%B7%8A%E5%BC%B5%E4%BA%86-2026%E8%AD%89%E4%BA%A4%E7%A8%85%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A%E6%9B%9D%E5%85%89-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-5%E5%85%86%E5%A3%93%E4%B8%8D%E5%9E%AE-053738868.html)（Yahoo 奇摩台股）
+- [中性] [川普跨年派對「神祕台灣嘉賓」曝光！竟與馬斯克等大咖同場](https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%B0%8D-%E7%A5%9E%E7%A5%95%E5%8F%B0%E7%81%A3%E5%98%89%E8%B3%93-%E6%9B%9D%E5%85%89-%E7%AB%9F%E8%88%87%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AD%89%E5%A4%A7%E5%92%96%E5%90%8C%E5%A0%B4-052709842.html)（Yahoo 奇摩國際財經）
+- [中性] [JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3RYQ0VONElFbWRoMEpRc0FTblBR?oc=5)（CBS News）
 
-### 台股焦點 (17 則)
-- [中性] [台股震盪資金大搬移！這7強受益單位數 今年來好猛皆大增二位數](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E8%B3%87%E9%87%91%E5%A4%A7%E6%90%AC%E7%A7%BB-%E9%80%997%E5%BC%B7%E5%8F%97%E7%9B%8A%E5%96%AE%E4%BD%8D%E6%95%B8-%E4%BB%8A%E5%B9%B4%E4%BE%86%E5%A5%BD%E7%8C%9B%E7%9A%86%E5%A4%A7%E5%A2%9E%E4%BA%8C%E4%BD%8D%E6%95%B8-170600228.html)（Yahoo 奇摩台股）
-- [利多] [自營商12月獨愛「這3檔電子股」、買超全破千張！持續敲入台積電3569張、撒76.8億元](https://tw.stock.yahoo.com/news/%E8%87%AA%E7%87%9F%E5%95%8612%E6%9C%88%E7%8D%A8%E6%84%9B-%E9%80%993%E6%AA%94%E9%9B%BB%E5%AD%90%E8%82%A1-%E8%B2%B7%E8%B6%85%E5%85%A8%E7%A0%B4%E5%8D%83%E5%BC%B5-%E6%8C%81%E7%BA%8C%E6%95%B2%E5%85%A5%E5%8F%B0%E7%A9%8D%E9%9B%BB3569%E5%BC%B5-%E6%92%9276-135000760.html)（Yahoo 奇摩台股）
-- [利多] [2026台股「平均每人大賺222萬」？專家吐槽算法：也可以說每人蒸發249萬](https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1-%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%BA%BA%E5%A4%A7%E8%B3%BA222%E8%90%AC-%E5%B0%88%E5%AE%B6%E5%90%90%E6%A7%BD%E7%AE%97%E6%B3%95-%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%AA%AA%E6%AF%8F%E4%BA%BA%E8%92%B8%E7%99%BC249%E8%90%AC-125332759.html)（Yahoo 奇摩台股）
+### 台股焦點 (23 則)
+- [中性] [台股2026漲近萬點卻感慘賠？財經作家揭最大原因 喊話2027別再碰「這2類」標的](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12026%E6%BC%B2%E8%BF%91%E8%90%AC%E9%BB%9E%E5%8D%BB%E6%84%9F%E6%85%98%E8%B3%A0-%E8%B2%A1%E7%B6%93%E4%BD%9C%E5%AE%B6%E6%8F%AD%E6%9C%80%E5%A4%A7%E5%8E%9F%E5%9B%A0-%E5%96%8A%E8%A9%B12027%E5%88%A5%E5%86%8D%E7%A2%B0-%E9%80%992%E9%A1%9E-%E6%A8%99%E7%9A%84-064500322.html)（Yahoo 奇摩台股）
+- [利多] [台股去年第4季劇烈震盪 分析師︰已滿足技術面修正空間 2027年由基本面驅動新行情](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%B8%B0%E5%B7%B2%E6%BB%BF%E8%B6%B3%E6%8A%80%E8%A1%93%E9%9D%A2%E4%BF%AE%E6%AD%A3%E7%A9%BA%E9%96%93-2027%E5%B9%B4%E7%94%B1%E5%9F%BA%E6%9C%AC%E9%9D%A2%E9%A9%85%E5%8B%95%E6%96%B0%E8%A1%8C%E6%83%85-064129966.html)（Yahoo 奇摩台股）
+- [利多] [2026台股封關大漲9871點 股民感嘆為何白忙一場？](https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E8%82%A1%E6%B0%91%E6%84%9F%E5%98%86%E7%82%BA%E4%BD%95%E7%99%BD%E5%BF%99-%E5%A0%B4-062900399.html)（Yahoo 奇摩台股）
 
-### 全球市場 (9 則)
-- [中性] [My husband has two kids. Should they get a share of his $650,000 401(k)?](https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories)（MarketWatch）
-- [中性] [6 stocks that look attractive because they are beaten down by tax-loss selling](https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories)（MarketWatch）
-- [中性] [‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.](https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories)（MarketWatch）
+### 企業財報 (10 則)
+- [利多] [2026台股封關大漲9871點 股民感嘆為何白忙一場？](https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%A4%A7%E6%BC%B29871%E9%BB%9E-%E8%82%A1%E6%B0%91%E6%84%9F%E5%98%86%E7%82%BA%E4%BD%95%E7%99%BD%E5%BF%99-%E5%A0%B4-062900399.html)（Yahoo 奇摩台股）
+- [利多] [當沖忙整年只賺2.75萬？2026年光稅費就被吃掉1家台積電資本額](https://tw.stock.yahoo.com/news/%E7%95%B6%E6%B2%96%E5%BF%99%E6%95%B4%E5%B9%B4%E5%8F%AA%E8%B3%BA275%E8%90%AC%EF%BC%9F2026%E5%B9%B4%E5%85%89%E7%A8%85%E8%B2%BB%E5%B0%B1%E8%A2%AB%E5%90%83%E6%8E%891%E5%AE%B6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B3%87%E6%9C%AC%E9%A1%8D-060838102.html)（Yahoo 奇摩台股）
+- [中性] [對標輝達！華為昇騰晶片2026年出貨破100萬顆，2027年集中資源搶攻AI算力](https://tw.news.yahoo.com/%E5%B0%8D%E6%A8%99%E8%BC%9D%E9%81%94-%E8%8F%AF%E7%82%BA%E6%98%87%E9%A8%B0%E6%99%B6%E7%89%872026%E5%B9%B4%E5%87%BA%E8%B2%A8%E7%A0%B4100%E8%90%AC%E9%A1%86-2027%E5%B9%B4%E9%9B%86%E4%B8%AD%E8%B3%87%E6%BA%90%E6%90%B6%E6%94%BBai%E7%AE%97%E5%8A%9B-044532899.html)（Yahoo 奇摩國際財經）
 
-### 財經快訊 (9 則)
-- [中性] [金寶許介立現身川普海湖跨年派對！馬斯克、魯比歐、赫格塞斯同場](https://tw.news.yahoo.com/%E9%87%91%E5%AF%B6%E8%A8%B1%E4%BB%8B%E7%AB%8B%E7%8F%BE%E8%BA%AB%E5%B7%9D%E6%99%AE%E6%B5%B7%E6%B9%96%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%B0%8D-%E9%A6%AC%E6%96%AF%E5%85%8B-%E9%AD%AF%E6%AF%94%E6%AD%90-%E8%B5%AB%E6%A0%BC%E5%A1%9E%E6%96%AF%E5%90%8C%E5%A0%B4-161000915.html)（Yahoo 奇摩國際財經）
-- [中性] [川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場](https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%B7%A8%E5%B9%B4%E7%9B%9B%E6%9C%83-%E9%87%91%E5%AF%B6%E8%91%A3%E5%BA%A7%E8%A8%B1%E4%BB%8B%E7%AB%8B%E7%8F%BE%E8%BA%AB%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92-%E8%B2%9D%E6%A3%AE%E7%89%B9-%E9%A6%AC%E6%96%AF%E5%85%8B%E4%B9%9F%E5%9C%A8%E5%A0%B4-144921335.html)（Yahoo 奇摩國際財經）
-- [中性] [1月液化石油氣、丙烷丁烷等不漲價](https://tw.news.yahoo.com/1%E6%9C%88%E6%B6%B2%E5%8C%96%E7%9F%B3%E6%B2%B9%E6%B0%A3-%E4%B8%99%E7%83%B7%E4%B8%81%E7%83%B7%E7%AD%89%E4%B8%8D%E6%BC%B2%E5%83%B9-132102358.html)（Yahoo 奇摩國際財經）
+### 總經與央行 (8 則)
+- [中性] [美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%，聯準會恐被迫再升息](https://tw.news.yahoo.com/%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%95%9F%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%9C%97-%E8%82%A1%E6%B2%B9%E5%82%B5%E5%B8%82%E4%B8%8B%E9%80%B1%E6%81%90%E8%BF%8E%E9%9C%87%E6%92%BC-%E5%B8%83%E8%98%AD%E7%89%B9%E5%B7%B2%E9%A3%86%E7%A0%B490%E7%BE%8E%E5%85%83-%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%A1%9D%E4%B8%8A5-21-054253681.html)（Yahoo 奇摩國際財經）
+- [利多] [美債封關5%拉警報 創1999年來最高年終新高](https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B0%81%E9%97%9C5-%E6%8B%89%E8%AD%A6%E5%A0%B1-%E5%89%B51999%E5%B9%B4%E4%BE%86%E6%9C%80%E9%AB%98%E5%B9%B4%E7%B5%82%E6%96%B0%E9%AB%98-025701113.html)（Yahoo 奇摩國際財經）
+- [利多] [美債年末大拋售！10年期殖利率逼近5.2% 3因素壓抑台股高估值電子AI股](https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E5%B9%B4%E6%9C%AB%E5%A4%A7%E6%8B%8B%E5%94%AE-10%E5%B9%B4%E6%9C%9F%E6%AE%96%E5%88%A9%E7%8E%87%E9%80%BC%E8%BF%915-2-3%E5%9B%A0%E7%B4%A0%E5%A3%93%E6%8A%91%E5%8F%B0%E8%82%A1%E9%AB%98%E4%BC%B0%E5%80%BC%E9%9B%BB%E5%AD%90ai%E8%82%A1-025000783.html)（Yahoo 奇摩台股）
 
 ---
 *由 FinPulse 每日財經情報站自動抓取與匯總產出，資料僅供資訊整理參考，不構成投資建議。*
